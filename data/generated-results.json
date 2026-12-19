@@ -1,6 +1,6 @@
 {
-	"checkedAt": "2026-12-18T12:09:47.199Z",
-	"chainSetPinnedAt": "2026-12-18T12:08:18.796Z",
+	"checkedAt": "2026-12-19T11:39:22.197Z",
+	"chainSetPinnedAt": "2026-12-19T11:36:54.259Z",
 	"opcodes": [
 		{
 			"name": "PUSH0",
@@ -34,23 +34,24 @@
 	"coverage": {
 		"cells": 200,
 		"byConfidence": {
-			"confirmed": 151,
+			"confirmed": 182,
 			"no-calibrated-endpoint": 5,
-			"single-operator": 44
+			"single-operator": 12,
+			"witnesses-disagree": 1
 		},
 		"byGrade": {
-			"executed": 133,
-			"specific": 16,
+			"executed": 160,
+			"specific": 20,
 			"generic": 2
 		}
 	},
 	"tvl": {
 		"topN": 50,
-		"totalDefiUsd": 58292768951,
-		"totalEvmUsd": 52532951782,
-		"selectedUsd": 52453139114,
-		"analyzedUsd": 52453139114,
-		"confirmedUsd": 47670009539,
+		"totalDefiUsd": 60882745385,
+		"totalEvmUsd": 54836195894,
+		"selectedUsd": 54757301395,
+		"analyzedUsd": 54757301395,
+		"confirmedUsd": 50248358842,
 		"unscanned": []
 	},
 	"snippetCheck": {
@@ -62,7 +63,7 @@
 		{
 			"name": "Ethereum",
 			"chainId": 1,
-			"tvlUsd": 31448332899,
+			"tvlUsd": 33141148251,
 			"rpcUrls": [
 				"https://cloudflare-eth.com",
 				"https://rpc.flashbots.net",
@@ -84,7 +85,7 @@
 				{
 					"url": "https://cloudflare-eth.com",
 					"client": "cloudflare-ethereum",
-					"block": 26657136,
+					"block": 26664153,
 					"strategy": "stateOverride",
 					"calibrated": true,
 					"rejectionExample": "invalid opcode: opcode 0xc not defined",
@@ -114,7 +115,7 @@
 				{
 					"url": "https://cloudflare-eth.com",
 					"client": "cloudflare-ethereum",
-					"block": 26657136,
+					"block": 26664153,
 					"strategy": "nullTo",
 					"calibrated": true,
 					"rejectionExample": "invalid opcode: opcode 0xc not defined",
@@ -144,7 +145,7 @@
 				{
 					"url": "https://cloudflare-eth.com",
 					"client": "cloudflare-ethereum",
-					"block": 26657136,
+					"block": 26664153,
 					"strategy": "factory",
 					"calibrated": true,
 					"rejectionExample": "execution reverted",
@@ -173,24 +174,24 @@
 				},
 				{
 					"url": "https://rpc.flashbots.net",
-					"client": "reth/v2.11.0-b9abbcc/x86_64-unknown-linux-gnu",
-					"block": 26657136,
+					"client": "Geth/v1.17.9-stable-9dffe6e9/linux-amd64/go1.27.3",
+					"block": 26664154,
 					"strategy": "stateOverride",
 					"calibrated": false,
 					"rejected": "positive control rejected: rpc method is not whitelisted"
 				},
 				{
 					"url": "https://rpc.flashbots.net",
-					"client": "reth/v2.11.0-b9abbcc/x86_64-unknown-linux-gnu",
-					"block": 26657136,
+					"client": "Geth/v1.17.9-stable-9dffe6e9/linux-amd64/go1.27.3",
+					"block": 26664154,
 					"strategy": "nullTo",
 					"calibrated": false,
 					"rejected": "positive control rejected: rpc method is not whitelisted"
 				},
 				{
 					"url": "https://rpc.flashbots.net",
-					"client": "reth/v2.11.0-b9abbcc/x86_64-unknown-linux-gnu",
-					"block": 26657136,
+					"client": "Geth/v1.17.9-stable-9dffe6e9/linux-amd64/go1.27.3",
+					"block": 26664154,
 					"strategy": "factory",
 					"calibrated": false,
 					"rejected": "positive control rejected: rpc method is not whitelisted"
@@ -198,7 +199,7 @@
 				{
 					"url": "https://rpc.mevblocker.io",
 					"client": "MEVblocker",
-					"block": 26657136,
+					"block": 26664154,
 					"strategy": "stateOverride",
 					"calibrated": true,
 					"rejectionExample": "invalid opcode: opcode 0xc not defined",
@@ -228,7 +229,7 @@
 				{
 					"url": "https://rpc.mevblocker.io",
 					"client": "MEVblocker",
-					"block": 26657136,
+					"block": 26664154,
 					"strategy": "nullTo",
 					"calibrated": true,
 					"rejectionExample": "invalid opcode: opcode 0xc not defined",
@@ -258,7 +259,7 @@
 				{
 					"url": "https://rpc.mevblocker.io",
 					"client": "MEVblocker",
-					"block": 26657136,
+					"block": 26664154,
 					"strategy": "factory",
 					"calibrated": true,
 					"rejectionExample": "execution reverted",
@@ -344,7 +345,7 @@
 		{
 			"name": "Tron",
 			"chainId": 728126428,
-			"tvlUsd": 3864458096,
+			"tvlUsd": 3978702161,
 			"rpcUrls": [
 				"https://api.trongrid.io/jsonrpc",
 				"https://tron.drpc.org"
@@ -353,7 +354,7 @@
 				{
 					"url": "https://api.trongrid.io/jsonrpc",
 					"client": "TRON/v4.8.2.4/Linux/Java1.8",
-					"block": 88973620,
+					"block": 89001785,
 					"strategy": "stateOverride",
 					"calibrated": false,
 					"rejected": "positive control rejected: method parameters invalid"
@@ -361,7 +362,7 @@
 				{
 					"url": "https://api.trongrid.io/jsonrpc",
 					"client": "TRON/v4.8.2.4/Linux/Java1.8",
-					"block": 88973620,
+					"block": 89001785,
 					"strategy": "nullTo",
 					"calibrated": false,
 					"rejected": "positive control rejected: invalid address"
@@ -369,7 +370,7 @@
 				{
 					"url": "https://api.trongrid.io/jsonrpc",
 					"client": "TRON/v4.8.2.4/Linux/Java1.8",
-					"block": 88973620,
+					"block": 89001785,
 					"strategy": "factory",
 					"calibrated": false,
 					"rejected": "strategy unavailable on this chain"
@@ -377,7 +378,7 @@
 				{
 					"url": "https://tron.drpc.org",
 					"client": "Geth/v10.0.0/drpc",
-					"block": null,
+					"block": 89001788,
 					"strategy": "stateOverride",
 					"calibrated": false,
 					"rejected": "positive control unreachable: Can't route your request to suitable provider, if you specified certain providers revise the list"
@@ -385,15 +386,15 @@
 				{
 					"url": "https://tron.drpc.org",
 					"client": "Geth/v10.0.0/drpc",
-					"block": null,
+					"block": 89001788,
 					"strategy": "nullTo",
 					"calibrated": false,
-					"rejected": "positive control unreachable: Temporary internal error. Please retry, trace-id: 0baadd1da6f6891df7b03f06b83f7732"
+					"rejected": "positive control rejected: invalid address"
 				},
 				{
 					"url": "https://tron.drpc.org",
 					"client": "Geth/v10.0.0/drpc",
-					"block": null,
+					"block": 89001788,
 					"strategy": "factory",
 					"calibrated": false,
 					"rejected": "strategy unavailable on this chain"
@@ -453,7 +454,7 @@
 		{
 			"name": "Base",
 			"chainId": 8453,
-			"tvlUsd": 3760785627,
+			"tvlUsd": 3967975762,
 			"rpcUrls": [
 				"https://rpc.baseazul.dev",
 				"https://mainnet.base.org/",
@@ -467,8 +468,8 @@
 			"witnesses": [
 				{
 					"url": "https://rpc.baseazul.dev",
-					"client": "reth/v2.5.2-9e380dd/x86_64-unknown-linux-gnu/base/v1.5.6",
-					"block": 72026617,
+					"client": "reth/v2.8.1-2b20e42/x86_64-unknown-linux-gnu/base/v1.7.0",
+					"block": 72449196,
 					"strategy": "stateOverride",
 					"calibrated": true,
 					"rejectionExample": "EVM error: OpcodeNotFound",
@@ -497,8 +498,8 @@
 				},
 				{
 					"url": "https://rpc.baseazul.dev",
-					"client": "reth/v2.5.2-9e380dd/x86_64-unknown-linux-gnu/base/v1.5.6",
-					"block": 72026617,
+					"client": "reth/v2.8.1-2b20e42/x86_64-unknown-linux-gnu/base/v1.7.0",
+					"block": 72449196,
 					"strategy": "nullTo",
 					"calibrated": true,
 					"rejectionExample": "EVM error: OpcodeNotFound",
@@ -527,8 +528,8 @@
 				},
 				{
 					"url": "https://rpc.baseazul.dev",
-					"client": "reth/v2.5.2-9e380dd/x86_64-unknown-linux-gnu/base/v1.5.6",
-					"block": 72026617,
+					"client": "reth/v2.8.1-2b20e42/x86_64-unknown-linux-gnu/base/v1.7.0",
+					"block": 72449196,
 					"strategy": "factory",
 					"calibrated": true,
 					"rejectionExample": "execution reverted",
@@ -557,8 +558,8 @@
 				},
 				{
 					"url": "https://mainnet.base.org/",
-					"client": "reth/v2.5.2-9e380dd/x86_64-unknown-linux-gnu/base/v1.5.6",
-					"block": 72026622,
+					"client": "reth/v2.8.1-2b20e42/x86_64-unknown-linux-gnu/base/v1.7.0",
+					"block": 72449204,
 					"strategy": "stateOverride",
 					"calibrated": true,
 					"rejectionExample": "EVM error: OpcodeNotFound",
@@ -587,8 +588,8 @@
 				},
 				{
 					"url": "https://mainnet.base.org/",
-					"client": "reth/v2.5.2-9e380dd/x86_64-unknown-linux-gnu/base/v1.5.6",
-					"block": 72026622,
+					"client": "reth/v2.8.1-2b20e42/x86_64-unknown-linux-gnu/base/v1.7.0",
+					"block": 72449204,
 					"strategy": "nullTo",
 					"calibrated": true,
 					"rejectionExample": "EVM error: OpcodeNotFound",
@@ -617,8 +618,8 @@
 				},
 				{
 					"url": "https://mainnet.base.org/",
-					"client": "reth/v2.5.2-9e380dd/x86_64-unknown-linux-gnu/base/v1.5.6",
-					"block": 72026622,
+					"client": "reth/v2.8.1-2b20e42/x86_64-unknown-linux-gnu/base/v1.7.0",
+					"block": 72449204,
 					"strategy": "factory",
 					"calibrated": true,
 					"rejectionExample": "execution reverted",
@@ -708,7 +709,7 @@
 		{
 			"name": "BSC",
 			"chainId": 56,
-			"tvlUsd": 3513481293,
+			"tvlUsd": 3600177108,
 			"rpcUrls": [
 				"https://bsc-dataseed1.bnbchain.org",
 				"https://bsc-dataseed1.defibit.io",
@@ -731,8 +732,8 @@
 			"witnesses": [
 				{
 					"url": "https://bsc-dataseed1.bnbchain.org",
-					"client": "Geth/v1.8.2/linux-amd64/go1.26.10",
-					"block": 140062494,
+					"client": "Geth/v1.8.2-4e1c8247-20261104/linux-amd64/go1.26.10",
+					"block": 140250206,
 					"strategy": "stateOverride",
 					"calibrated": true,
 					"rejectionExample": "invalid opcode: opcode 0xc not defined",
@@ -761,8 +762,8 @@
 				},
 				{
 					"url": "https://bsc-dataseed1.bnbchain.org",
-					"client": "Geth/v1.8.2/linux-amd64/go1.26.10",
-					"block": 140062494,
+					"client": "Geth/v1.8.2-4e1c8247-20261104/linux-amd64/go1.26.10",
+					"block": 140250206,
 					"strategy": "nullTo",
 					"calibrated": true,
 					"rejectionExample": "invalid opcode: opcode 0xc not defined",
@@ -791,8 +792,8 @@
 				},
 				{
 					"url": "https://bsc-dataseed1.bnbchain.org",
-					"client": "Geth/v1.8.2/linux-amd64/go1.26.10",
-					"block": 140062494,
+					"client": "Geth/v1.8.2-4e1c8247-20261104/linux-amd64/go1.26.10",
+					"block": 140250206,
 					"strategy": "factory",
 					"calibrated": true,
 					"rejectionExample": "execution reverted: 0x",
@@ -821,8 +822,8 @@
 				},
 				{
 					"url": "https://bsc-dataseed1.defibit.io",
-					"client": "Geth/v1.8.2-4e1c8247-20261104/linux-amd64/go1.26.10",
-					"block": 140062494,
+					"client": "Geth/v1.8.2/linux-amd64/go1.26.10",
+					"block": 140250208,
 					"strategy": "stateOverride",
 					"calibrated": true,
 					"rejectionExample": "invalid opcode: opcode 0xc not defined",
@@ -851,8 +852,8 @@
 				},
 				{
 					"url": "https://bsc-dataseed1.defibit.io",
-					"client": "Geth/v1.8.2-4e1c8247-20261104/linux-amd64/go1.26.10",
-					"block": 140062494,
+					"client": "Geth/v1.8.2/linux-amd64/go1.26.10",
+					"block": 140250208,
 					"strategy": "nullTo",
 					"calibrated": true,
 					"rejectionExample": "invalid opcode: opcode 0xc not defined",
@@ -881,8 +882,8 @@
 				},
 				{
 					"url": "https://bsc-dataseed1.defibit.io",
-					"client": "Geth/v1.8.2-4e1c8247-20261104/linux-amd64/go1.26.10",
-					"block": 140062494,
+					"client": "Geth/v1.8.2/linux-amd64/go1.26.10",
+					"block": 140250208,
 					"strategy": "factory",
 					"calibrated": true,
 					"rejectionExample": "execution reverted: 0x",
@@ -968,7 +969,7 @@
 		{
 			"name": "Hyperliquid L1",
 			"chainId": 999,
-			"tvlUsd": 2220119948,
+			"tvlUsd": 2250294219,
 			"rpcUrls": [
 				"https://rpc.hyperliquid.xyz/evm",
 				"https://rpc.hypurrscan.io",
@@ -980,7 +981,7 @@
 				{
 					"url": "https://rpc.hyperliquid.xyz/evm",
 					"client": "hyperliquid evm Mainnet",
-					"block": 54227497,
+					"block": 54313368,
 					"strategy": "stateOverride",
 					"calibrated": true,
 					"rejectionExample": "EVM error: OpcodeNotFound",
@@ -1010,7 +1011,7 @@
 				{
 					"url": "https://rpc.hyperliquid.xyz/evm",
 					"client": "hyperliquid evm Mainnet",
-					"block": 54227497,
+					"block": 54313368,
 					"strategy": "nullTo",
 					"calibrated": true,
 					"rejectionExample": "EVM error: OpcodeNotFound",
@@ -1040,7 +1041,7 @@
 				{
 					"url": "https://rpc.hyperliquid.xyz/evm",
 					"client": "hyperliquid evm Mainnet",
-					"block": 54227497,
+					"block": 54313368,
 					"strategy": "factory",
 					"calibrated": true,
 					"rejectionExample": "execution reverted",
@@ -1070,7 +1071,7 @@
 				{
 					"url": "https://rpc.hypurrscan.io",
 					"client": "hyperliquid evm Mainnet",
-					"block": 54227501,
+					"block": 54313371,
 					"strategy": "stateOverride",
 					"calibrated": true,
 					"rejectionExample": "EVM error: OpcodeNotFound",
@@ -1100,7 +1101,7 @@
 				{
 					"url": "https://rpc.hypurrscan.io",
 					"client": "hyperliquid evm Mainnet",
-					"block": 54227501,
+					"block": 54313371,
 					"strategy": "nullTo",
 					"calibrated": true,
 					"rejectionExample": "EVM error: OpcodeNotFound",
@@ -1130,7 +1131,7 @@
 				{
 					"url": "https://rpc.hypurrscan.io",
 					"client": "hyperliquid evm Mainnet",
-					"block": 54227501,
+					"block": 54313371,
 					"strategy": "factory",
 					"calibrated": true,
 					"rejectionExample": "execution reverted",
@@ -1220,7 +1221,7 @@
 		{
 			"name": "Arbitrum",
 			"chainId": 42161,
-			"tvlUsd": 1040648992,
+			"tvlUsd": 1092921161,
 			"rpcUrls": [
 				"https://arb1.arbitrum.io/rpc",
 				"https://arbitrum.daybreak-rpc.network",
@@ -1234,7 +1235,7 @@
 				{
 					"url": "https://arb1.arbitrum.io/rpc",
 					"client": "nitro/v3.14.0-rc.1+5a27b86-20261212T005543Z/linux-arm64/go1.27.3",
-					"block": 534461058,
+					"block": 534759917,
 					"strategy": "stateOverride",
 					"calibrated": true,
 					"rejectionExample": "invalid opcode: opcode 0xc not defined",
@@ -1264,7 +1265,7 @@
 				{
 					"url": "https://arb1.arbitrum.io/rpc",
 					"client": "nitro/v3.14.0-rc.1+5a27b86-20261212T005543Z/linux-arm64/go1.27.3",
-					"block": 534461058,
+					"block": 534759917,
 					"strategy": "nullTo",
 					"calibrated": true,
 					"rejectionExample": "invalid opcode: opcode 0xc not defined",
@@ -1294,7 +1295,7 @@
 				{
 					"url": "https://arb1.arbitrum.io/rpc",
 					"client": "nitro/v3.14.0-rc.1+5a27b86-20261212T005543Z/linux-arm64/go1.27.3",
-					"block": 534461058,
+					"block": 534759917,
 					"strategy": "factory",
 					"calibrated": true,
 					"rejectionExample": "execution reverted",
@@ -1324,7 +1325,7 @@
 				{
 					"url": "https://arbitrum.daybreak-rpc.network",
 					"client": "nitro/v3.12.2+5f02f3f-20261014T220458Z/linux-amd64/go1.25.12",
-					"block": 534461064,
+					"block": 534759926,
 					"strategy": "stateOverride",
 					"calibrated": true,
 					"rejectionExample": "invalid opcode: opcode 0xc not defined",
@@ -1354,7 +1355,7 @@
 				{
 					"url": "https://arbitrum.daybreak-rpc.network",
 					"client": "nitro/v3.12.2+5f02f3f-20261014T220458Z/linux-amd64/go1.25.12",
-					"block": 534461064,
+					"block": 534759926,
 					"strategy": "nullTo",
 					"calibrated": true,
 					"rejectionExample": "invalid opcode: opcode 0xc not defined",
@@ -1384,7 +1385,7 @@
 				{
 					"url": "https://arbitrum.daybreak-rpc.network",
 					"client": "nitro/v3.12.2+5f02f3f-20261014T220458Z/linux-amd64/go1.25.12",
-					"block": 534461064,
+					"block": 534759926,
 					"strategy": "factory",
 					"calibrated": true,
 					"rejectionExample": "execution reverted",
@@ -1470,7 +1471,7 @@
 		{
 			"name": "Robinhood Chain",
 			"chainId": 4663,
-			"tvlUsd": 965401680,
+			"tvlUsd": 992708991,
 			"rpcUrls": [
 				"https://rpc.mainnet.chain.robinhood.com",
 				"https://robinhood.daybreak-rpc.network",
@@ -1482,8 +1483,8 @@
 			"witnesses": [
 				{
 					"url": "https://rpc.mainnet.chain.robinhood.com",
-					"client": "nitro/v3.14.0-rc.1+5a27b86-20261212T005543Z/linux-arm64/go1.27.3",
-					"block": 141109619,
+					"client": "nitro/v3.14.0-rc.1+5a27b86-20261212T005543Z/linux-amd64/go1.27.3",
+					"block": 141879465,
 					"strategy": "stateOverride",
 					"calibrated": true,
 					"rejectionExample": "invalid opcode: opcode 0xc not defined",
@@ -1512,8 +1513,8 @@
 				},
 				{
 					"url": "https://rpc.mainnet.chain.robinhood.com",
-					"client": "nitro/v3.14.0-rc.1+5a27b86-20261212T005543Z/linux-arm64/go1.27.3",
-					"block": 141109619,
+					"client": "nitro/v3.14.0-rc.1+5a27b86-20261212T005543Z/linux-amd64/go1.27.3",
+					"block": 141879465,
 					"strategy": "nullTo",
 					"calibrated": true,
 					"rejectionExample": "invalid opcode: opcode 0xc not defined",
@@ -1542,8 +1543,8 @@
 				},
 				{
 					"url": "https://rpc.mainnet.chain.robinhood.com",
-					"client": "nitro/v3.14.0-rc.1+5a27b86-20261212T005543Z/linux-arm64/go1.27.3",
-					"block": 141109619,
+					"client": "nitro/v3.14.0-rc.1+5a27b86-20261212T005543Z/linux-amd64/go1.27.3",
+					"block": 141879465,
 					"strategy": "factory",
 					"calibrated": true,
 					"rejectionExample": "execution reverted",
@@ -1573,7 +1574,7 @@
 				{
 					"url": "https://robinhood.daybreak-rpc.network",
 					"client": "nitro/v3.11.2-3599aca/linux-amd64/go1.25.11",
-					"block": 141109632,
+					"block": 141879477,
 					"strategy": "stateOverride",
 					"calibrated": true,
 					"rejectionExample": "invalid opcode: opcode 0xc not defined",
@@ -1603,7 +1604,7 @@
 				{
 					"url": "https://robinhood.daybreak-rpc.network",
 					"client": "nitro/v3.11.2-3599aca/linux-amd64/go1.25.11",
-					"block": 141109632,
+					"block": 141879477,
 					"strategy": "nullTo",
 					"calibrated": true,
 					"rejectionExample": "invalid opcode: opcode 0xc not defined",
@@ -1633,7 +1634,7 @@
 				{
 					"url": "https://robinhood.daybreak-rpc.network",
 					"client": "nitro/v3.11.2-3599aca/linux-amd64/go1.25.11",
-					"block": 141109632,
+					"block": 141879477,
 					"strategy": "factory",
 					"calibrated": true,
 					"rejectionExample": "execution reverted",
@@ -1719,9 +1720,10 @@
 		{
 			"name": "Ink",
 			"chainId": 57073,
-			"tvlUsd": 697158596,
+			"tvlUsd": 700466056,
 			"rpcUrls": [
 				"https://rpc-gel.inkonchain.com",
+				"https://57073.rpc.thirdweb.com",
 				"https://ink.drpc.org",
 				"https://rpc-qnd.inkonchain.com"
 			],
@@ -1729,7 +1731,7 @@
 				{
 					"url": "https://rpc-gel.inkonchain.com",
 					"client": "op-reth/v2.12.0-rc.1-1f6ece60/x86_64-linux",
-					"block": 64097291,
+					"block": 64181809,
 					"strategy": "stateOverride",
 					"calibrated": true,
 					"rejectionExample": "EVM error: OpcodeNotFound",
@@ -1759,7 +1761,7 @@
 				{
 					"url": "https://rpc-gel.inkonchain.com",
 					"client": "op-reth/v2.12.0-rc.1-1f6ece60/x86_64-linux",
-					"block": 64097291,
+					"block": 64181809,
 					"strategy": "nullTo",
 					"calibrated": true,
 					"rejectionExample": "EVM error: OpcodeNotFound",
@@ -1789,7 +1791,7 @@
 				{
 					"url": "https://rpc-gel.inkonchain.com",
 					"client": "op-reth/v2.12.0-rc.1-1f6ece60/x86_64-linux",
-					"block": 64097291,
+					"block": 64181809,
 					"strategy": "factory",
 					"calibrated": true,
 					"rejectionExample": "execution reverted",
@@ -1817,9 +1819,9 @@
 					}
 				},
 				{
-					"url": "https://ink.drpc.org",
-					"client": "Geth/v10.0.0/drpc",
-					"block": 64097292,
+					"url": "https://57073.rpc.thirdweb.com",
+					"client": "thirdweb/1.0",
+					"block": 64181812,
 					"strategy": "stateOverride",
 					"calibrated": true,
 					"rejectionExample": "EVM error: OpcodeNotFound",
@@ -1847,9 +1849,9 @@
 					}
 				},
 				{
-					"url": "https://ink.drpc.org",
-					"client": "Geth/v10.0.0/drpc",
-					"block": 64097292,
+					"url": "https://57073.rpc.thirdweb.com",
+					"client": "thirdweb/1.0",
+					"block": 64181812,
 					"strategy": "nullTo",
 					"calibrated": true,
 					"rejectionExample": "EVM error: OpcodeNotFound",
@@ -1877,9 +1879,9 @@
 					}
 				},
 				{
-					"url": "https://ink.drpc.org",
-					"client": "Geth/v10.0.0/drpc",
-					"block": 64097292,
+					"url": "https://57073.rpc.thirdweb.com",
+					"client": "thirdweb/1.0",
+					"block": 64181812,
 					"strategy": "factory",
 					"calibrated": true,
 					"rejectionExample": "execution reverted",
@@ -1965,16 +1967,17 @@
 		{
 			"name": "Monad",
 			"chainId": 143,
-			"tvlUsd": 630210225,
+			"tvlUsd": 637028802,
 			"rpcUrls": [
 				"https://rpc.monad.xyz",
+				"https://143.rpc.thirdweb.com",
 				"https://monad.drpc.org"
 			],
 			"witnesses": [
 				{
 					"url": "https://rpc.monad.xyz",
 					"client": "Monad/unknown",
-					"block": 131865086,
+					"block": 132145282,
 					"strategy": "stateOverride",
 					"calibrated": true,
 					"rejectionExample": "execution reverted",
@@ -2004,7 +2007,7 @@
 				{
 					"url": "https://rpc.monad.xyz",
 					"client": "Monad/unknown",
-					"block": 131865086,
+					"block": 132145282,
 					"strategy": "nullTo",
 					"calibrated": true,
 					"rejectionExample": "execution reverted",
@@ -2034,7 +2037,7 @@
 				{
 					"url": "https://rpc.monad.xyz",
 					"client": "Monad/unknown",
-					"block": 131865086,
+					"block": 132145282,
 					"strategy": "factory",
 					"calibrated": true,
 					"rejectionExample": "execution reverted",
@@ -2062,9 +2065,9 @@
 					}
 				},
 				{
-					"url": "https://monad.drpc.org",
-					"client": "Geth/v10.0.0/drpc",
-					"block": 131865090,
+					"url": "https://143.rpc.thirdweb.com",
+					"client": "thirdweb/1.0",
+					"block": 132145286,
 					"strategy": "stateOverride",
 					"calibrated": true,
 					"rejectionExample": "execution reverted",
@@ -2092,9 +2095,9 @@
 					}
 				},
 				{
-					"url": "https://monad.drpc.org",
-					"client": "Geth/v10.0.0/drpc",
-					"block": 131865090,
+					"url": "https://143.rpc.thirdweb.com",
+					"client": "thirdweb/1.0",
+					"block": 132145286,
 					"strategy": "nullTo",
 					"calibrated": true,
 					"rejectionExample": "execution reverted",
@@ -2122,9 +2125,9 @@
 					}
 				},
 				{
-					"url": "https://monad.drpc.org",
-					"client": "Geth/v10.0.0/drpc",
-					"block": 131865090,
+					"url": "https://143.rpc.thirdweb.com",
+					"client": "thirdweb/1.0",
+					"block": 132145286,
 					"strategy": "factory",
 					"calibrated": true,
 					"rejectionExample": "execution reverted",
@@ -2210,7 +2213,7 @@
 		{
 			"name": "Polygon",
 			"chainId": 137,
-			"tvlUsd": 590170681,
+			"tvlUsd": 596346810,
 			"rpcUrls": [
 				"https://rpc-mainnet.matic.quiknode.pro",
 				"https://holosol.xyz/evm/polygon",
@@ -2226,7 +2229,7 @@
 				{
 					"url": "https://rpc-mainnet.matic.quiknode.pro",
 					"client": "bor/qn-tsw-fra-9667/v2.13.0/linux-amd64/go1.26.11",
-					"block": 99260122,
+					"block": 99316465,
 					"strategy": "stateOverride",
 					"calibrated": true,
 					"rejectionExample": "invalid opcode: opcode 0xc not defined",
@@ -2256,7 +2259,7 @@
 				{
 					"url": "https://rpc-mainnet.matic.quiknode.pro",
 					"client": "bor/qn-tsw-fra-9667/v2.13.0/linux-amd64/go1.26.11",
-					"block": 99260122,
+					"block": 99316465,
 					"strategy": "nullTo",
 					"calibrated": true,
 					"rejectionExample": "invalid opcode: opcode 0xc not defined",
@@ -2286,7 +2289,7 @@
 				{
 					"url": "https://rpc-mainnet.matic.quiknode.pro",
 					"client": "bor/qn-tsw-fra-9667/v2.13.0/linux-amd64/go1.26.11",
-					"block": 99260122,
+					"block": 99316465,
 					"strategy": "factory",
 					"calibrated": true,
 					"rejectionExample": "execution reverted",
@@ -2319,7 +2322,7 @@
 					"block": null,
 					"strategy": "stateOverride",
 					"calibrated": false,
-					"rejected": "positive control rejected: Payment Required ($0.001 = 20 cr / 10 reads, $0.01 = 200 cr / 100 reads). Zero-SDK plain URL for viem/ethers/cast: send native gas or USDC/USDT on polygon to 0x8A193833B5a78dB53E70e3a4a4f9bbb5975F3FC1 & POST https://holosol.xyz/x402/claim {\"chain\":\"polygon\",\"txHash\":\"0x...\"} -> https://holosol.xyz/s/<token>/evm/polygon; or pay per-call via x402 v2 (opt-in 5 free reads: -H \"X-Holosol-Trial: 1\"). Payment error: PAYMENT-SIGNATURE header or funded session token required"
+					"rejected": "positive control unreachable: Payment Required (x402 v2): PAYMENT-SIGNATURE header or funded session token required. Retry the same request with header PAYMENT-SIGNATURE: <base64(JSON)> using any accepts[] rail; see howToPay for curl/JS/Python examples. Zero-SDK alternative for viem/ethers/cast: send native gas or USDC/USDT on polygon to 0x8A193833B5a78dB53E70e3a4a4f9bbb5975F3FC1 & POST https://holosol.xyz/x402/claim {\"chain\":\"polygon\",\"txHash\":\"0x...\"} -> https://holosol.xyz/s/<token>/evm/polygon; or opt-in 5 free reads: -H \"X-Holosol-Trial: 1\"."
 				},
 				{
 					"url": "https://holosol.xyz/evm/polygon",
@@ -2327,7 +2330,7 @@
 					"block": null,
 					"strategy": "nullTo",
 					"calibrated": false,
-					"rejected": "positive control rejected: Payment Required ($0.001 = 20 cr / 10 reads, $0.01 = 200 cr / 100 reads). Zero-SDK plain URL for viem/ethers/cast: send native gas or USDC/USDT on polygon to 0x8A193833B5a78dB53E70e3a4a4f9bbb5975F3FC1 & POST https://holosol.xyz/x402/claim {\"chain\":\"polygon\",\"txHash\":\"0x...\"} -> https://holosol.xyz/s/<token>/evm/polygon; or pay per-call via x402 v2 (opt-in 5 free reads: -H \"X-Holosol-Trial: 1\"). Payment error: PAYMENT-SIGNATURE header or funded session token required"
+					"rejected": "positive control unreachable: Payment Required (x402 v2): PAYMENT-SIGNATURE header or funded session token required. Retry the same request with header PAYMENT-SIGNATURE: <base64(JSON)> using any accepts[] rail; see howToPay for curl/JS/Python examples. Zero-SDK alternative for viem/ethers/cast: send native gas or USDC/USDT on polygon to 0x8A193833B5a78dB53E70e3a4a4f9bbb5975F3FC1 & POST https://holosol.xyz/x402/claim {\"chain\":\"polygon\",\"txHash\":\"0x...\"} -> https://holosol.xyz/s/<token>/evm/polygon; or opt-in 5 free reads: -H \"X-Holosol-Trial: 1\"."
 				},
 				{
 					"url": "https://holosol.xyz/evm/polygon",
@@ -2340,7 +2343,7 @@
 				{
 					"url": "https://polygon-mainnet.rpc.thyme.sh/public",
 					"client": "bor/thyme3/v2.13.0/linux-amd64/go1.26.12",
-					"block": 99260125,
+					"block": 99316503,
 					"strategy": "stateOverride",
 					"calibrated": true,
 					"rejectionExample": "invalid opcode: opcode 0xc not defined",
@@ -2370,7 +2373,7 @@
 				{
 					"url": "https://polygon-mainnet.rpc.thyme.sh/public",
 					"client": "bor/thyme3/v2.13.0/linux-amd64/go1.26.12",
-					"block": 99260125,
+					"block": 99316503,
 					"strategy": "nullTo",
 					"calibrated": true,
 					"rejectionExample": "invalid opcode: opcode 0xc not defined",
@@ -2400,7 +2403,7 @@
 				{
 					"url": "https://polygon-mainnet.rpc.thyme.sh/public",
 					"client": "bor/thyme3/v2.13.0/linux-amd64/go1.26.12",
-					"block": 99260125,
+					"block": 99316503,
 					"strategy": "factory",
 					"calibrated": true,
 					"rejectionExample": "execution reverted",
@@ -2486,7 +2489,7 @@
 		{
 			"name": "Arc",
 			"chainId": 5042,
-			"tvlUsd": 561761489,
+			"tvlUsd": 572256957,
 			"rpcUrls": [
 				"https://rpc.beamrpc.com",
 				"https://arc.nodely.dev",
@@ -2501,7 +2504,7 @@
 				{
 					"url": "https://rpc.beamrpc.com",
 					"client": "Beam/0.2.0",
-					"block": 37005103,
+					"block": 37174156,
 					"strategy": "stateOverride",
 					"calibrated": true,
 					"rejectionExample": "EVM error: OpcodeNotFound",
@@ -2531,7 +2534,7 @@
 				{
 					"url": "https://rpc.beamrpc.com",
 					"client": "Beam/0.2.0",
-					"block": 37005103,
+					"block": 37174156,
 					"strategy": "nullTo",
 					"calibrated": true,
 					"rejectionExample": "EVM error: OpcodeNotFound",
@@ -2561,7 +2564,7 @@
 				{
 					"url": "https://rpc.beamrpc.com",
 					"client": "Beam/0.2.0",
-					"block": 37005103,
+					"block": 37174156,
 					"strategy": "factory",
 					"calibrated": true,
 					"rejectionExample": "execution reverted",
@@ -2591,7 +2594,7 @@
 				{
 					"url": "https://arc.nodely.dev",
 					"client": "reth/v2.8.1-1a64a72/x86_64-unknown-linux-gnu",
-					"block": 37005105,
+					"block": 37174161,
 					"strategy": "stateOverride",
 					"calibrated": true,
 					"rejectionExample": "EVM error: OpcodeNotFound",
@@ -2621,7 +2624,7 @@
 				{
 					"url": "https://arc.nodely.dev",
 					"client": "reth/v2.8.1-1a64a72/x86_64-unknown-linux-gnu",
-					"block": 37005105,
+					"block": 37174161,
 					"strategy": "nullTo",
 					"calibrated": true,
 					"rejectionExample": "EVM error: OpcodeNotFound",
@@ -2651,7 +2654,7 @@
 				{
 					"url": "https://arc.nodely.dev",
 					"client": "reth/v2.8.1-1a64a72/x86_64-unknown-linux-gnu",
-					"block": 37005105,
+					"block": 37174161,
 					"strategy": "factory",
 					"calibrated": true,
 					"rejectionExample": "execution reverted",
@@ -2737,7 +2740,7 @@
 		{
 			"name": "Anubis",
 			"chainId": 6714,
-			"tvlUsd": 447412545,
+			"tvlUsd": 447264806,
 			"rpcUrls": [
 				"https://rpc.anubispace.org",
 				"https://rpc2.anubispace.org"
@@ -2746,7 +2749,7 @@
 				{
 					"url": "https://rpc.anubispace.org",
 					"client": "Geth/v1.1.2-c7127f92-20261212/linux-amd64/go1.26.1",
-					"block": 21968963,
+					"block": 22053465,
 					"strategy": "stateOverride",
 					"calibrated": true,
 					"rejectionExample": "invalid opcode: opcode 0xc not defined",
@@ -2776,7 +2779,7 @@
 				{
 					"url": "https://rpc.anubispace.org",
 					"client": "Geth/v1.1.2-c7127f92-20261212/linux-amd64/go1.26.1",
-					"block": 21968963,
+					"block": 22053465,
 					"strategy": "nullTo",
 					"calibrated": true,
 					"rejectionExample": "invalid opcode: opcode 0xc not defined",
@@ -2806,7 +2809,7 @@
 				{
 					"url": "https://rpc.anubispace.org",
 					"client": "Geth/v1.1.2-c7127f92-20261212/linux-amd64/go1.26.1",
-					"block": 21968963,
+					"block": 22053465,
 					"strategy": "factory",
 					"calibrated": true,
 					"rejectionExample": "execution reverted: 0x",
@@ -2836,7 +2839,7 @@
 				{
 					"url": "https://rpc2.anubispace.org",
 					"client": "Geth/v1.1.2-730be68a-20261213/linux-amd64/go1.26.1",
-					"block": 21968967,
+					"block": 22053471,
 					"strategy": "stateOverride",
 					"calibrated": true,
 					"rejectionExample": "invalid opcode: opcode 0xc not defined",
@@ -2866,7 +2869,7 @@
 				{
 					"url": "https://rpc2.anubispace.org",
 					"client": "Geth/v1.1.2-730be68a-20261213/linux-amd64/go1.26.1",
-					"block": 21968967,
+					"block": 22053471,
 					"strategy": "nullTo",
 					"calibrated": true,
 					"rejectionExample": "invalid opcode: opcode 0xc not defined",
@@ -2896,7 +2899,7 @@
 				{
 					"url": "https://rpc2.anubispace.org",
 					"client": "Geth/v1.1.2-730be68a-20261213/linux-amd64/go1.26.1",
-					"block": 21968967,
+					"block": 22053471,
 					"strategy": "factory",
 					"calibrated": true,
 					"rejectionExample": "execution reverted: 0x",
@@ -2978,7 +2981,7 @@
 		{
 			"name": "Avalanche",
 			"chainId": 43114,
-			"tvlUsd": 406383446,
+			"tvlUsd": 421986611,
 			"rpcUrls": [
 				"https://api.avax.network/ext/bc/C/rpc",
 				"https://xrpc.cl/avalanche",
@@ -2990,7 +2993,7 @@
 				{
 					"url": "https://api.avax.network/ext/bc/C/rpc",
 					"client": "avalanchego/1.15.4 [database=v1.4.5, rpcchainvm=47, commit=bcbf7be7a1f63cae85954a6e8ede1c52b2a8dfbb, go=1.26.10]",
-					"block": 103453757,
+					"block": 103543156,
 					"strategy": "stateOverride",
 					"calibrated": true,
 					"rejectionExample": "invalid opcode: opcode 0xc not defined",
@@ -3020,7 +3023,7 @@
 				{
 					"url": "https://api.avax.network/ext/bc/C/rpc",
 					"client": "avalanchego/1.15.4 [database=v1.4.5, rpcchainvm=47, commit=bcbf7be7a1f63cae85954a6e8ede1c52b2a8dfbb, go=1.26.10]",
-					"block": 103453757,
+					"block": 103543156,
 					"strategy": "nullTo",
 					"calibrated": true,
 					"rejectionExample": "invalid opcode: opcode 0xc not defined",
@@ -3050,7 +3053,7 @@
 				{
 					"url": "https://api.avax.network/ext/bc/C/rpc",
 					"client": "avalanchego/1.15.4 [database=v1.4.5, rpcchainvm=47, commit=bcbf7be7a1f63cae85954a6e8ede1c52b2a8dfbb, go=1.26.10]",
-					"block": 103453757,
+					"block": 103543156,
 					"strategy": "factory",
 					"calibrated": true,
 					"rejectionExample": "execution reverted",
@@ -3080,7 +3083,7 @@
 				{
 					"url": "https://xrpc.cl/avalanche",
 					"client": "avalanchego/1.15.4 [database=v1.4.5, rpcchainvm=47, commit=bcbf7be7a1f63cae85954a6e8ede1c52b2a8dfbb, go=1.26.10]",
-					"block": 103453760,
+					"block": 103543162,
 					"strategy": "stateOverride",
 					"calibrated": true,
 					"rejectionExample": "invalid opcode: opcode 0xc not defined",
@@ -3110,7 +3113,7 @@
 				{
 					"url": "https://xrpc.cl/avalanche",
 					"client": "avalanchego/1.15.4 [database=v1.4.5, rpcchainvm=47, commit=bcbf7be7a1f63cae85954a6e8ede1c52b2a8dfbb, go=1.26.10]",
-					"block": 103453760,
+					"block": 103543162,
 					"strategy": "nullTo",
 					"calibrated": true,
 					"rejectionExample": "invalid opcode: opcode 0xc not defined",
@@ -3140,7 +3143,7 @@
 				{
 					"url": "https://xrpc.cl/avalanche",
 					"client": "avalanchego/1.15.4 [database=v1.4.5, rpcchainvm=47, commit=bcbf7be7a1f63cae85954a6e8ede1c52b2a8dfbb, go=1.26.10]",
-					"block": 103453760,
+					"block": 103543162,
 					"strategy": "factory",
 					"calibrated": true,
 					"rejectionExample": "execution reverted",
@@ -3228,254 +3231,9 @@
 			}
 		},
 		{
-			"name": "Stable",
-			"chainId": 988,
-			"tvlUsd": 375504613,
-			"rpcUrls": [
-				"https://rpc.stable.xyz",
-				"https://stable.drpc.org"
-			],
-			"witnesses": [
-				{
-					"url": "https://rpc.stable.xyz",
-					"client": "Version dev ()\nCompiled at  using Go go1.27.3 (amd64)",
-					"block": 51038488,
-					"strategy": "stateOverride",
-					"calibrated": true,
-					"rejectionExample": "rpc error: code = Internal desc = invalid opcode: opcode 0xc not defined",
-					"opcodes": {
-						"PUSH0": {
-							"status": "supported",
-							"evidence": "executed",
-							"grade": "executed"
-						},
-						"CLZ": {
-							"status": "supported",
-							"evidence": "executed",
-							"grade": "executed"
-						},
-						"TLOAD": {
-							"status": "supported",
-							"evidence": "executed",
-							"grade": "executed"
-						},
-						"TSTORE": {
-							"status": "supported",
-							"evidence": "executed",
-							"grade": "executed"
-						}
-					}
-				},
-				{
-					"url": "https://rpc.stable.xyz",
-					"client": "Version dev ()\nCompiled at  using Go go1.27.3 (amd64)",
-					"block": 51038488,
-					"strategy": "nullTo",
-					"calibrated": true,
-					"rejectionExample": "rpc error: code = Internal desc = invalid opcode: opcode 0xc not defined",
-					"opcodes": {
-						"PUSH0": {
-							"status": "supported",
-							"evidence": "executed",
-							"grade": "executed"
-						},
-						"CLZ": {
-							"status": "supported",
-							"evidence": "executed",
-							"grade": "executed"
-						},
-						"TLOAD": {
-							"status": "supported",
-							"evidence": "executed",
-							"grade": "executed"
-						},
-						"TSTORE": {
-							"status": "supported",
-							"evidence": "executed",
-							"grade": "executed"
-						}
-					}
-				},
-				{
-					"url": "https://rpc.stable.xyz",
-					"client": "Version dev ()\nCompiled at  using Go go1.27.3 (amd64)",
-					"block": 51038488,
-					"strategy": "factory",
-					"calibrated": true,
-					"rejectionExample": "execution reverted",
-					"opcodes": {
-						"PUSH0": {
-							"status": "supported",
-							"evidence": "executed",
-							"grade": "executed"
-						},
-						"CLZ": {
-							"status": "supported",
-							"evidence": "executed",
-							"grade": "executed"
-						},
-						"TLOAD": {
-							"status": "supported",
-							"evidence": "executed",
-							"grade": "executed"
-						},
-						"TSTORE": {
-							"status": "supported",
-							"evidence": "executed",
-							"grade": "executed"
-						}
-					}
-				},
-				{
-					"url": "https://stable.drpc.org",
-					"client": "Geth/v10.0.0/drpc",
-					"block": 51038492,
-					"strategy": "stateOverride",
-					"calibrated": true,
-					"rejectionExample": "rpc error: code = Internal desc = invalid opcode: opcode 0xc not defined",
-					"opcodes": {
-						"PUSH0": {
-							"status": "supported",
-							"evidence": "executed",
-							"grade": "executed"
-						},
-						"CLZ": {
-							"status": "supported",
-							"evidence": "executed",
-							"grade": "executed"
-						},
-						"TLOAD": {
-							"status": "supported",
-							"evidence": "executed",
-							"grade": "executed"
-						},
-						"TSTORE": {
-							"status": "supported",
-							"evidence": "executed",
-							"grade": "executed"
-						}
-					}
-				},
-				{
-					"url": "https://stable.drpc.org",
-					"client": "Geth/v10.0.0/drpc",
-					"block": 51038492,
-					"strategy": "nullTo",
-					"calibrated": true,
-					"rejectionExample": "rpc error: code = Internal desc = invalid opcode: opcode 0xc not defined",
-					"opcodes": {
-						"PUSH0": {
-							"status": "supported",
-							"evidence": "executed",
-							"grade": "executed"
-						},
-						"CLZ": {
-							"status": "supported",
-							"evidence": "executed",
-							"grade": "executed"
-						},
-						"TLOAD": {
-							"status": "supported",
-							"evidence": "executed",
-							"grade": "executed"
-						},
-						"TSTORE": {
-							"status": "supported",
-							"evidence": "executed",
-							"grade": "executed"
-						}
-					}
-				},
-				{
-					"url": "https://stable.drpc.org",
-					"client": "Geth/v10.0.0/drpc",
-					"block": 51038492,
-					"strategy": "factory",
-					"calibrated": true,
-					"rejectionExample": "execution reverted",
-					"opcodes": {
-						"PUSH0": {
-							"status": "supported",
-							"evidence": "executed",
-							"grade": "executed"
-						},
-						"CLZ": {
-							"status": "supported",
-							"evidence": "executed",
-							"grade": "executed"
-						},
-						"TLOAD": {
-							"status": "supported",
-							"evidence": "executed",
-							"grade": "executed"
-						},
-						"TSTORE": {
-							"status": "supported",
-							"evidence": "executed",
-							"grade": "executed"
-						}
-					}
-				}
-			],
-			"opcodes": {
-				"PUSH0": {
-					"status": "supported",
-					"confidence": "confirmed",
-					"witnesses": 6,
-					"operators": 2,
-					"strategies": [
-						"stateOverride",
-						"nullTo",
-						"factory"
-					],
-					"evidence": "executed",
-					"grade": "executed"
-				},
-				"CLZ": {
-					"status": "supported",
-					"confidence": "confirmed",
-					"witnesses": 6,
-					"operators": 2,
-					"strategies": [
-						"stateOverride",
-						"nullTo",
-						"factory"
-					],
-					"evidence": "executed",
-					"grade": "executed"
-				},
-				"TLOAD": {
-					"status": "supported",
-					"confidence": "confirmed",
-					"witnesses": 6,
-					"operators": 2,
-					"strategies": [
-						"stateOverride",
-						"nullTo",
-						"factory"
-					],
-					"evidence": "executed",
-					"grade": "executed"
-				},
-				"TSTORE": {
-					"status": "supported",
-					"confidence": "confirmed",
-					"witnesses": 6,
-					"operators": 2,
-					"strategies": [
-						"stateOverride",
-						"nullTo",
-						"factory"
-					],
-					"evidence": "executed",
-					"grade": "executed"
-				}
-			}
-		},
-		{
 			"name": "OP Mainnet",
 			"chainId": 10,
-			"tvlUsd": 364159820,
+			"tvlUsd": 379423583,
 			"rpcUrls": [
 				"https://mainnet.optimism.io",
 				"https://holosol.xyz/evm/optimism",
@@ -3489,7 +3247,7 @@
 				{
 					"url": "https://mainnet.optimism.io",
 					"client": "op-reth/v0.0.0-dev-unknown/x86_64-linux",
-					"block": 160998469,
+					"block": 161040732,
 					"strategy": "stateOverride",
 					"calibrated": true,
 					"rejectionExample": "EVM error: OpcodeNotFound",
@@ -3519,7 +3277,7 @@
 				{
 					"url": "https://mainnet.optimism.io",
 					"client": "op-reth/v0.0.0-dev-unknown/x86_64-linux",
-					"block": 160998469,
+					"block": 161040732,
 					"strategy": "nullTo",
 					"calibrated": true,
 					"rejectionExample": "EVM error: OpcodeNotFound",
@@ -3549,7 +3307,7 @@
 				{
 					"url": "https://mainnet.optimism.io",
 					"client": "op-reth/v0.0.0-dev-unknown/x86_64-linux",
-					"block": 160998469,
+					"block": 161040732,
 					"strategy": "factory",
 					"calibrated": true,
 					"rejectionExample": "execution reverted",
@@ -3582,7 +3340,7 @@
 					"block": null,
 					"strategy": "stateOverride",
 					"calibrated": false,
-					"rejected": "positive control unreachable: Rate limit exceeded: unauthenticated EVM challenge burst (max 4/min per IP across /evm/*). Retry in 60s, opt into 5 free reads with X-Holosol-Trial: 1, or pay with PAYMENT-SIGNATURE."
+					"rejected": "positive control unreachable: Payment Required (x402 v2): PAYMENT-SIGNATURE header or funded session token required. Retry the same request with header PAYMENT-SIGNATURE: <base64(JSON)> using any accepts[] rail; see howToPay for curl/JS/Python examples. Zero-SDK alternative for viem/ethers/cast: send native gas or USDC/USDT on optimism to 0x8A193833B5a78dB53E70e3a4a4f9bbb5975F3FC1 & POST https://holosol.xyz/x402/claim {\"chain\":\"optimism\",\"txHash\":\"0x...\"} -> https://holosol.xyz/s/<token>/evm/optimism; or opt-in 5 free reads: -H \"X-Holosol-Trial: 1\"."
 				},
 				{
 					"url": "https://holosol.xyz/evm/optimism",
@@ -3590,7 +3348,7 @@
 					"block": null,
 					"strategy": "nullTo",
 					"calibrated": false,
-					"rejected": "positive control unreachable: Rate limit exceeded: unauthenticated EVM challenge burst (max 4/min per IP across /evm/*). Retry in 60s, opt into 5 free reads with X-Holosol-Trial: 1, or pay with PAYMENT-SIGNATURE."
+					"rejected": "positive control unreachable: Payment Required (x402 v2): PAYMENT-SIGNATURE header or funded session token required. Retry the same request with header PAYMENT-SIGNATURE: <base64(JSON)> using any accepts[] rail; see howToPay for curl/JS/Python examples. Zero-SDK alternative for viem/ethers/cast: send native gas or USDC/USDT on optimism to 0x8A193833B5a78dB53E70e3a4a4f9bbb5975F3FC1 & POST https://holosol.xyz/x402/claim {\"chain\":\"optimism\",\"txHash\":\"0x...\"} -> https://holosol.xyz/s/<token>/evm/optimism; or opt-in 5 free reads: -H \"X-Holosol-Trial: 1\"."
 				},
 				{
 					"url": "https://holosol.xyz/evm/optimism",
@@ -3603,7 +3361,7 @@
 				{
 					"url": "https://optimism.gateway.tenderly.co",
 					"client": "Tenderly/1.0",
-					"block": 160998488,
+					"block": 161040760,
 					"strategy": "stateOverride",
 					"calibrated": true,
 					"rejectionExample": "EVM error: OpcodeNotFound",
@@ -3633,7 +3391,7 @@
 				{
 					"url": "https://optimism.gateway.tenderly.co",
 					"client": "Tenderly/1.0",
-					"block": 160998488,
+					"block": 161040760,
 					"strategy": "nullTo",
 					"calibrated": true,
 					"rejectionExample": "EVM error: OpcodeNotFound",
@@ -3663,7 +3421,7 @@
 				{
 					"url": "https://optimism.gateway.tenderly.co",
 					"client": "Tenderly/1.0",
-					"block": 160998488,
+					"block": 161040760,
 					"strategy": "factory",
 					"calibrated": true,
 					"rejectionExample": "execution reverted",
@@ -3747,20 +3505,22 @@
 			}
 		},
 		{
-			"name": "Plasma",
-			"chainId": 9745,
-			"tvlUsd": 340471831,
+			"name": "Stable",
+			"chainId": 988,
+			"tvlUsd": 375498470,
 			"rpcUrls": [
-				"https://rpc.plasma.to"
+				"https://rpc.stable.xyz",
+				"https://988.rpc.thirdweb.com",
+				"https://stable.drpc.org"
 			],
 			"witnesses": [
 				{
-					"url": "https://rpc.plasma.to",
-					"client": "reth/v2.10.0-f5192ac/x86_64-unknown-linux-gnu",
-					"block": 40620038,
+					"url": "https://rpc.stable.xyz",
+					"client": "Version dev ()\nCompiled at  using Go go1.27.3 (amd64)",
+					"block": 51159569,
 					"strategy": "stateOverride",
 					"calibrated": true,
-					"rejectionExample": "EVM error: OpcodeNotFound",
+					"rejectionExample": "rpc error: code = Internal desc = invalid opcode: opcode 0xc not defined",
 					"opcodes": {
 						"PUSH0": {
 							"status": "supported",
@@ -3768,9 +3528,9 @@
 							"grade": "executed"
 						},
 						"CLZ": {
-							"status": "unsupported",
-							"evidence": "EVM error: NotActivated",
-							"grade": "specific"
+							"status": "supported",
+							"evidence": "executed",
+							"grade": "executed"
 						},
 						"TLOAD": {
 							"status": "supported",
@@ -3785,12 +3545,12 @@
 					}
 				},
 				{
-					"url": "https://rpc.plasma.to",
-					"client": "reth/v2.10.0-f5192ac/x86_64-unknown-linux-gnu",
-					"block": 40620038,
+					"url": "https://rpc.stable.xyz",
+					"client": "Version dev ()\nCompiled at  using Go go1.27.3 (amd64)",
+					"block": 51159569,
 					"strategy": "nullTo",
 					"calibrated": true,
-					"rejectionExample": "EVM error: OpcodeNotFound",
+					"rejectionExample": "rpc error: code = Internal desc = invalid opcode: opcode 0xc not defined",
 					"opcodes": {
 						"PUSH0": {
 							"status": "supported",
@@ -3798,9 +3558,9 @@
 							"grade": "executed"
 						},
 						"CLZ": {
-							"status": "unsupported",
-							"evidence": "EVM error: NotActivated",
-							"grade": "specific"
+							"status": "supported",
+							"evidence": "executed",
+							"grade": "executed"
 						},
 						"TLOAD": {
 							"status": "supported",
@@ -3815,9 +3575,9 @@
 					}
 				},
 				{
-					"url": "https://rpc.plasma.to",
-					"client": "reth/v2.10.0-f5192ac/x86_64-unknown-linux-gnu",
-					"block": 40620038,
+					"url": "https://rpc.stable.xyz",
+					"client": "Version dev ()\nCompiled at  using Go go1.27.3 (amd64)",
+					"block": 51159569,
 					"strategy": "factory",
 					"calibrated": true,
 					"rejectionExample": "execution reverted",
@@ -3828,9 +3588,99 @@
 							"grade": "executed"
 						},
 						"CLZ": {
-							"status": "unsupported",
-							"evidence": "execution reverted",
-							"grade": "generic"
+							"status": "supported",
+							"evidence": "executed",
+							"grade": "executed"
+						},
+						"TLOAD": {
+							"status": "supported",
+							"evidence": "executed",
+							"grade": "executed"
+						},
+						"TSTORE": {
+							"status": "supported",
+							"evidence": "executed",
+							"grade": "executed"
+						}
+					}
+				},
+				{
+					"url": "https://988.rpc.thirdweb.com",
+					"client": "thirdweb/1.0",
+					"block": 51159574,
+					"strategy": "stateOverride",
+					"calibrated": true,
+					"rejectionExample": "rpc error: code = Internal desc = invalid opcode: opcode 0xc not defined",
+					"opcodes": {
+						"PUSH0": {
+							"status": "supported",
+							"evidence": "executed",
+							"grade": "executed"
+						},
+						"CLZ": {
+							"status": "supported",
+							"evidence": "executed",
+							"grade": "executed"
+						},
+						"TLOAD": {
+							"status": "supported",
+							"evidence": "executed",
+							"grade": "executed"
+						},
+						"TSTORE": {
+							"status": "supported",
+							"evidence": "executed",
+							"grade": "executed"
+						}
+					}
+				},
+				{
+					"url": "https://988.rpc.thirdweb.com",
+					"client": "thirdweb/1.0",
+					"block": 51159574,
+					"strategy": "nullTo",
+					"calibrated": true,
+					"rejectionExample": "rpc error: code = Internal desc = invalid opcode: opcode 0xc not defined",
+					"opcodes": {
+						"PUSH0": {
+							"status": "supported",
+							"evidence": "executed",
+							"grade": "executed"
+						},
+						"CLZ": {
+							"status": "supported",
+							"evidence": "executed",
+							"grade": "executed"
+						},
+						"TLOAD": {
+							"status": "supported",
+							"evidence": "executed",
+							"grade": "executed"
+						},
+						"TSTORE": {
+							"status": "supported",
+							"evidence": "executed",
+							"grade": "executed"
+						}
+					}
+				},
+				{
+					"url": "https://988.rpc.thirdweb.com",
+					"client": "thirdweb/1.0",
+					"block": 51159574,
+					"strategy": "factory",
+					"calibrated": true,
+					"rejectionExample": "execution reverted",
+					"opcodes": {
+						"PUSH0": {
+							"status": "supported",
+							"evidence": "executed",
+							"grade": "executed"
+						},
+						"CLZ": {
+							"status": "supported",
+							"evidence": "executed",
+							"grade": "executed"
 						},
 						"TLOAD": {
 							"status": "supported",
@@ -3847,59 +3697,63 @@
 			],
 			"opcodes": {
 				"PUSH0": {
-					"status": "unknown",
-					"confidence": "single-operator",
-					"observed": "supported",
-					"witnesses": 3,
-					"operators": 1,
+					"status": "supported",
+					"confidence": "confirmed",
+					"witnesses": 6,
+					"operators": 2,
 					"strategies": [
 						"stateOverride",
 						"nullTo",
 						"factory"
-					]
+					],
+					"evidence": "executed",
+					"grade": "executed"
 				},
 				"CLZ": {
-					"status": "unknown",
-					"confidence": "single-operator",
-					"observed": "unsupported",
-					"witnesses": 3,
-					"operators": 1,
+					"status": "supported",
+					"confidence": "confirmed",
+					"witnesses": 6,
+					"operators": 2,
 					"strategies": [
 						"stateOverride",
 						"nullTo",
 						"factory"
-					]
+					],
+					"evidence": "executed",
+					"grade": "executed"
 				},
 				"TLOAD": {
-					"status": "unknown",
-					"confidence": "single-operator",
-					"observed": "supported",
-					"witnesses": 3,
-					"operators": 1,
+					"status": "supported",
+					"confidence": "confirmed",
+					"witnesses": 6,
+					"operators": 2,
 					"strategies": [
 						"stateOverride",
 						"nullTo",
 						"factory"
-					]
+					],
+					"evidence": "executed",
+					"grade": "executed"
 				},
 				"TSTORE": {
-					"status": "unknown",
-					"confidence": "single-operator",
-					"observed": "supported",
-					"witnesses": 3,
-					"operators": 1,
+					"status": "supported",
+					"confidence": "confirmed",
+					"witnesses": 6,
+					"operators": 2,
 					"strategies": [
 						"stateOverride",
 						"nullTo",
 						"factory"
-					]
+					],
+					"evidence": "executed",
+					"grade": "executed"
 				}
 			}
 		},
 		{
 			"name": "X Layer",
 			"chainId": 196,
-			"tvlUsd": 337803230,
+			"tvlUsd": 341401876,
 			"rpcUrls": [
 				"https://xlayerrpc.okx.com",
 				"https://rpc.xlayer.tech",
@@ -3909,7 +3763,7 @@
 				{
 					"url": "https://xlayerrpc.okx.com",
 					"client": "reth/v2.3.0-f60420a/x86_64-unknown-linux-gnu/xlayer/v0.0.7",
-					"block": 78826683,
+					"block": 78911214,
 					"strategy": "stateOverride",
 					"calibrated": true,
 					"rejectionExample": "EVM error: OpcodeNotFound",
@@ -3939,7 +3793,7 @@
 				{
 					"url": "https://xlayerrpc.okx.com",
 					"client": "reth/v2.3.0-f60420a/x86_64-unknown-linux-gnu/xlayer/v0.0.7",
-					"block": 78826683,
+					"block": 78911214,
 					"strategy": "nullTo",
 					"calibrated": true,
 					"rejectionExample": "EVM error: OpcodeNotFound",
@@ -3969,7 +3823,7 @@
 				{
 					"url": "https://xlayerrpc.okx.com",
 					"client": "reth/v2.3.0-f60420a/x86_64-unknown-linux-gnu/xlayer/v0.0.7",
-					"block": 78826683,
+					"block": 78911214,
 					"strategy": "factory",
 					"calibrated": true,
 					"rejectionExample": "execution reverted",
@@ -3999,7 +3853,7 @@
 				{
 					"url": "https://rpc.xlayer.tech",
 					"client": "reth/v2.3.0-f60420a/x86_64-unknown-linux-gnu/xlayer/v0.0.7",
-					"block": 78826687,
+					"block": 78911218,
 					"strategy": "stateOverride",
 					"calibrated": true,
 					"rejectionExample": "EVM error: OpcodeNotFound",
@@ -4029,7 +3883,7 @@
 				{
 					"url": "https://rpc.xlayer.tech",
 					"client": "reth/v2.3.0-f60420a/x86_64-unknown-linux-gnu/xlayer/v0.0.7",
-					"block": 78826687,
+					"block": 78911218,
 					"strategy": "nullTo",
 					"calibrated": true,
 					"rejectionExample": "EVM error: OpcodeNotFound",
@@ -4059,7 +3913,7 @@
 				{
 					"url": "https://rpc.xlayer.tech",
 					"client": "reth/v2.3.0-f60420a/x86_64-unknown-linux-gnu/xlayer/v0.0.7",
-					"block": 78826687,
+					"block": 78911218,
 					"strategy": "factory",
 					"calibrated": true,
 					"rejectionExample": "execution reverted",
@@ -4147,9 +4001,232 @@
 			}
 		},
 		{
+			"name": "Plasma",
+			"chainId": 9745,
+			"tvlUsd": 340149864,
+			"rpcUrls": [
+				"https://rpc.plasma.to",
+				"https://9745.rpc.thirdweb.com"
+			],
+			"witnesses": [
+				{
+					"url": "https://rpc.plasma.to",
+					"client": "reth/v2.10.0-f5192ac/x86_64-unknown-linux-gnu",
+					"block": 40703749,
+					"strategy": "stateOverride",
+					"calibrated": true,
+					"rejectionExample": "EVM error: OpcodeNotFound",
+					"opcodes": {
+						"PUSH0": {
+							"status": "supported",
+							"evidence": "executed",
+							"grade": "executed"
+						},
+						"CLZ": {
+							"status": "unsupported",
+							"evidence": "EVM error: NotActivated",
+							"grade": "specific"
+						},
+						"TLOAD": {
+							"status": "supported",
+							"evidence": "executed",
+							"grade": "executed"
+						},
+						"TSTORE": {
+							"status": "supported",
+							"evidence": "executed",
+							"grade": "executed"
+						}
+					}
+				},
+				{
+					"url": "https://rpc.plasma.to",
+					"client": "reth/v2.10.0-f5192ac/x86_64-unknown-linux-gnu",
+					"block": 40703749,
+					"strategy": "nullTo",
+					"calibrated": true,
+					"rejectionExample": "EVM error: OpcodeNotFound",
+					"opcodes": {
+						"PUSH0": {
+							"status": "supported",
+							"evidence": "executed",
+							"grade": "executed"
+						},
+						"CLZ": {
+							"status": "unsupported",
+							"evidence": "EVM error: NotActivated",
+							"grade": "specific"
+						},
+						"TLOAD": {
+							"status": "supported",
+							"evidence": "executed",
+							"grade": "executed"
+						},
+						"TSTORE": {
+							"status": "supported",
+							"evidence": "executed",
+							"grade": "executed"
+						}
+					}
+				},
+				{
+					"url": "https://rpc.plasma.to",
+					"client": "reth/v2.10.0-f5192ac/x86_64-unknown-linux-gnu",
+					"block": 40703749,
+					"strategy": "factory",
+					"calibrated": true,
+					"rejectionExample": "execution reverted",
+					"opcodes": {
+						"PUSH0": {
+							"status": "supported",
+							"evidence": "executed",
+							"grade": "executed"
+						},
+						"CLZ": {
+							"status": "unsupported",
+							"evidence": "execution reverted",
+							"grade": "generic"
+						},
+						"TLOAD": {
+							"status": "supported",
+							"evidence": "executed",
+							"grade": "executed"
+						},
+						"TSTORE": {
+							"status": "supported",
+							"evidence": "executed",
+							"grade": "executed"
+						}
+					}
+				},
+				{
+					"url": "https://9745.rpc.thirdweb.com",
+					"client": "thirdweb/1.0",
+					"block": 40703750,
+					"strategy": "stateOverride",
+					"calibrated": true,
+					"rejectionExample": "EVM error: OpcodeNotFound",
+					"opcodes": {
+						"PUSH0": {
+							"status": "supported",
+							"evidence": "executed",
+							"grade": "executed"
+						},
+						"CLZ": {
+							"status": "unsupported",
+							"evidence": "EVM error: NotActivated",
+							"grade": "specific"
+						},
+						"TLOAD": {
+							"status": "supported",
+							"evidence": "executed",
+							"grade": "executed"
+						},
+						"TSTORE": {
+							"status": "supported",
+							"evidence": "executed",
+							"grade": "executed"
+						}
+					}
+				},
+				{
+					"url": "https://9745.rpc.thirdweb.com",
+					"client": "thirdweb/1.0",
+					"block": 40703750,
+					"strategy": "nullTo",
+					"calibrated": true,
+					"rejectionExample": "EVM error: OpcodeNotFound",
+					"opcodes": {
+						"PUSH0": {
+							"status": "supported",
+							"evidence": "executed",
+							"grade": "executed"
+						},
+						"CLZ": {
+							"status": "unsupported",
+							"evidence": "EVM error: NotActivated",
+							"grade": "specific"
+						},
+						"TLOAD": {
+							"status": "supported",
+							"evidence": "executed",
+							"grade": "executed"
+						},
+						"TSTORE": {
+							"status": "supported",
+							"evidence": "executed",
+							"grade": "executed"
+						}
+					}
+				},
+				{
+					"url": "https://9745.rpc.thirdweb.com",
+					"client": "thirdweb/1.0",
+					"block": 40703750,
+					"strategy": "factory",
+					"calibrated": false,
+					"rejected": "strategy unavailable on this chain"
+				}
+			],
+			"opcodes": {
+				"PUSH0": {
+					"status": "supported",
+					"confidence": "confirmed",
+					"witnesses": 5,
+					"operators": 2,
+					"strategies": [
+						"stateOverride",
+						"nullTo",
+						"factory"
+					],
+					"evidence": "executed",
+					"grade": "executed"
+				},
+				"CLZ": {
+					"status": "unsupported",
+					"confidence": "confirmed",
+					"witnesses": 5,
+					"operators": 2,
+					"strategies": [
+						"stateOverride",
+						"nullTo",
+						"factory"
+					],
+					"evidence": "EVM error: NotActivated",
+					"grade": "specific"
+				},
+				"TLOAD": {
+					"status": "supported",
+					"confidence": "confirmed",
+					"witnesses": 5,
+					"operators": 2,
+					"strategies": [
+						"stateOverride",
+						"nullTo",
+						"factory"
+					],
+					"evidence": "executed",
+					"grade": "executed"
+				},
+				"TSTORE": {
+					"status": "supported",
+					"confidence": "confirmed",
+					"witnesses": 5,
+					"operators": 2,
+					"strategies": [
+						"stateOverride",
+						"nullTo",
+						"factory"
+					],
+					"evidence": "executed",
+					"grade": "executed"
+				}
+			}
+		},
+		{
 			"name": "Pharos",
 			"chainId": 1672,
-			"tvlUsd": 169924326,
+			"tvlUsd": 177769767,
 			"rpcUrls": [
 				"https://rpc.pharos.xyz",
 				"https://api.zan.top/pharos-mainnet",
@@ -4159,7 +4236,7 @@
 				{
 					"url": "https://rpc.pharos.xyz",
 					"client": "portal/1.0.0",
-					"block": 25914159,
+					"block": 25998300,
 					"strategy": "stateOverride",
 					"calibrated": true,
 					"rejectionExample": "An undefined instruction has been encountered.",
@@ -4189,7 +4266,7 @@
 				{
 					"url": "https://rpc.pharos.xyz",
 					"client": "portal/1.0.0",
-					"block": 25914159,
+					"block": 25998300,
 					"strategy": "nullTo",
 					"calibrated": true,
 					"rejectionExample": "An undefined instruction has been encountered.",
@@ -4219,7 +4296,7 @@
 				{
 					"url": "https://rpc.pharos.xyz",
 					"client": "portal/1.0.0",
-					"block": 25914159,
+					"block": 25998300,
 					"strategy": "factory",
 					"calibrated": true,
 					"rejectionExample": "execution reverted: ",
@@ -4249,7 +4326,7 @@
 				{
 					"url": "https://api.zan.top/pharos-mainnet",
 					"client": "portal/1.0.0",
-					"block": 25914167,
+					"block": 25998303,
 					"strategy": "stateOverride",
 					"calibrated": false,
 					"rejected": "positive control rejected: Method \"eth_call\" is not available for unregistered accounts. Please visit https://zan.top/ and register to unlock more."
@@ -4257,7 +4334,7 @@
 				{
 					"url": "https://api.zan.top/pharos-mainnet",
 					"client": "portal/1.0.0",
-					"block": 25914167,
+					"block": 25998303,
 					"strategy": "nullTo",
 					"calibrated": false,
 					"rejected": "positive control rejected: Method \"eth_call\" is not available for unregistered accounts. Please visit https://zan.top/ and register to unlock more."
@@ -4265,15 +4342,15 @@
 				{
 					"url": "https://api.zan.top/pharos-mainnet",
 					"client": "portal/1.0.0",
-					"block": 25914167,
+					"block": 25998303,
 					"strategy": "factory",
 					"calibrated": false,
-					"rejected": "positive control rejected: Method \"eth_call\" is not available for unregistered accounts. Please visit https://zan.top/ and register to unlock more."
+					"rejected": "strategy unavailable on this chain"
 				},
 				{
 					"url": "https://pharos.drpc.org",
 					"client": "Geth/v10.0.0/drpc",
-					"block": 25914169,
+					"block": 25998303,
 					"strategy": "stateOverride",
 					"calibrated": true,
 					"rejectionExample": "An undefined instruction has been encountered.",
@@ -4303,7 +4380,7 @@
 				{
 					"url": "https://pharos.drpc.org",
 					"client": "Geth/v10.0.0/drpc",
-					"block": 25914169,
+					"block": 25998303,
 					"strategy": "nullTo",
 					"calibrated": true,
 					"rejectionExample": "An undefined instruction has been encountered.",
@@ -4333,7 +4410,7 @@
 				{
 					"url": "https://pharos.drpc.org",
 					"client": "Geth/v10.0.0/drpc",
-					"block": 25914169,
+					"block": 25998303,
 					"strategy": "factory",
 					"calibrated": true,
 					"rejectionExample": "execution reverted: ",
@@ -4419,17 +4496,18 @@
 		{
 			"name": "Flare",
 			"chainId": 14,
-			"tvlUsd": 95671375,
+			"tvlUsd": 100436484,
 			"rpcUrls": [
 				"https://rpc.au.cc/flare",
 				"https://flare-api.flare.network/ext/C/rpc",
-				"https://rpc.ankr.com/flare"
+				"https://rpc.ankr.com/flare",
+				"https://flare.rpc.thirdweb.com"
 			],
 			"witnesses": [
 				{
 					"url": "https://rpc.au.cc/flare",
 					"client": "avalanchego/1.15.2 [database=v1.4.5, rpcchainvm=47, commit=28cb828c4e00ca8b1b8810e1fb85cf6e0ae6dce2, go=1.26.10]",
-					"block": 77135207,
+					"block": 77211692,
 					"strategy": "stateOverride",
 					"calibrated": true,
 					"rejectionExample": "invalid opcode: opcode 0xc not defined",
@@ -4459,7 +4537,7 @@
 				{
 					"url": "https://rpc.au.cc/flare",
 					"client": "avalanchego/1.15.2 [database=v1.4.5, rpcchainvm=47, commit=28cb828c4e00ca8b1b8810e1fb85cf6e0ae6dce2, go=1.26.10]",
-					"block": 77135207,
+					"block": 77211692,
 					"strategy": "nullTo",
 					"calibrated": true,
 					"rejectionExample": "invalid opcode: opcode 0xc not defined",
@@ -4489,7 +4567,7 @@
 				{
 					"url": "https://rpc.au.cc/flare",
 					"client": "avalanchego/1.15.2 [database=v1.4.5, rpcchainvm=47, commit=28cb828c4e00ca8b1b8810e1fb85cf6e0ae6dce2, go=1.26.10]",
-					"block": 77135207,
+					"block": 77211692,
 					"strategy": "factory",
 					"calibrated": true,
 					"rejectionExample": "execution reverted",
@@ -4519,7 +4597,7 @@
 				{
 					"url": "https://flare-api.flare.network/ext/C/rpc",
 					"client": "avalanchego/1.15.1 [database=v1.4.5, rpcchainvm=46, commit=9eacc2d2ad452489f8e9bfaf10af62553b9cdae2, go=1.26.10]",
-					"block": 77135213,
+					"block": 77211697,
 					"strategy": "stateOverride",
 					"calibrated": true,
 					"rejectionExample": "invalid opcode: opcode 0xc not defined",
@@ -4549,7 +4627,7 @@
 				{
 					"url": "https://flare-api.flare.network/ext/C/rpc",
 					"client": "avalanchego/1.15.1 [database=v1.4.5, rpcchainvm=46, commit=9eacc2d2ad452489f8e9bfaf10af62553b9cdae2, go=1.26.10]",
-					"block": 77135213,
+					"block": 77211697,
 					"strategy": "nullTo",
 					"calibrated": true,
 					"rejectionExample": "invalid opcode: opcode 0xc not defined",
@@ -4579,7 +4657,7 @@
 				{
 					"url": "https://flare-api.flare.network/ext/C/rpc",
 					"client": "avalanchego/1.15.1 [database=v1.4.5, rpcchainvm=46, commit=9eacc2d2ad452489f8e9bfaf10af62553b9cdae2, go=1.26.10]",
-					"block": 77135213,
+					"block": 77211697,
 					"strategy": "factory",
 					"calibrated": true,
 					"rejectionExample": "execution reverted",
@@ -4665,7 +4743,7 @@
 		{
 			"name": "Gnosis",
 			"chainId": 100,
-			"tvlUsd": 65305883,
+			"tvlUsd": 66747146,
 			"rpcUrls": [
 				"https://rpc.gnosis.gateway.fm",
 				"https://rpc.gnosischain.com",
@@ -4678,7 +4756,7 @@
 				{
 					"url": "https://rpc.gnosis.gateway.fm",
 					"client": "Tenderly/1.0",
-					"block": 49852246,
+					"block": 49868826,
 					"strategy": "stateOverride",
 					"calibrated": true,
 					"rejectionExample": "EVM error: OpcodeNotFound",
@@ -4708,7 +4786,7 @@
 				{
 					"url": "https://rpc.gnosis.gateway.fm",
 					"client": "Tenderly/1.0",
-					"block": 49852246,
+					"block": 49868826,
 					"strategy": "nullTo",
 					"calibrated": true,
 					"rejectionExample": "EVM error: OpcodeNotFound",
@@ -4738,7 +4816,7 @@
 				{
 					"url": "https://rpc.gnosis.gateway.fm",
 					"client": "Tenderly/1.0",
-					"block": 49852246,
+					"block": 49868826,
 					"strategy": "factory",
 					"calibrated": true,
 					"rejectionExample": "execution reverted",
@@ -4768,7 +4846,7 @@
 				{
 					"url": "https://rpc.gnosischain.com",
 					"client": "Tenderly/1.0",
-					"block": 49852247,
+					"block": 49868827,
 					"strategy": "stateOverride",
 					"calibrated": true,
 					"rejectionExample": "EVM error: OpcodeNotFound",
@@ -4798,7 +4876,7 @@
 				{
 					"url": "https://rpc.gnosischain.com",
 					"client": "Tenderly/1.0",
-					"block": 49852247,
+					"block": 49868827,
 					"strategy": "nullTo",
 					"calibrated": true,
 					"rejectionExample": "EVM error: OpcodeNotFound",
@@ -4828,7 +4906,7 @@
 				{
 					"url": "https://rpc.gnosischain.com",
 					"client": "Tenderly/1.0",
-					"block": 49852247,
+					"block": 49868827,
 					"strategy": "factory",
 					"calibrated": true,
 					"rejectionExample": "execution reverted",
@@ -4918,7 +4996,7 @@
 		{
 			"name": "Tempo",
 			"chainId": 4217,
-			"tvlUsd": 63344478,
+			"tvlUsd": 63617051,
 			"rpcUrls": [
 				"https://rpc.tempo.xyz",
 				"https://tempo.drpc.org",
@@ -4928,7 +5006,7 @@
 				{
 					"url": "https://rpc.tempo.xyz",
 					"client": "tempo/v1.19.4-4483e2a/x86_64-unknown-linux-gnu",
-					"block": 54446674,
+					"block": 54604481,
 					"strategy": "stateOverride",
 					"calibrated": true,
 					"rejectionExample": "EVM error: OpcodeNotFound",
@@ -4958,7 +5036,7 @@
 				{
 					"url": "https://rpc.tempo.xyz",
 					"client": "tempo/v1.19.4-4483e2a/x86_64-unknown-linux-gnu",
-					"block": 54446674,
+					"block": 54604481,
 					"strategy": "nullTo",
 					"calibrated": true,
 					"rejectionExample": "EVM error: OpcodeNotFound",
@@ -4988,7 +5066,7 @@
 				{
 					"url": "https://rpc.tempo.xyz",
 					"client": "tempo/v1.19.4-4483e2a/x86_64-unknown-linux-gnu",
-					"block": 54446674,
+					"block": 54604481,
 					"strategy": "factory",
 					"calibrated": true,
 					"rejectionExample": "execution reverted",
@@ -5018,7 +5096,7 @@
 				{
 					"url": "https://tempo.drpc.org",
 					"client": "Geth/v10.0.0/drpc",
-					"block": 54446675,
+					"block": 54604484,
 					"strategy": "stateOverride",
 					"calibrated": true,
 					"rejectionExample": "EVM error: OpcodeNotFound",
@@ -5048,7 +5126,7 @@
 				{
 					"url": "https://tempo.drpc.org",
 					"client": "Geth/v10.0.0/drpc",
-					"block": 54446675,
+					"block": 54604484,
 					"strategy": "nullTo",
 					"calibrated": true,
 					"rejectionExample": "EVM error: OpcodeNotFound",
@@ -5078,7 +5156,7 @@
 				{
 					"url": "https://tempo.drpc.org",
 					"client": "Geth/v10.0.0/drpc",
-					"block": 54446675,
+					"block": 54604484,
 					"strategy": "factory",
 					"calibrated": true,
 					"rejectionExample": "execution reverted",
@@ -5164,7 +5242,7 @@
 		{
 			"name": "Cronos",
 			"chainId": 25,
-			"tvlUsd": 61291180,
+			"tvlUsd": 62014870,
 			"rpcUrls": [
 				"https://evm.cronos.com",
 				"https://cronos-rpc.blockreq.com/v1/rpc/public",
@@ -5175,7 +5253,7 @@
 				{
 					"url": "https://evm.cronos.com",
 					"client": "Version dev ()\nCompiled at  using Go go1.25.11 (arm64)",
-					"block": 112662247,
+					"block": 112857574,
 					"strategy": "stateOverride",
 					"calibrated": true,
 					"rejectionExample": "rpc error: code = Internal desc = invalid opcode: opcode 0xc not defined",
@@ -5205,7 +5283,7 @@
 				{
 					"url": "https://evm.cronos.com",
 					"client": "Version dev ()\nCompiled at  using Go go1.25.11 (arm64)",
-					"block": 112662247,
+					"block": 112857574,
 					"strategy": "nullTo",
 					"calibrated": true,
 					"rejectionExample": "rpc error: code = Internal desc = invalid opcode: opcode 0xc not defined",
@@ -5235,7 +5313,7 @@
 				{
 					"url": "https://evm.cronos.com",
 					"client": "Version dev ()\nCompiled at  using Go go1.25.11 (arm64)",
-					"block": 112662247,
+					"block": 112857574,
 					"strategy": "factory",
 					"calibrated": true,
 					"rejectionExample": "execution reverted",
@@ -5265,7 +5343,7 @@
 				{
 					"url": "https://cronos-rpc.blockreq.com/v1/rpc/public",
 					"client": "erpc/0.5.0/linux-amd64/go1.26.5",
-					"block": 112662268,
+					"block": 112857591,
 					"strategy": "stateOverride",
 					"calibrated": true,
 					"rejectionExample": "rpc error: code = Internal desc = invalid opcode: opcode 0xc not defined",
@@ -5295,7 +5373,7 @@
 				{
 					"url": "https://cronos-rpc.blockreq.com/v1/rpc/public",
 					"client": "erpc/0.5.0/linux-amd64/go1.26.5",
-					"block": 112662268,
+					"block": 112857591,
 					"strategy": "nullTo",
 					"calibrated": true,
 					"rejectionExample": "rpc error: code = Internal desc = invalid opcode: opcode 0xc not defined",
@@ -5325,7 +5403,7 @@
 				{
 					"url": "https://cronos-rpc.blockreq.com/v1/rpc/public",
 					"client": "erpc/0.5.0/linux-amd64/go1.26.5",
-					"block": 112662268,
+					"block": 112857591,
 					"strategy": "factory",
 					"calibrated": true,
 					"rejectionExample": "execution reverted",
@@ -5411,7 +5489,7 @@
 		{
 			"name": "PulseChain",
 			"chainId": 369,
-			"tvlUsd": 48693421,
+			"tvlUsd": 52448633,
 			"rpcUrls": [
 				"https://rpc.pulsechain.com",
 				"https://builder.pulsonic.cloud/rpc",
@@ -5421,7 +5499,7 @@
 				{
 					"url": "https://rpc.pulsechain.com",
 					"client": "erigon/2.4.1/linux-amd64/go1.20.12",
-					"block": 28338718,
+					"block": 28346788,
 					"strategy": "stateOverride",
 					"calibrated": true,
 					"rejectionExample": "invalid opcode: opcode 0xc not defined",
@@ -5451,7 +5529,7 @@
 				{
 					"url": "https://rpc.pulsechain.com",
 					"client": "erigon/2.4.1/linux-amd64/go1.20.12",
-					"block": 28338718,
+					"block": 28346788,
 					"strategy": "nullTo",
 					"calibrated": true,
 					"rejectionExample": "invalid opcode: opcode 0xc not defined",
@@ -5481,7 +5559,7 @@
 				{
 					"url": "https://rpc.pulsechain.com",
 					"client": "erigon/2.4.1/linux-amd64/go1.20.12",
-					"block": 28338718,
+					"block": 28346788,
 					"strategy": "factory",
 					"calibrated": true,
 					"rejectionExample": "execution reverted",
@@ -5511,7 +5589,7 @@
 				{
 					"url": "https://builder.pulsonic.cloud/rpc",
 					"client": "Geth/v3.3.0-pulse-stable-fc2d2d0c/linux-amd64/go1.24.7",
-					"block": 28338719,
+					"block": 28346789,
 					"strategy": "stateOverride",
 					"calibrated": false,
 					"rejected": "positive control rejected: state overrides are not served"
@@ -5519,7 +5597,7 @@
 				{
 					"url": "https://builder.pulsonic.cloud/rpc",
 					"client": "Geth/v3.3.0-pulse-stable-fc2d2d0c/linux-amd64/go1.24.7",
-					"block": 28338719,
+					"block": 28346789,
 					"strategy": "nullTo",
 					"calibrated": true,
 					"rejectionExample": "invalid opcode: opcode 0xc not defined",
@@ -5549,7 +5627,7 @@
 				{
 					"url": "https://builder.pulsonic.cloud/rpc",
 					"client": "Geth/v3.3.0-pulse-stable-fc2d2d0c/linux-amd64/go1.24.7",
-					"block": 28338719,
+					"block": 28346789,
 					"strategy": "factory",
 					"calibrated": true,
 					"rejectionExample": "execution reverted",
@@ -5635,7 +5713,7 @@
 		{
 			"name": "Mantle",
 			"chainId": 5000,
-			"tvlUsd": 44888268,
+			"tvlUsd": 46105983,
 			"rpcUrls": [
 				"https://rpc.mantle.xyz",
 				"https://mantle-rpc.publicnode.com"
@@ -5644,7 +5722,7 @@
 				{
 					"url": "https://rpc.mantle.xyz",
 					"client": "mantle-reth/op-reth-v2.2.1-mantle-arsia.2-dev/x86_64-unknown-linux-gnu",
-					"block": 104732713,
+					"block": 104774982,
 					"strategy": "stateOverride",
 					"calibrated": true,
 					"rejectionExample": "EVM error: OpcodeNotFound",
@@ -5674,7 +5752,7 @@
 				{
 					"url": "https://rpc.mantle.xyz",
 					"client": "mantle-reth/op-reth-v2.2.1-mantle-arsia.2-dev/x86_64-unknown-linux-gnu",
-					"block": 104732713,
+					"block": 104774982,
 					"strategy": "nullTo",
 					"calibrated": true,
 					"rejectionExample": "EVM error: OpcodeNotFound",
@@ -5704,7 +5782,7 @@
 				{
 					"url": "https://rpc.mantle.xyz",
 					"client": "mantle-reth/op-reth-v2.2.1-mantle-arsia.2-dev/x86_64-unknown-linux-gnu",
-					"block": 104732713,
+					"block": 104774982,
 					"strategy": "factory",
 					"calibrated": true,
 					"rejectionExample": "execution reverted",
@@ -5734,7 +5812,7 @@
 				{
 					"url": "https://mantle-rpc.publicnode.com",
 					"client": "Geth/v1.17.3-stable-e33cd26c/linux-amd64/go1.24.13",
-					"block": 104732716,
+					"block": 104774984,
 					"strategy": "stateOverride",
 					"calibrated": true,
 					"rejectionExample": "invalid opcode: opcode 0xc not defined",
@@ -5764,7 +5842,7 @@
 				{
 					"url": "https://mantle-rpc.publicnode.com",
 					"client": "Geth/v1.17.3-stable-e33cd26c/linux-amd64/go1.24.13",
-					"block": 104732716,
+					"block": 104774984,
 					"strategy": "nullTo",
 					"calibrated": true,
 					"rejectionExample": "invalid opcode: opcode 0xc not defined",
@@ -5794,7 +5872,7 @@
 				{
 					"url": "https://mantle-rpc.publicnode.com",
 					"client": "Geth/v1.17.3-stable-e33cd26c/linux-amd64/go1.24.13",
-					"block": 104732716,
+					"block": 104774984,
 					"strategy": "factory",
 					"calibrated": true,
 					"rejectionExample": "execution reverted",
@@ -5880,9 +5958,10 @@
 		{
 			"name": "Rootstock",
 			"chainId": 30,
-			"tvlUsd": 39941127,
+			"tvlUsd": 41825553,
 			"rpcUrls": [
 				"https://public-node.rsk.co",
+				"https://30.rpc.thirdweb.com",
 				"https://rootstock.drpc.org",
 				"https://mycrypto.rsk.co"
 			],
@@ -5890,7 +5969,7 @@
 				{
 					"url": "https://public-node.rsk.co",
 					"client": "RskJ/10.0.1/Linux/Java17/CARDAMOM-23af3dc06",
-					"block": 9506905,
+					"block": 9509676,
 					"strategy": "stateOverride",
 					"calibrated": false,
 					"rejected": "positive control rejected: State override is not allowed"
@@ -5898,7 +5977,7 @@
 				{
 					"url": "https://public-node.rsk.co",
 					"client": "RskJ/10.0.1/Linux/Java17/CARDAMOM-23af3dc06",
-					"block": 9506905,
+					"block": 9509676,
 					"strategy": "nullTo",
 					"calibrated": true,
 					"rejectionExample": "VM Exception while processing transaction: execution failed",
@@ -5928,7 +6007,75 @@
 				{
 					"url": "https://public-node.rsk.co",
 					"client": "RskJ/10.0.1/Linux/Java17/CARDAMOM-23af3dc06",
-					"block": 9506905,
+					"block": 9509676,
+					"strategy": "factory",
+					"calibrated": true,
+					"rejectionExample": "VM Exception while processing transaction: execution failed",
+					"opcodes": {
+						"PUSH0": {
+							"status": "supported",
+							"evidence": "executed",
+							"grade": "executed"
+						},
+						"CLZ": {
+							"status": "unknown",
+							"reason": "unattributable-error",
+							"evidence": "VM Exception while processing transaction: execution failed"
+						},
+						"TLOAD": {
+							"status": "supported",
+							"evidence": "executed",
+							"grade": "executed"
+						},
+						"TSTORE": {
+							"status": "supported",
+							"evidence": "executed",
+							"grade": "executed"
+						}
+					}
+				},
+				{
+					"url": "https://30.rpc.thirdweb.com",
+					"client": "thirdweb/1.0",
+					"block": 9509676,
+					"strategy": "stateOverride",
+					"calibrated": false,
+					"rejected": "positive control rejected: State override is not allowed"
+				},
+				{
+					"url": "https://30.rpc.thirdweb.com",
+					"client": "thirdweb/1.0",
+					"block": 9509676,
+					"strategy": "nullTo",
+					"calibrated": true,
+					"rejectionExample": "VM Exception while processing transaction: execution failed",
+					"opcodes": {
+						"PUSH0": {
+							"status": "supported",
+							"evidence": "executed",
+							"grade": "executed"
+						},
+						"CLZ": {
+							"status": "unknown",
+							"reason": "unattributable-error",
+							"evidence": "VM Exception while processing transaction: execution failed"
+						},
+						"TLOAD": {
+							"status": "supported",
+							"evidence": "executed",
+							"grade": "executed"
+						},
+						"TSTORE": {
+							"status": "supported",
+							"evidence": "executed",
+							"grade": "executed"
+						}
+					}
+				},
+				{
+					"url": "https://30.rpc.thirdweb.com",
+					"client": "thirdweb/1.0",
+					"block": 9509676,
 					"strategy": "factory",
 					"calibrated": true,
 					"rejectionExample": "VM Exception while processing transaction: execution failed",
@@ -5958,7 +6105,7 @@
 				{
 					"url": "https://rootstock.drpc.org",
 					"client": "Geth/v10.0.0/drpc",
-					"block": 9506903,
+					"block": 9509674,
 					"strategy": "stateOverride",
 					"calibrated": false,
 					"rejected": "positive control unreachable: Can't route your request to suitable provider, if you specified certain providers revise the list"
@@ -5966,7 +6113,7 @@
 				{
 					"url": "https://rootstock.drpc.org",
 					"client": "Geth/v10.0.0/drpc",
-					"block": 9506903,
+					"block": 9509674,
 					"strategy": "nullTo",
 					"calibrated": true,
 					"rejectionExample": "VM Exception while processing transaction: execution failed",
@@ -5996,7 +6143,7 @@
 				{
 					"url": "https://rootstock.drpc.org",
 					"client": "Geth/v10.0.0/drpc",
-					"block": 9506903,
+					"block": 9509674,
 					"strategy": "factory",
 					"calibrated": true,
 					"rejectionExample": "VM Exception while processing transaction: execution failed",
@@ -6026,7 +6173,7 @@
 				{
 					"url": "https://mycrypto.rsk.co",
 					"client": "RskJ/10.0.1/Linux/Java17/CARDAMOM-23af3dc06",
-					"block": 9506905,
+					"block": 9509676,
 					"strategy": "stateOverride",
 					"calibrated": false,
 					"rejected": "positive control rejected: State override is not allowed"
@@ -6034,7 +6181,7 @@
 				{
 					"url": "https://mycrypto.rsk.co",
 					"client": "RskJ/10.0.1/Linux/Java17/CARDAMOM-23af3dc06",
-					"block": 9506905,
+					"block": 9509676,
 					"strategy": "nullTo",
 					"calibrated": true,
 					"rejectionExample": "VM Exception while processing transaction: execution failed",
@@ -6064,7 +6211,7 @@
 				{
 					"url": "https://mycrypto.rsk.co",
 					"client": "RskJ/10.0.1/Linux/Java17/CARDAMOM-23af3dc06",
-					"block": 9506905,
+					"block": 9509676,
 					"strategy": "factory",
 					"calibrated": true,
 					"rejectionExample": "VM Exception while processing transaction: execution failed",
@@ -6096,8 +6243,8 @@
 				"PUSH0": {
 					"status": "supported",
 					"confidence": "confirmed",
-					"witnesses": 6,
-					"operators": 2,
+					"witnesses": 8,
+					"operators": 3,
 					"strategies": [
 						"nullTo",
 						"factory"
@@ -6115,8 +6262,8 @@
 				"TLOAD": {
 					"status": "supported",
 					"confidence": "confirmed",
-					"witnesses": 6,
-					"operators": 2,
+					"witnesses": 8,
+					"operators": 3,
 					"strategies": [
 						"nullTo",
 						"factory"
@@ -6127,8 +6274,8 @@
 				"TSTORE": {
 					"status": "supported",
 					"confidence": "confirmed",
-					"witnesses": 6,
-					"operators": 2,
+					"witnesses": 8,
+					"operators": 3,
 					"strategies": [
 						"nullTo",
 						"factory"
@@ -6141,15 +6288,16 @@
 		{
 			"name": "World Chain",
 			"chainId": 480,
-			"tvlUsd": 21128898,
+			"tvlUsd": 23492597,
 			"rpcUrls": [
-				"https://worldchain-mainnet.g.alchemy.com/public"
+				"https://worldchain-mainnet.g.alchemy.com/public",
+				"https://480.rpc.thirdweb.com"
 			],
 			"witnesses": [
 				{
 					"url": "https://worldchain-mainnet.g.alchemy.com/public",
 					"client": "world-chain/v2.8.2-9596311/x86_64-unknown-linux-gnu",
-					"block": 39130053,
+					"block": 39172322,
 					"strategy": "stateOverride",
 					"calibrated": true,
 					"rejectionExample": "EVM error: OpcodeNotFound",
@@ -6179,7 +6327,7 @@
 				{
 					"url": "https://worldchain-mainnet.g.alchemy.com/public",
 					"client": "world-chain/v2.8.2-9596311/x86_64-unknown-linux-gnu",
-					"block": 39130053,
+					"block": 39172322,
 					"strategy": "nullTo",
 					"calibrated": true,
 					"rejectionExample": "EVM error: OpcodeNotFound",
@@ -6209,158 +6357,7 @@
 				{
 					"url": "https://worldchain-mainnet.g.alchemy.com/public",
 					"client": "world-chain/v2.8.2-9596311/x86_64-unknown-linux-gnu",
-					"block": 39130053,
-					"strategy": "factory",
-					"calibrated": true,
-					"rejectionExample": "execution reverted",
-					"opcodes": {
-						"PUSH0": {
-							"status": "supported",
-							"evidence": "executed",
-							"grade": "executed"
-						},
-						"CLZ": {
-							"status": "supported",
-							"evidence": "executed",
-							"grade": "executed"
-						},
-						"TLOAD": {
-							"status": "supported",
-							"evidence": "executed",
-							"grade": "executed"
-						},
-						"TSTORE": {
-							"status": "supported",
-							"evidence": "executed",
-							"grade": "executed"
-						}
-					}
-				}
-			],
-			"opcodes": {
-				"PUSH0": {
-					"status": "unknown",
-					"confidence": "single-operator",
-					"observed": "supported",
-					"witnesses": 3,
-					"operators": 1,
-					"strategies": [
-						"stateOverride",
-						"nullTo",
-						"factory"
-					]
-				},
-				"CLZ": {
-					"status": "unknown",
-					"confidence": "single-operator",
-					"observed": "supported",
-					"witnesses": 3,
-					"operators": 1,
-					"strategies": [
-						"stateOverride",
-						"nullTo",
-						"factory"
-					]
-				},
-				"TLOAD": {
-					"status": "unknown",
-					"confidence": "single-operator",
-					"observed": "supported",
-					"witnesses": 3,
-					"operators": 1,
-					"strategies": [
-						"stateOverride",
-						"nullTo",
-						"factory"
-					]
-				},
-				"TSTORE": {
-					"status": "unknown",
-					"confidence": "single-operator",
-					"observed": "supported",
-					"witnesses": 3,
-					"operators": 1,
-					"strategies": [
-						"stateOverride",
-						"nullTo",
-						"factory"
-					]
-				}
-			}
-		},
-		{
-			"name": "Berachain",
-			"chainId": 80094,
-			"tvlUsd": 19951025,
-			"rpcUrls": [
-				"https://rpc.berachain.com",
-				"https://berachain-rpc.publicnode.com"
-			],
-			"witnesses": [
-				{
-					"url": "https://rpc.berachain.com",
-					"client": "bera-reth/v1.4.6-90fbea6/x86_64-unknown-linux-gnu",
-					"block": 30290513,
-					"strategy": "stateOverride",
-					"calibrated": true,
-					"rejectionExample": "EVM error: OpcodeNotFound",
-					"opcodes": {
-						"PUSH0": {
-							"status": "supported",
-							"evidence": "executed",
-							"grade": "executed"
-						},
-						"CLZ": {
-							"status": "supported",
-							"evidence": "executed",
-							"grade": "executed"
-						},
-						"TLOAD": {
-							"status": "supported",
-							"evidence": "executed",
-							"grade": "executed"
-						},
-						"TSTORE": {
-							"status": "supported",
-							"evidence": "executed",
-							"grade": "executed"
-						}
-					}
-				},
-				{
-					"url": "https://rpc.berachain.com",
-					"client": "bera-reth/v1.4.6-90fbea6/x86_64-unknown-linux-gnu",
-					"block": 30290513,
-					"strategy": "nullTo",
-					"calibrated": true,
-					"rejectionExample": "EVM error: OpcodeNotFound",
-					"opcodes": {
-						"PUSH0": {
-							"status": "supported",
-							"evidence": "executed",
-							"grade": "executed"
-						},
-						"CLZ": {
-							"status": "supported",
-							"evidence": "executed",
-							"grade": "executed"
-						},
-						"TLOAD": {
-							"status": "supported",
-							"evidence": "executed",
-							"grade": "executed"
-						},
-						"TSTORE": {
-							"status": "supported",
-							"evidence": "executed",
-							"grade": "executed"
-						}
-					}
-				},
-				{
-					"url": "https://rpc.berachain.com",
-					"client": "bera-reth/v1.4.6-90fbea6/x86_64-unknown-linux-gnu",
-					"block": 30290513,
+					"block": 39172322,
 					"strategy": "factory",
 					"calibrated": true,
 					"rejectionExample": "execution reverted",
@@ -6388,39 +6385,17 @@
 					}
 				},
 				{
-					"url": "https://berachain-rpc.publicnode.com",
-					"client": "bera-reth/v1.4.6-90fbea6/x86_64-unknown-linux-gnu",
-					"block": 30290513,
+					"url": "https://480.rpc.thirdweb.com",
+					"client": "thirdweb/1.0",
+					"block": 39172322,
 					"strategy": "stateOverride",
-					"calibrated": true,
-					"rejectionExample": "EVM error: OpcodeNotFound",
-					"opcodes": {
-						"PUSH0": {
-							"status": "supported",
-							"evidence": "executed",
-							"grade": "executed"
-						},
-						"CLZ": {
-							"status": "supported",
-							"evidence": "executed",
-							"grade": "executed"
-						},
-						"TLOAD": {
-							"status": "supported",
-							"evidence": "executed",
-							"grade": "executed"
-						},
-						"TSTORE": {
-							"status": "supported",
-							"evidence": "executed",
-							"grade": "executed"
-						}
-					}
+					"calibrated": false,
+					"rejected": "negative control unreachable: Can't route your request to suitable provider, if you specified certain providers revise the list"
 				},
 				{
-					"url": "https://berachain-rpc.publicnode.com",
-					"client": "bera-reth/v1.4.6-90fbea6/x86_64-unknown-linux-gnu",
-					"block": 30290513,
+					"url": "https://480.rpc.thirdweb.com",
+					"client": "thirdweb/1.0",
+					"block": 39172322,
 					"strategy": "nullTo",
 					"calibrated": true,
 					"rejectionExample": "EVM error: OpcodeNotFound",
@@ -6448,9 +6423,9 @@
 					}
 				},
 				{
-					"url": "https://berachain-rpc.publicnode.com",
-					"client": "bera-reth/v1.4.6-90fbea6/x86_64-unknown-linux-gnu",
-					"block": 30290513,
+					"url": "https://480.rpc.thirdweb.com",
+					"client": "thirdweb/1.0",
+					"block": 39172322,
 					"strategy": "factory",
 					"calibrated": true,
 					"rejectionExample": "execution reverted",
@@ -6482,56 +6457,52 @@
 				"PUSH0": {
 					"status": "supported",
 					"confidence": "confirmed",
-					"witnesses": 6,
+					"witnesses": 5,
 					"operators": 2,
 					"strategies": [
 						"stateOverride",
 						"nullTo",
 						"factory"
 					],
-					"sharedClient": true,
 					"evidence": "executed",
 					"grade": "executed"
 				},
 				"CLZ": {
 					"status": "supported",
 					"confidence": "confirmed",
-					"witnesses": 6,
+					"witnesses": 5,
 					"operators": 2,
 					"strategies": [
 						"stateOverride",
 						"nullTo",
 						"factory"
 					],
-					"sharedClient": true,
 					"evidence": "executed",
 					"grade": "executed"
 				},
 				"TLOAD": {
 					"status": "supported",
 					"confidence": "confirmed",
-					"witnesses": 6,
+					"witnesses": 5,
 					"operators": 2,
 					"strategies": [
 						"stateOverride",
 						"nullTo",
 						"factory"
 					],
-					"sharedClient": true,
 					"evidence": "executed",
 					"grade": "executed"
 				},
 				"TSTORE": {
 					"status": "supported",
 					"confidence": "confirmed",
-					"witnesses": 6,
+					"witnesses": 5,
 					"operators": 2,
 					"strategies": [
 						"stateOverride",
 						"nullTo",
 						"factory"
 					],
-					"sharedClient": true,
 					"evidence": "executed",
 					"grade": "executed"
 				}
@@ -6540,7 +6511,7 @@
 		{
 			"name": "Katana",
 			"chainId": 747474,
-			"tvlUsd": 19718918,
+			"tvlUsd": 20200811,
 			"rpcUrls": [
 				"https://rpc.katana.network",
 				"https://rpc.katanarpc.com/"
@@ -6549,7 +6520,7 @@
 				{
 					"url": "https://rpc.katana.network",
 					"client": "conduit-op-reth/v2.5.2-81d2e60/x86_64-unknown-linux-gnu",
-					"block": 50852935,
+					"block": 50937472,
 					"strategy": "stateOverride",
 					"calibrated": true,
 					"rejectionExample": "EVM error: OpcodeNotFound",
@@ -6579,7 +6550,7 @@
 				{
 					"url": "https://rpc.katana.network",
 					"client": "conduit-op-reth/v2.5.2-81d2e60/x86_64-unknown-linux-gnu",
-					"block": 50852935,
+					"block": 50937472,
 					"strategy": "nullTo",
 					"calibrated": true,
 					"rejectionExample": "EVM error: OpcodeNotFound",
@@ -6609,7 +6580,7 @@
 				{
 					"url": "https://rpc.katana.network",
 					"client": "conduit-op-reth/v2.5.2-81d2e60/x86_64-unknown-linux-gnu",
-					"block": 50852935,
+					"block": 50937472,
 					"strategy": "factory",
 					"calibrated": true,
 					"rejectionExample": "execution reverted",
@@ -6639,7 +6610,7 @@
 				{
 					"url": "https://rpc.katanarpc.com/",
 					"client": "conduit-op-reth/v2.5.2-81d2e60/x86_64-unknown-linux-gnu",
-					"block": 50852937,
+					"block": 50937476,
 					"strategy": "stateOverride",
 					"calibrated": true,
 					"rejectionExample": "EVM error: OpcodeNotFound",
@@ -6669,7 +6640,7 @@
 				{
 					"url": "https://rpc.katanarpc.com/",
 					"client": "conduit-op-reth/v2.5.2-81d2e60/x86_64-unknown-linux-gnu",
-					"block": 50852937,
+					"block": 50937476,
 					"strategy": "nullTo",
 					"calibrated": true,
 					"rejectionExample": "EVM error: OpcodeNotFound",
@@ -6699,7 +6670,256 @@
 				{
 					"url": "https://rpc.katanarpc.com/",
 					"client": "conduit-op-reth/v2.5.2-81d2e60/x86_64-unknown-linux-gnu",
-					"block": 50852937,
+					"block": 50937476,
+					"strategy": "factory",
+					"calibrated": true,
+					"rejectionExample": "execution reverted",
+					"opcodes": {
+						"PUSH0": {
+							"status": "supported",
+							"evidence": "executed",
+							"grade": "executed"
+						},
+						"CLZ": {
+							"status": "supported",
+							"evidence": "executed",
+							"grade": "executed"
+						},
+						"TLOAD": {
+							"status": "supported",
+							"evidence": "executed",
+							"grade": "executed"
+						},
+						"TSTORE": {
+							"status": "supported",
+							"evidence": "executed",
+							"grade": "executed"
+						}
+					}
+				}
+			],
+			"opcodes": {
+				"PUSH0": {
+					"status": "supported",
+					"confidence": "confirmed",
+					"witnesses": 6,
+					"operators": 2,
+					"strategies": [
+						"stateOverride",
+						"nullTo",
+						"factory"
+					],
+					"sharedClient": true,
+					"evidence": "executed",
+					"grade": "executed"
+				},
+				"CLZ": {
+					"status": "supported",
+					"confidence": "confirmed",
+					"witnesses": 6,
+					"operators": 2,
+					"strategies": [
+						"stateOverride",
+						"nullTo",
+						"factory"
+					],
+					"sharedClient": true,
+					"evidence": "executed",
+					"grade": "executed"
+				},
+				"TLOAD": {
+					"status": "supported",
+					"confidence": "confirmed",
+					"witnesses": 6,
+					"operators": 2,
+					"strategies": [
+						"stateOverride",
+						"nullTo",
+						"factory"
+					],
+					"sharedClient": true,
+					"evidence": "executed",
+					"grade": "executed"
+				},
+				"TSTORE": {
+					"status": "supported",
+					"confidence": "confirmed",
+					"witnesses": 6,
+					"operators": 2,
+					"strategies": [
+						"stateOverride",
+						"nullTo",
+						"factory"
+					],
+					"sharedClient": true,
+					"evidence": "executed",
+					"grade": "executed"
+				}
+			}
+		},
+		{
+			"name": "Berachain",
+			"chainId": 80094,
+			"tvlUsd": 19945395,
+			"rpcUrls": [
+				"https://rpc.berachain.com",
+				"https://berachain-rpc.publicnode.com"
+			],
+			"witnesses": [
+				{
+					"url": "https://rpc.berachain.com",
+					"client": "bera-reth/v1.4.6-90fbea6/x86_64-unknown-linux-gnu",
+					"block": 30332785,
+					"strategy": "stateOverride",
+					"calibrated": true,
+					"rejectionExample": "EVM error: OpcodeNotFound",
+					"opcodes": {
+						"PUSH0": {
+							"status": "supported",
+							"evidence": "executed",
+							"grade": "executed"
+						},
+						"CLZ": {
+							"status": "supported",
+							"evidence": "executed",
+							"grade": "executed"
+						},
+						"TLOAD": {
+							"status": "supported",
+							"evidence": "executed",
+							"grade": "executed"
+						},
+						"TSTORE": {
+							"status": "supported",
+							"evidence": "executed",
+							"grade": "executed"
+						}
+					}
+				},
+				{
+					"url": "https://rpc.berachain.com",
+					"client": "bera-reth/v1.4.6-90fbea6/x86_64-unknown-linux-gnu",
+					"block": 30332785,
+					"strategy": "nullTo",
+					"calibrated": true,
+					"rejectionExample": "EVM error: OpcodeNotFound",
+					"opcodes": {
+						"PUSH0": {
+							"status": "supported",
+							"evidence": "executed",
+							"grade": "executed"
+						},
+						"CLZ": {
+							"status": "supported",
+							"evidence": "executed",
+							"grade": "executed"
+						},
+						"TLOAD": {
+							"status": "supported",
+							"evidence": "executed",
+							"grade": "executed"
+						},
+						"TSTORE": {
+							"status": "supported",
+							"evidence": "executed",
+							"grade": "executed"
+						}
+					}
+				},
+				{
+					"url": "https://rpc.berachain.com",
+					"client": "bera-reth/v1.4.6-90fbea6/x86_64-unknown-linux-gnu",
+					"block": 30332785,
+					"strategy": "factory",
+					"calibrated": true,
+					"rejectionExample": "execution reverted",
+					"opcodes": {
+						"PUSH0": {
+							"status": "supported",
+							"evidence": "executed",
+							"grade": "executed"
+						},
+						"CLZ": {
+							"status": "supported",
+							"evidence": "executed",
+							"grade": "executed"
+						},
+						"TLOAD": {
+							"status": "supported",
+							"evidence": "executed",
+							"grade": "executed"
+						},
+						"TSTORE": {
+							"status": "supported",
+							"evidence": "executed",
+							"grade": "executed"
+						}
+					}
+				},
+				{
+					"url": "https://berachain-rpc.publicnode.com",
+					"client": "bera-reth/v1.4.6-90fbea6/x86_64-unknown-linux-gnu",
+					"block": 30332786,
+					"strategy": "stateOverride",
+					"calibrated": true,
+					"rejectionExample": "EVM error: OpcodeNotFound",
+					"opcodes": {
+						"PUSH0": {
+							"status": "supported",
+							"evidence": "executed",
+							"grade": "executed"
+						},
+						"CLZ": {
+							"status": "supported",
+							"evidence": "executed",
+							"grade": "executed"
+						},
+						"TLOAD": {
+							"status": "supported",
+							"evidence": "executed",
+							"grade": "executed"
+						},
+						"TSTORE": {
+							"status": "supported",
+							"evidence": "executed",
+							"grade": "executed"
+						}
+					}
+				},
+				{
+					"url": "https://berachain-rpc.publicnode.com",
+					"client": "bera-reth/v1.4.6-90fbea6/x86_64-unknown-linux-gnu",
+					"block": 30332786,
+					"strategy": "nullTo",
+					"calibrated": true,
+					"rejectionExample": "EVM error: OpcodeNotFound",
+					"opcodes": {
+						"PUSH0": {
+							"status": "supported",
+							"evidence": "executed",
+							"grade": "executed"
+						},
+						"CLZ": {
+							"status": "supported",
+							"evidence": "executed",
+							"grade": "executed"
+						},
+						"TLOAD": {
+							"status": "supported",
+							"evidence": "executed",
+							"grade": "executed"
+						},
+						"TSTORE": {
+							"status": "supported",
+							"evidence": "executed",
+							"grade": "executed"
+						}
+					}
+				},
+				{
+					"url": "https://berachain-rpc.publicnode.com",
+					"client": "bera-reth/v1.4.6-90fbea6/x86_64-unknown-linux-gnu",
+					"block": 30332786,
 					"strategy": "factory",
 					"calibrated": true,
 					"rejectionExample": "execution reverted",
@@ -6789,10 +7009,11 @@
 		{
 			"name": "Morph",
 			"chainId": 2818,
-			"tvlUsd": 18502933,
+			"tvlUsd": 18785868,
 			"rpcUrls": [
 				"https://rpc.morphl2.io",
 				"https://rpc-bgw.morph.network",
+				"https://2818.rpc.thirdweb.com",
 				"https://rpc-quicknode.morphl2.io",
 				"https://rpc.morph.network",
 				"https://rpc-quicknode.morph.network"
@@ -6801,7 +7022,7 @@
 				{
 					"url": "https://rpc.morphl2.io",
 					"client": "morph-reth/v1.6.0-db7aa9b/x86_64-unknown-linux-gnu",
-					"block": 31599704,
+					"block": 31651330,
 					"strategy": "stateOverride",
 					"calibrated": true,
 					"rejectionExample": "EVM error: OpcodeNotFound",
@@ -6831,7 +7052,7 @@
 				{
 					"url": "https://rpc.morphl2.io",
 					"client": "morph-reth/v1.6.0-db7aa9b/x86_64-unknown-linux-gnu",
-					"block": 31599704,
+					"block": 31651330,
 					"strategy": "nullTo",
 					"calibrated": true,
 					"rejectionExample": "EVM error: OpcodeNotFound",
@@ -6861,7 +7082,7 @@
 				{
 					"url": "https://rpc.morphl2.io",
 					"client": "morph-reth/v1.6.0-db7aa9b/x86_64-unknown-linux-gnu",
-					"block": 31599704,
+					"block": 31651330,
 					"strategy": "factory",
 					"calibrated": true,
 					"rejectionExample": "execution reverted",
@@ -6891,7 +7112,7 @@
 				{
 					"url": "https://rpc-bgw.morph.network",
 					"client": "morph-reth/v1.6.0-db7aa9b/x86_64-unknown-linux-gnu",
-					"block": 31599706,
+					"block": 31651331,
 					"strategy": "stateOverride",
 					"calibrated": true,
 					"rejectionExample": "EVM error: OpcodeNotFound",
@@ -6921,7 +7142,7 @@
 				{
 					"url": "https://rpc-bgw.morph.network",
 					"client": "morph-reth/v1.6.0-db7aa9b/x86_64-unknown-linux-gnu",
-					"block": 31599706,
+					"block": 31651331,
 					"strategy": "nullTo",
 					"calibrated": true,
 					"rejectionExample": "EVM error: OpcodeNotFound",
@@ -6951,7 +7172,7 @@
 				{
 					"url": "https://rpc-bgw.morph.network",
 					"client": "morph-reth/v1.6.0-db7aa9b/x86_64-unknown-linux-gnu",
-					"block": 31599706,
+					"block": 31651331,
 					"strategy": "factory",
 					"calibrated": true,
 					"rejectionExample": "execution reverted",
@@ -7041,7 +7262,7 @@
 		{
 			"name": "Hedera",
 			"chainId": 295,
-			"tvlUsd": 17576147,
+			"tvlUsd": 18417598,
 			"rpcUrls": [
 				"https://mainnet.hashio.io/api",
 				"https://hedera.linkpool.pro"
@@ -7050,18 +7271,18 @@
 				{
 					"url": "https://mainnet.hashio.io/api",
 					"client": "relay/0.83.1",
-					"block": 103671554,
+					"block": 103710897,
 					"strategy": "stateOverride",
 					"calibrated": false,
-					"rejected": "positive control rejected: [Request ID: f1169d8c-8e3a-4ff4-bbf8-2bd6f7711a44] Error occurred during transaction simulation: 400 BAD_REQUEST \"State overrides are not supported.\""
+					"rejected": "positive control rejected: [Request ID: 83688e06-f21b-4f30-b15a-d333cbc79e10] Error occurred during transaction simulation: 400 BAD_REQUEST \"State overrides are not supported.\""
 				},
 				{
 					"url": "https://mainnet.hashio.io/api",
 					"client": "relay/0.83.1",
-					"block": 103671554,
+					"block": 103710897,
 					"strategy": "nullTo",
 					"calibrated": true,
-					"rejectionExample": "[Request ID: 7901dd2f-146d-468a-9ceb-3a78ae76df07] Error occurred during transaction simulation: CONTRACT_EXECUTION_EXCEPTION",
+					"rejectionExample": "[Request ID: 87fdecde-a756-48a5-a9e9-d7dddca683ca] Error occurred during transaction simulation: CONTRACT_EXECUTION_EXCEPTION",
 					"opcodes": {
 						"PUSH0": {
 							"status": "supported",
@@ -7070,7 +7291,7 @@
 						},
 						"CLZ": {
 							"status": "unsupported",
-							"evidence": "[Request ID: 756bfb4f-baff-4057-8faf-c43112a80a51] Error occurred during transaction simulation: CONTRACT_EXECUTION_EXCEPTION",
+							"evidence": "[Request ID: 0c6558c0-4982-446c-9800-95783f516c99] Error occurred during transaction simulation: CONTRACT_EXECUTION_EXCEPTION",
 							"grade": "generic"
 						},
 						"TLOAD": {
@@ -7079,19 +7300,19 @@
 							"grade": "executed"
 						},
 						"TSTORE": {
-							"status": "supported",
-							"evidence": "executed",
-							"grade": "executed"
+							"status": "unknown",
+							"reason": "unattributable-error",
+							"evidence": "[Request ID: 70b2a4fc-e5bf-4078-9d93-c73f40c9bfa4] Error occurred during transaction simulation: INVALID_TRANSACTION_BODY"
 						}
 					}
 				},
 				{
 					"url": "https://mainnet.hashio.io/api",
 					"client": "relay/0.83.1",
-					"block": 103671554,
+					"block": 103710897,
 					"strategy": "factory",
 					"calibrated": true,
-					"rejectionExample": "[Request ID: 0a31b191-1581-438b-a29e-5ec741dc9725] execution reverted: CONTRACT_REVERT_EXECUTED",
+					"rejectionExample": "[Request ID: 05e2b6c3-3476-4847-8573-d83e3e456176] execution reverted: FAIL_INVALID",
 					"opcodes": {
 						"PUSH0": {
 							"status": "supported",
@@ -7100,13 +7321,13 @@
 						},
 						"CLZ": {
 							"status": "unsupported",
-							"evidence": "[Request ID: 803b69a8-33cc-446d-b255-b8ae56865673] execution reverted: CONTRACT_REVERT_EXECUTED",
+							"evidence": "[Request ID: 9fea04d6-665c-4cfe-acfa-1a078860baf2] execution reverted: CONTRACT_REVERT_EXECUTED",
 							"grade": "generic"
 						},
 						"TLOAD": {
-							"status": "supported",
-							"evidence": "executed",
-							"grade": "executed"
+							"status": "unsupported",
+							"evidence": "[Request ID: ed30eee8-3dbc-4c26-93ee-6657695878fa] execution reverted: FAIL_INVALID",
+							"grade": "generic"
 						},
 						"TSTORE": {
 							"status": "supported",
@@ -7118,18 +7339,18 @@
 				{
 					"url": "https://hedera.linkpool.pro",
 					"client": "relay/0.82.3",
-					"block": 103671557,
+					"block": 103710912,
 					"strategy": "stateOverride",
 					"calibrated": false,
-					"rejected": "positive control rejected: [Request ID: 07dc4660-7bcc-41b1-ba5f-b11b11b58ed4] Error occurred during transaction simulation: 400 BAD_REQUEST \"State overrides are not supported.\""
+					"rejected": "positive control rejected: [Request ID: 83c34c84-0e70-4c19-8562-bef47d31d6c7] Error occurred during transaction simulation: 400 BAD_REQUEST \"State overrides are not supported.\""
 				},
 				{
 					"url": "https://hedera.linkpool.pro",
 					"client": "relay/0.82.3",
-					"block": 103671557,
+					"block": 103710912,
 					"strategy": "nullTo",
 					"calibrated": true,
-					"rejectionExample": "[Request ID: e992db3d-6e22-4352-92fe-5cbb2bbea111] Error occurred during transaction simulation: CONTRACT_EXECUTION_EXCEPTION",
+					"rejectionExample": "[Request ID: 6301809d-d2d8-4b3d-82a8-b379e9616947] Error occurred during transaction simulation: CONTRACT_EXECUTION_EXCEPTION",
 					"opcodes": {
 						"PUSH0": {
 							"status": "supported",
@@ -7138,7 +7359,7 @@
 						},
 						"CLZ": {
 							"status": "unsupported",
-							"evidence": "[Request ID: f7df50ed-6141-47f7-9fa8-e53feaed1d41] Error occurred during transaction simulation: CONTRACT_EXECUTION_EXCEPTION",
+							"evidence": "[Request ID: 347a4ca9-383d-45b8-92f0-46c26592e724] Error occurred during transaction simulation: CONTRACT_EXECUTION_EXCEPTION",
 							"grade": "generic"
 						},
 						"TLOAD": {
@@ -7156,10 +7377,10 @@
 				{
 					"url": "https://hedera.linkpool.pro",
 					"client": "relay/0.82.3",
-					"block": 103671557,
+					"block": 103710912,
 					"strategy": "factory",
 					"calibrated": true,
-					"rejectionExample": "[Request ID: 78b6993b-f055-40a1-9037-c86a02c1686e] execution reverted: CONTRACT_REVERT_EXECUTED",
+					"rejectionExample": "[Request ID: 242c3c7d-191b-48f2-8af8-307ef4a24c5c] execution reverted: CONTRACT_REVERT_EXECUTED",
 					"opcodes": {
 						"PUSH0": {
 							"status": "supported",
@@ -7168,7 +7389,7 @@
 						},
 						"CLZ": {
 							"status": "unsupported",
-							"evidence": "[Request ID: 3bf63d44-1e54-4f32-9f8a-492ea71406e2] execution reverted: CONTRACT_REVERT_EXECUTED",
+							"evidence": "[Request ID: 189aa368-d5e9-4234-91e9-ed794eeb5197] execution reverted: CONTRACT_REVERT_EXECUTED",
 							"grade": "generic"
 						},
 						"TLOAD": {
@@ -7206,29 +7427,28 @@
 						"nullTo",
 						"factory"
 					],
-					"evidence": "[Request ID: 756bfb4f-baff-4057-8faf-c43112a80a51] Error occurred during transaction simulation: CONTRACT_EXECUTION_EXCEPTION",
+					"evidence": "[Request ID: 0c6558c0-4982-446c-9800-95783f516c99] Error occurred during transaction simulation: CONTRACT_EXECUTION_EXCEPTION",
 					"grade": "generic"
 				},
 				"TLOAD": {
-					"status": "supported",
-					"confidence": "confirmed",
+					"status": "unknown",
+					"confidence": "witnesses-disagree",
 					"witnesses": 4,
 					"operators": 2,
 					"strategies": [
 						"nullTo",
 						"factory"
 					],
-					"evidence": "executed",
-					"grade": "executed"
+					"evidence": "nullTo@hashio.io=supported factory@hashio.io=unsupported nullTo@linkpool.pro=supported factory@linkpool.pro=supported"
 				},
 				"TSTORE": {
 					"status": "supported",
 					"confidence": "confirmed",
-					"witnesses": 4,
+					"witnesses": 3,
 					"operators": 2,
 					"strategies": [
-						"nullTo",
-						"factory"
+						"factory",
+						"nullTo"
 					],
 					"evidence": "executed",
 					"grade": "executed"
@@ -7238,7 +7458,7 @@
 		{
 			"name": "Unichain",
 			"chainId": 130,
-			"tvlUsd": 17220019,
+			"tvlUsd": 18143448,
 			"rpcUrls": [
 				"https://mainnet.unichain.org",
 				"https://unichain-rpc.blockreq.com/v1/rpc/public",
@@ -7248,7 +7468,7 @@
 				{
 					"url": "https://mainnet.unichain.org",
 					"client": "op-reth/v2.12.0-rc.1-1f6ece60/x86_64-linux",
-					"block": 66847395,
+					"block": 66931937,
 					"strategy": "stateOverride",
 					"calibrated": true,
 					"rejectionExample": "EVM error: OpcodeNotFound",
@@ -7278,7 +7498,7 @@
 				{
 					"url": "https://mainnet.unichain.org",
 					"client": "op-reth/v2.12.0-rc.1-1f6ece60/x86_64-linux",
-					"block": 66847395,
+					"block": 66931937,
 					"strategy": "nullTo",
 					"calibrated": true,
 					"rejectionExample": "EVM error: OpcodeNotFound",
@@ -7308,7 +7528,7 @@
 				{
 					"url": "https://mainnet.unichain.org",
 					"client": "op-reth/v2.12.0-rc.1-1f6ece60/x86_64-linux",
-					"block": 66847395,
+					"block": 66931937,
 					"strategy": "factory",
 					"calibrated": true,
 					"rejectionExample": "execution reverted",
@@ -7338,7 +7558,7 @@
 				{
 					"url": "https://unichain-rpc.blockreq.com/v1/rpc/public",
 					"client": "erpc/0.5.0/linux-amd64/go1.26.5",
-					"block": 66847396,
+					"block": 66931938,
 					"strategy": "stateOverride",
 					"calibrated": true,
 					"rejectionExample": "revert: OpcodeNotFound",
@@ -7368,7 +7588,7 @@
 				{
 					"url": "https://unichain-rpc.blockreq.com/v1/rpc/public",
 					"client": "erpc/0.5.0/linux-amd64/go1.26.5",
-					"block": 66847396,
+					"block": 66931938,
 					"strategy": "nullTo",
 					"calibrated": true,
 					"rejectionExample": "revert: OpcodeNotFound",
@@ -7398,7 +7618,7 @@
 				{
 					"url": "https://unichain-rpc.blockreq.com/v1/rpc/public",
 					"client": "erpc/0.5.0/linux-amd64/go1.26.5",
-					"block": 66847396,
+					"block": 66931938,
 					"strategy": "factory",
 					"calibrated": true,
 					"rejectionExample": "execution reverted",
@@ -7484,7 +7704,7 @@
 		{
 			"name": "Elysium",
 			"chainId": 99901,
-			"tvlUsd": 15855899,
+			"tvlUsd": 16088166,
 			"rpcUrls": [
 				"https://rpc.elysium.kinetiq.xyz"
 			],
@@ -7492,7 +7712,7 @@
 				{
 					"url": "https://rpc.elysium.kinetiq.xyz",
 					"client": "nitro/vlocal+unknown-unknown/linux-amd64/go1.25.12",
-					"block": 27159567,
+					"block": 27744408,
 					"strategy": "stateOverride",
 					"calibrated": true,
 					"rejectionExample": "invalid opcode: opcode 0xc not defined",
@@ -7522,7 +7742,7 @@
 				{
 					"url": "https://rpc.elysium.kinetiq.xyz",
 					"client": "nitro/vlocal+unknown-unknown/linux-amd64/go1.25.12",
-					"block": 27159567,
+					"block": 27744408,
 					"strategy": "nullTo",
 					"calibrated": true,
 					"rejectionExample": "invalid opcode: opcode 0xc not defined",
@@ -7552,7 +7772,7 @@
 				{
 					"url": "https://rpc.elysium.kinetiq.xyz",
 					"client": "nitro/vlocal+unknown-unknown/linux-amd64/go1.25.12",
-					"block": 27159567,
+					"block": 27744408,
 					"strategy": "factory",
 					"calibrated": true,
 					"rejectionExample": "execution reverted",
@@ -7634,7 +7854,7 @@
 		{
 			"name": "Linea",
 			"chainId": 59144,
-			"tvlUsd": 14766272,
+			"tvlUsd": 15773557,
 			"rpcUrls": [
 				"https://rpc.linea.build",
 				"https://api.blockvectra.com/v1/linea_mainnet/public",
@@ -7643,8 +7863,8 @@
 			"witnesses": [
 				{
 					"url": "https://rpc.linea.build",
-					"client": "Geth/v1.17.4-stable-36a7dc72/linux-amd64/go1.26.5",
-					"block": 32928634,
+					"client": "Geth/v1.16.9-stable-95665d57/linux-amd64/go1.24.13",
+					"block": 32937116,
 					"strategy": "stateOverride",
 					"calibrated": true,
 					"rejectionExample": "invalid opcode: opcode 0xc not defined",
@@ -7673,8 +7893,8 @@
 				},
 				{
 					"url": "https://rpc.linea.build",
-					"client": "Geth/v1.17.4-stable-36a7dc72/linux-amd64/go1.26.5",
-					"block": 32928634,
+					"client": "Geth/v1.16.9-stable-95665d57/linux-amd64/go1.24.13",
+					"block": 32937116,
 					"strategy": "nullTo",
 					"calibrated": true,
 					"rejectionExample": "invalid opcode: opcode 0xc not defined",
@@ -7703,8 +7923,8 @@
 				},
 				{
 					"url": "https://rpc.linea.build",
-					"client": "Geth/v1.17.4-stable-36a7dc72/linux-amd64/go1.26.5",
-					"block": 32928634,
+					"client": "Geth/v1.16.9-stable-95665d57/linux-amd64/go1.24.13",
+					"block": 32937116,
 					"strategy": "factory",
 					"calibrated": true,
 					"rejectionExample": "execution reverted",
@@ -7734,7 +7954,7 @@
 				{
 					"url": "https://api.blockvectra.com/v1/linea_mainnet/public",
 					"client": "Geth/v1.17.4-stable-36a7dc72/linux-amd64/go1.26.4",
-					"block": 32928634,
+					"block": 32937116,
 					"strategy": "stateOverride",
 					"calibrated": true,
 					"rejectionExample": "invalid opcode: opcode 0xc not defined",
@@ -7764,7 +7984,7 @@
 				{
 					"url": "https://api.blockvectra.com/v1/linea_mainnet/public",
 					"client": "Geth/v1.17.4-stable-36a7dc72/linux-amd64/go1.26.4",
-					"block": 32928634,
+					"block": 32937116,
 					"strategy": "nullTo",
 					"calibrated": true,
 					"rejectionExample": "invalid opcode: opcode 0xc not defined",
@@ -7794,7 +8014,7 @@
 				{
 					"url": "https://api.blockvectra.com/v1/linea_mainnet/public",
 					"client": "Geth/v1.17.4-stable-36a7dc72/linux-amd64/go1.26.4",
-					"block": 32928634,
+					"block": 32937116,
 					"strategy": "factory",
 					"calibrated": true,
 					"rejectionExample": "execution reverted",
@@ -7880,16 +8100,17 @@
 		{
 			"name": "Sei",
 			"chainId": 1329,
-			"tvlUsd": 14313349,
+			"tvlUsd": 14925435,
 			"rpcUrls": [
 				"https://evm-rpc.sei-apis.com",
+				"https://1329.rpc.thirdweb.com",
 				"https://sei.drpc.org"
 			],
 			"witnesses": [
 				{
 					"url": "https://evm-rpc.sei-apis.com",
 					"client": "Geth/linux-amd64/go1.27.3",
-					"block": 249471410,
+					"block": 249651527,
 					"strategy": "stateOverride",
 					"calibrated": true,
 					"rejectionExample": "invalid opcode: opcode 0xc not defined",
@@ -7919,7 +8140,7 @@
 				{
 					"url": "https://evm-rpc.sei-apis.com",
 					"client": "Geth/linux-amd64/go1.27.3",
-					"block": 249471410,
+					"block": 249651527,
 					"strategy": "nullTo",
 					"calibrated": true,
 					"rejectionExample": "invalid opcode: opcode 0xc not defined",
@@ -7949,7 +8170,7 @@
 				{
 					"url": "https://evm-rpc.sei-apis.com",
 					"client": "Geth/linux-amd64/go1.27.3",
-					"block": 249471410,
+					"block": 249651527,
 					"strategy": "factory",
 					"calibrated": true,
 					"rejectionExample": "execution reverted",
@@ -7977,9 +8198,9 @@
 					}
 				},
 				{
-					"url": "https://sei.drpc.org",
-					"client": "Geth/v10.0.0/drpc",
-					"block": 249471411,
+					"url": "https://1329.rpc.thirdweb.com",
+					"client": "thirdweb/1.0",
+					"block": 249651531,
 					"strategy": "stateOverride",
 					"calibrated": true,
 					"rejectionExample": "invalid opcode: opcode 0xc not defined",
@@ -8007,9 +8228,9 @@
 					}
 				},
 				{
-					"url": "https://sei.drpc.org",
-					"client": "Geth/v10.0.0/drpc",
-					"block": 249471411,
+					"url": "https://1329.rpc.thirdweb.com",
+					"client": "thirdweb/1.0",
+					"block": 249651531,
 					"strategy": "nullTo",
 					"calibrated": true,
 					"rejectionExample": "invalid opcode: opcode 0xc not defined",
@@ -8037,9 +8258,9 @@
 					}
 				},
 				{
-					"url": "https://sei.drpc.org",
-					"client": "Geth/v10.0.0/drpc",
-					"block": 249471411,
+					"url": "https://1329.rpc.thirdweb.com",
+					"client": "thirdweb/1.0",
+					"block": 249651531,
 					"strategy": "factory",
 					"calibrated": true,
 					"rejectionExample": "execution reverted",
@@ -8125,7 +8346,7 @@
 		{
 			"name": "Fraxtal",
 			"chainId": 252,
-			"tvlUsd": 14196585,
+			"tvlUsd": 14499629,
 			"rpcUrls": [
 				"https://rpc.frax.com",
 				"https://fraxtal-rpc.publicnode.com"
@@ -8134,7 +8355,7 @@
 				{
 					"url": "https://rpc.frax.com",
 					"client": "reth/v2.6.0-3c5f2f1/x86_64-unknown-linux-gnu",
-					"block": 45392524,
+					"block": 45434796,
 					"strategy": "stateOverride",
 					"calibrated": true,
 					"rejectionExample": "EVM error: OpcodeNotFound",
@@ -8164,7 +8385,7 @@
 				{
 					"url": "https://rpc.frax.com",
 					"client": "reth/v2.6.0-3c5f2f1/x86_64-unknown-linux-gnu",
-					"block": 45392524,
+					"block": 45434796,
 					"strategy": "nullTo",
 					"calibrated": true,
 					"rejectionExample": "EVM error: OpcodeNotFound",
@@ -8194,7 +8415,7 @@
 				{
 					"url": "https://rpc.frax.com",
 					"client": "reth/v2.6.0-3c5f2f1/x86_64-unknown-linux-gnu",
-					"block": 45392524,
+					"block": 45434796,
 					"strategy": "factory",
 					"calibrated": true,
 					"rejectionExample": "execution reverted",
@@ -8224,7 +8445,7 @@
 				{
 					"url": "https://fraxtal-rpc.publicnode.com",
 					"client": "reth/v2.2.0-7680d6d/x86_64-unknown-linux-gnu",
-					"block": 45392524,
+					"block": 45434797,
 					"strategy": "stateOverride",
 					"calibrated": true,
 					"rejectionExample": "EVM error: OpcodeNotFound",
@@ -8254,7 +8475,7 @@
 				{
 					"url": "https://fraxtal-rpc.publicnode.com",
 					"client": "reth/v2.2.0-7680d6d/x86_64-unknown-linux-gnu",
-					"block": 45392524,
+					"block": 45434797,
 					"strategy": "nullTo",
 					"calibrated": true,
 					"rejectionExample": "EVM error: OpcodeNotFound",
@@ -8284,7 +8505,7 @@
 				{
 					"url": "https://fraxtal-rpc.publicnode.com",
 					"client": "reth/v2.2.0-7680d6d/x86_64-unknown-linux-gnu",
-					"block": 45392524,
+					"block": 45434797,
 					"strategy": "factory",
 					"calibrated": true,
 					"rejectionExample": "execution reverted",
@@ -8370,15 +8591,16 @@
 		{
 			"name": "Etherlink",
 			"chainId": 42793,
-			"tvlUsd": 12593767,
+			"tvlUsd": 12624252,
 			"rpcUrls": [
-				"https://node.mainnet.etherlink.com"
+				"https://node.mainnet.etherlink.com",
+				"https://42793.rpc.thirdweb.com"
 			],
 			"witnesses": [
 				{
 					"url": "https://node.mainnet.etherlink.com",
 					"client": "octez-evm-node/octez-evm-node 0.69 (build: 0)-eb2dc44d/Unix/ocamlc.5.3.0",
-					"block": 60695852,
+					"block": 60791284,
 					"strategy": "stateOverride",
 					"calibrated": false,
 					"rejected": "negative control succeeded, endpoint does not execute the code"
@@ -8386,7 +8608,7 @@
 				{
 					"url": "https://node.mainnet.etherlink.com",
 					"client": "octez-evm-node/octez-evm-node 0.69 (build: 0)-eb2dc44d/Unix/ocamlc.5.3.0",
-					"block": 60695852,
+					"block": 60791284,
 					"strategy": "nullTo",
 					"calibrated": true,
 					"rejectionExample": "The transaction failed: Halt { reason: OpcodeNotFound, gas: ResultGas { total_gas_spent: 30000000, state_gas_spent: 0, refunded: 0, floor_gas: 21040 }, logs: [] }.",
@@ -8416,7 +8638,75 @@
 				{
 					"url": "https://node.mainnet.etherlink.com",
 					"client": "octez-evm-node/octez-evm-node 0.69 (build: 0)-eb2dc44d/Unix/ocamlc.5.3.0",
-					"block": 60695852,
+					"block": 60791284,
+					"strategy": "factory",
+					"calibrated": true,
+					"rejectionExample": "execution reverted",
+					"opcodes": {
+						"PUSH0": {
+							"status": "supported",
+							"evidence": "executed",
+							"grade": "executed"
+						},
+						"CLZ": {
+							"status": "supported",
+							"evidence": "executed",
+							"grade": "executed"
+						},
+						"TLOAD": {
+							"status": "supported",
+							"evidence": "executed",
+							"grade": "executed"
+						},
+						"TSTORE": {
+							"status": "supported",
+							"evidence": "executed",
+							"grade": "executed"
+						}
+					}
+				},
+				{
+					"url": "https://42793.rpc.thirdweb.com",
+					"client": "thirdweb/1.0",
+					"block": 60791285,
+					"strategy": "stateOverride",
+					"calibrated": false,
+					"rejected": "negative control succeeded, endpoint does not execute the code"
+				},
+				{
+					"url": "https://42793.rpc.thirdweb.com",
+					"client": "thirdweb/1.0",
+					"block": 60791285,
+					"strategy": "nullTo",
+					"calibrated": true,
+					"rejectionExample": "The transaction failed: Halt { reason: OpcodeNotFound, gas: ResultGas { total_gas_spent: 30000000, state_gas_spent: 0, refunded: 0, floor_gas: 21040 }, logs: [] }.",
+					"opcodes": {
+						"PUSH0": {
+							"status": "supported",
+							"evidence": "executed",
+							"grade": "executed"
+						},
+						"CLZ": {
+							"status": "supported",
+							"evidence": "executed",
+							"grade": "executed"
+						},
+						"TLOAD": {
+							"status": "supported",
+							"evidence": "executed",
+							"grade": "executed"
+						},
+						"TSTORE": {
+							"status": "supported",
+							"evidence": "executed",
+							"grade": "executed"
+						}
+					}
+				},
+				{
+					"url": "https://42793.rpc.thirdweb.com",
+					"client": "thirdweb/1.0",
+					"block": 60791285,
 					"strategy": "factory",
 					"calibrated": true,
 					"rejectionExample": "execution reverted",
@@ -8446,65 +8736,70 @@
 			],
 			"opcodes": {
 				"PUSH0": {
-					"status": "unknown",
-					"confidence": "single-operator",
-					"observed": "supported",
-					"witnesses": 2,
-					"operators": 1,
+					"status": "supported",
+					"confidence": "confirmed",
+					"witnesses": 4,
+					"operators": 2,
 					"strategies": [
 						"nullTo",
 						"factory"
-					]
+					],
+					"evidence": "executed",
+					"grade": "executed"
 				},
 				"CLZ": {
-					"status": "unknown",
-					"confidence": "single-operator",
-					"observed": "supported",
-					"witnesses": 2,
-					"operators": 1,
+					"status": "supported",
+					"confidence": "confirmed",
+					"witnesses": 4,
+					"operators": 2,
 					"strategies": [
 						"nullTo",
 						"factory"
-					]
+					],
+					"evidence": "executed",
+					"grade": "executed"
 				},
 				"TLOAD": {
-					"status": "unknown",
-					"confidence": "single-operator",
-					"observed": "supported",
-					"witnesses": 2,
-					"operators": 1,
+					"status": "supported",
+					"confidence": "confirmed",
+					"witnesses": 4,
+					"operators": 2,
 					"strategies": [
 						"nullTo",
 						"factory"
-					]
+					],
+					"evidence": "executed",
+					"grade": "executed"
 				},
 				"TSTORE": {
-					"status": "unknown",
-					"confidence": "single-operator",
-					"observed": "supported",
-					"witnesses": 2,
-					"operators": 1,
+					"status": "supported",
+					"confidence": "confirmed",
+					"witnesses": 4,
+					"operators": 2,
 					"strategies": [
 						"nullTo",
 						"factory"
-					]
+					],
+					"evidence": "executed",
+					"grade": "executed"
 				}
 			}
 		},
 		{
 			"name": "Celo",
 			"chainId": 42220,
-			"tvlUsd": 10788616,
+			"tvlUsd": 10956127,
 			"rpcUrls": [
 				"https://forno.celo.org",
 				"https://celo-rpc.publicnode.com",
+				"https://42220.rpc.thirdweb.com",
 				"https://celo.drpc.org"
 			],
 			"witnesses": [
 				{
 					"url": "https://forno.celo.org",
 					"client": "Geth/v0.1.0-untagged-c7ed55b8-20260817/linux-amd64/go1.24.13",
-					"block": 85695000,
+					"block": 85779542,
 					"strategy": "stateOverride",
 					"calibrated": true,
 					"rejectionExample": "EVM error: OpcodeNotFound",
@@ -8534,7 +8829,7 @@
 				{
 					"url": "https://forno.celo.org",
 					"client": "Geth/v0.1.0-untagged-c7ed55b8-20260817/linux-amd64/go1.24.13",
-					"block": 85695000,
+					"block": 85779542,
 					"strategy": "nullTo",
 					"calibrated": true,
 					"rejectionExample": "EVM error: OpcodeNotFound",
@@ -8564,7 +8859,7 @@
 				{
 					"url": "https://forno.celo.org",
 					"client": "Geth/v0.1.0-untagged-c7ed55b8-20260817/linux-amd64/go1.24.13",
-					"block": 85695000,
+					"block": 85779542,
 					"strategy": "factory",
 					"calibrated": true,
 					"rejectionExample": "execution reverted",
@@ -8594,7 +8889,7 @@
 				{
 					"url": "https://celo-rpc.publicnode.com",
 					"client": "reth/v2.2.0-74cc8bb/x86_64-unknown-linux-gnu",
-					"block": 85695004,
+					"block": 85779550,
 					"strategy": "stateOverride",
 					"calibrated": true,
 					"rejectionExample": "EVM error: OpcodeNotFound",
@@ -8624,7 +8919,7 @@
 				{
 					"url": "https://celo-rpc.publicnode.com",
 					"client": "reth/v2.2.0-74cc8bb/x86_64-unknown-linux-gnu",
-					"block": 85695004,
+					"block": 85779550,
 					"strategy": "nullTo",
 					"calibrated": true,
 					"rejectionExample": "EVM error: OpcodeNotFound",
@@ -8654,7 +8949,7 @@
 				{
 					"url": "https://celo-rpc.publicnode.com",
 					"client": "reth/v2.2.0-74cc8bb/x86_64-unknown-linux-gnu",
-					"block": 85695004,
+					"block": 85779550,
 					"strategy": "factory",
 					"calibrated": true,
 					"rejectionExample": "execution reverted",
@@ -8740,7 +9035,7 @@
 		{
 			"name": "Immutable zkEVM",
 			"chainId": 13371,
-			"tvlUsd": 10719543,
+			"tvlUsd": 10749254,
 			"rpcUrls": [
 				"https://rpc.immutable.com",
 				"https://immutable-zkevm.drpc.org"
@@ -8749,7 +9044,7 @@
 				{
 					"url": "https://rpc.immutable.com",
 					"client": "Geth/v1.0.0-beta.18-ae10c4eb/linux-amd64/go1.26.10",
-					"block": 47656202,
+					"block": 47698475,
 					"strategy": "stateOverride",
 					"calibrated": true,
 					"rejectionExample": "invalid opcode: opcode 0xc not defined",
@@ -8779,7 +9074,7 @@
 				{
 					"url": "https://rpc.immutable.com",
 					"client": "Geth/v1.0.0-beta.18-ae10c4eb/linux-amd64/go1.26.10",
-					"block": 47656202,
+					"block": 47698475,
 					"strategy": "nullTo",
 					"calibrated": true,
 					"rejectionExample": "invalid opcode: opcode 0xc not defined",
@@ -8809,7 +9104,7 @@
 				{
 					"url": "https://rpc.immutable.com",
 					"client": "Geth/v1.0.0-beta.18-ae10c4eb/linux-amd64/go1.26.10",
-					"block": 47656202,
+					"block": 47698475,
 					"strategy": "factory",
 					"calibrated": true,
 					"rejectionExample": "execution reverted",
@@ -8839,7 +9134,7 @@
 				{
 					"url": "https://immutable-zkevm.drpc.org",
 					"client": "Geth/v10.0.0/drpc",
-					"block": 47656201,
+					"block": 47698475,
 					"strategy": "stateOverride",
 					"calibrated": true,
 					"rejectionExample": "invalid opcode: opcode 0xc not defined",
@@ -8869,7 +9164,7 @@
 				{
 					"url": "https://immutable-zkevm.drpc.org",
 					"client": "Geth/v10.0.0/drpc",
-					"block": 47656201,
+					"block": 47698475,
 					"strategy": "nullTo",
 					"calibrated": true,
 					"rejectionExample": "invalid opcode: opcode 0xc not defined",
@@ -8899,7 +9194,7 @@
 				{
 					"url": "https://immutable-zkevm.drpc.org",
 					"client": "Geth/v10.0.0/drpc",
-					"block": 47656201,
+					"block": 47698475,
 					"strategy": "factory",
 					"calibrated": true,
 					"rejectionExample": "execution reverted",
@@ -8983,159 +9278,9 @@
 			}
 		},
 		{
-			"name": "ReyaChain",
-			"chainId": 1729,
-			"tvlUsd": 9848248,
-			"rpcUrls": [
-				"https://rpc.reya.network"
-			],
-			"witnesses": [
-				{
-					"url": "https://rpc.reya.network",
-					"client": "nitro/vlocal+unknown-unknown/linux-amd64/go1.27.3",
-					"block": 257570627,
-					"strategy": "stateOverride",
-					"calibrated": true,
-					"rejectionExample": "invalid opcode: opcode 0xc not defined",
-					"opcodes": {
-						"PUSH0": {
-							"status": "supported",
-							"evidence": "executed",
-							"grade": "executed"
-						},
-						"CLZ": {
-							"status": "supported",
-							"evidence": "executed",
-							"grade": "executed"
-						},
-						"TLOAD": {
-							"status": "supported",
-							"evidence": "executed",
-							"grade": "executed"
-						},
-						"TSTORE": {
-							"status": "supported",
-							"evidence": "executed",
-							"grade": "executed"
-						}
-					}
-				},
-				{
-					"url": "https://rpc.reya.network",
-					"client": "nitro/vlocal+unknown-unknown/linux-amd64/go1.27.3",
-					"block": 257570627,
-					"strategy": "nullTo",
-					"calibrated": true,
-					"rejectionExample": "invalid opcode: opcode 0xc not defined",
-					"opcodes": {
-						"PUSH0": {
-							"status": "supported",
-							"evidence": "executed",
-							"grade": "executed"
-						},
-						"CLZ": {
-							"status": "supported",
-							"evidence": "executed",
-							"grade": "executed"
-						},
-						"TLOAD": {
-							"status": "supported",
-							"evidence": "executed",
-							"grade": "executed"
-						},
-						"TSTORE": {
-							"status": "supported",
-							"evidence": "executed",
-							"grade": "executed"
-						}
-					}
-				},
-				{
-					"url": "https://rpc.reya.network",
-					"client": "nitro/vlocal+unknown-unknown/linux-amd64/go1.27.3",
-					"block": 257570627,
-					"strategy": "factory",
-					"calibrated": true,
-					"rejectionExample": "execution reverted",
-					"opcodes": {
-						"PUSH0": {
-							"status": "supported",
-							"evidence": "executed",
-							"grade": "executed"
-						},
-						"CLZ": {
-							"status": "supported",
-							"evidence": "executed",
-							"grade": "executed"
-						},
-						"TLOAD": {
-							"status": "supported",
-							"evidence": "executed",
-							"grade": "executed"
-						},
-						"TSTORE": {
-							"status": "supported",
-							"evidence": "executed",
-							"grade": "executed"
-						}
-					}
-				}
-			],
-			"opcodes": {
-				"PUSH0": {
-					"status": "unknown",
-					"confidence": "single-operator",
-					"observed": "supported",
-					"witnesses": 3,
-					"operators": 1,
-					"strategies": [
-						"stateOverride",
-						"nullTo",
-						"factory"
-					]
-				},
-				"CLZ": {
-					"status": "unknown",
-					"confidence": "single-operator",
-					"observed": "supported",
-					"witnesses": 3,
-					"operators": 1,
-					"strategies": [
-						"stateOverride",
-						"nullTo",
-						"factory"
-					]
-				},
-				"TLOAD": {
-					"status": "unknown",
-					"confidence": "single-operator",
-					"observed": "supported",
-					"witnesses": 3,
-					"operators": 1,
-					"strategies": [
-						"stateOverride",
-						"nullTo",
-						"factory"
-					]
-				},
-				"TSTORE": {
-					"status": "unknown",
-					"confidence": "single-operator",
-					"observed": "supported",
-					"witnesses": 3,
-					"operators": 1,
-					"strategies": [
-						"stateOverride",
-						"nullTo",
-						"factory"
-					]
-				}
-			}
-		},
-		{
 			"name": "Sonic",
 			"chainId": 146,
-			"tvlUsd": 9749009,
+			"tvlUsd": 10116578,
 			"rpcUrls": [
 				"https://rpc.soniclabs.com",
 				"https://sonic-rpc.publicnode.com",
@@ -9144,8 +9289,8 @@
 			"witnesses": [
 				{
 					"url": "https://rpc.soniclabs.com",
-					"client": "Sonic/v2.2.9-rc.1-f329f15c-1796910277/linux-amd64/go1.27.4",
-					"block": 84278759,
+					"client": "Sonic/v2.2.8-5ae49e15-1795794303/linux-amd64/go1.27.4",
+					"block": 84328022,
 					"strategy": "stateOverride",
 					"calibrated": true,
 					"rejectionExample": "execution unsuccessful",
@@ -9174,8 +9319,8 @@
 				},
 				{
 					"url": "https://rpc.soniclabs.com",
-					"client": "Sonic/v2.2.9-rc.1-f329f15c-1796910277/linux-amd64/go1.27.4",
-					"block": 84278759,
+					"client": "Sonic/v2.2.8-5ae49e15-1795794303/linux-amd64/go1.27.4",
+					"block": 84328022,
 					"strategy": "nullTo",
 					"calibrated": true,
 					"rejectionExample": "execution unsuccessful",
@@ -9204,8 +9349,8 @@
 				},
 				{
 					"url": "https://rpc.soniclabs.com",
-					"client": "Sonic/v2.2.9-rc.1-f329f15c-1796910277/linux-amd64/go1.27.4",
-					"block": 84278759,
+					"client": "Sonic/v2.2.8-5ae49e15-1795794303/linux-amd64/go1.27.4",
+					"block": 84328022,
 					"strategy": "factory",
 					"calibrated": true,
 					"rejectionExample": "execution reverted",
@@ -9235,7 +9380,7 @@
 				{
 					"url": "https://sonic-rpc.publicnode.com",
 					"client": "Sonic/v2.2.8-5ae49e15-1795794303/linux-amd64/go1.26.12",
-					"block": 84278759,
+					"block": 84328023,
 					"strategy": "stateOverride",
 					"calibrated": true,
 					"rejectionExample": "execution unsuccessful",
@@ -9265,7 +9410,7 @@
 				{
 					"url": "https://sonic-rpc.publicnode.com",
 					"client": "Sonic/v2.2.8-5ae49e15-1795794303/linux-amd64/go1.26.12",
-					"block": 84278759,
+					"block": 84328023,
 					"strategy": "nullTo",
 					"calibrated": true,
 					"rejectionExample": "execution unsuccessful",
@@ -9295,7 +9440,7 @@
 				{
 					"url": "https://sonic-rpc.publicnode.com",
 					"client": "Sonic/v2.2.8-5ae49e15-1795794303/linux-amd64/go1.26.12",
-					"block": 84278759,
+					"block": 84328023,
 					"strategy": "factory",
 					"calibrated": true,
 					"rejectionExample": "execution reverted",
@@ -9367,6 +9512,229 @@
 					"status": "supported",
 					"confidence": "confirmed",
 					"witnesses": 6,
+					"operators": 2,
+					"strategies": [
+						"stateOverride",
+						"nullTo",
+						"factory"
+					],
+					"evidence": "executed",
+					"grade": "executed"
+				}
+			}
+		},
+		{
+			"name": "ReyaChain",
+			"chainId": 1729,
+			"tvlUsd": 9853878,
+			"rpcUrls": [
+				"https://rpc.reya.network",
+				"https://1729.rpc.thirdweb.com"
+			],
+			"witnesses": [
+				{
+					"url": "https://rpc.reya.network",
+					"client": "nitro/vlocal+unknown-unknown/linux-amd64/go1.27.3",
+					"block": 257735572,
+					"strategy": "stateOverride",
+					"calibrated": true,
+					"rejectionExample": "invalid opcode: opcode 0xc not defined",
+					"opcodes": {
+						"PUSH0": {
+							"status": "supported",
+							"evidence": "executed",
+							"grade": "executed"
+						},
+						"CLZ": {
+							"status": "supported",
+							"evidence": "executed",
+							"grade": "executed"
+						},
+						"TLOAD": {
+							"status": "supported",
+							"evidence": "executed",
+							"grade": "executed"
+						},
+						"TSTORE": {
+							"status": "supported",
+							"evidence": "executed",
+							"grade": "executed"
+						}
+					}
+				},
+				{
+					"url": "https://rpc.reya.network",
+					"client": "nitro/vlocal+unknown-unknown/linux-amd64/go1.27.3",
+					"block": 257735572,
+					"strategy": "nullTo",
+					"calibrated": true,
+					"rejectionExample": "invalid opcode: opcode 0xc not defined",
+					"opcodes": {
+						"PUSH0": {
+							"status": "supported",
+							"evidence": "executed",
+							"grade": "executed"
+						},
+						"CLZ": {
+							"status": "supported",
+							"evidence": "executed",
+							"grade": "executed"
+						},
+						"TLOAD": {
+							"status": "supported",
+							"evidence": "executed",
+							"grade": "executed"
+						},
+						"TSTORE": {
+							"status": "supported",
+							"evidence": "executed",
+							"grade": "executed"
+						}
+					}
+				},
+				{
+					"url": "https://rpc.reya.network",
+					"client": "nitro/vlocal+unknown-unknown/linux-amd64/go1.27.3",
+					"block": 257735572,
+					"strategy": "factory",
+					"calibrated": true,
+					"rejectionExample": "execution reverted",
+					"opcodes": {
+						"PUSH0": {
+							"status": "supported",
+							"evidence": "executed",
+							"grade": "executed"
+						},
+						"CLZ": {
+							"status": "supported",
+							"evidence": "executed",
+							"grade": "executed"
+						},
+						"TLOAD": {
+							"status": "supported",
+							"evidence": "executed",
+							"grade": "executed"
+						},
+						"TSTORE": {
+							"status": "supported",
+							"evidence": "executed",
+							"grade": "executed"
+						}
+					}
+				},
+				{
+					"url": "https://1729.rpc.thirdweb.com",
+					"client": "thirdweb/1.0",
+					"block": 257735576,
+					"strategy": "stateOverride",
+					"calibrated": true,
+					"rejectionExample": "invalid opcode: opcode 0xc not defined",
+					"opcodes": {
+						"PUSH0": {
+							"status": "supported",
+							"evidence": "executed",
+							"grade": "executed"
+						},
+						"CLZ": {
+							"status": "supported",
+							"evidence": "executed",
+							"grade": "executed"
+						},
+						"TLOAD": {
+							"status": "supported",
+							"evidence": "executed",
+							"grade": "executed"
+						},
+						"TSTORE": {
+							"status": "supported",
+							"evidence": "executed",
+							"grade": "executed"
+						}
+					}
+				},
+				{
+					"url": "https://1729.rpc.thirdweb.com",
+					"client": "thirdweb/1.0",
+					"block": 257735576,
+					"strategy": "nullTo",
+					"calibrated": true,
+					"rejectionExample": "invalid opcode: opcode 0xc not defined",
+					"opcodes": {
+						"PUSH0": {
+							"status": "supported",
+							"evidence": "executed",
+							"grade": "executed"
+						},
+						"CLZ": {
+							"status": "supported",
+							"evidence": "executed",
+							"grade": "executed"
+						},
+						"TLOAD": {
+							"status": "supported",
+							"evidence": "executed",
+							"grade": "executed"
+						},
+						"TSTORE": {
+							"status": "supported",
+							"evidence": "executed",
+							"grade": "executed"
+						}
+					}
+				},
+				{
+					"url": "https://1729.rpc.thirdweb.com",
+					"client": "thirdweb/1.0",
+					"block": 257735576,
+					"strategy": "factory",
+					"calibrated": false,
+					"rejected": "strategy unavailable on this chain"
+				}
+			],
+			"opcodes": {
+				"PUSH0": {
+					"status": "supported",
+					"confidence": "confirmed",
+					"witnesses": 5,
+					"operators": 2,
+					"strategies": [
+						"stateOverride",
+						"nullTo",
+						"factory"
+					],
+					"evidence": "executed",
+					"grade": "executed"
+				},
+				"CLZ": {
+					"status": "supported",
+					"confidence": "confirmed",
+					"witnesses": 5,
+					"operators": 2,
+					"strategies": [
+						"stateOverride",
+						"nullTo",
+						"factory"
+					],
+					"evidence": "executed",
+					"grade": "executed"
+				},
+				"TLOAD": {
+					"status": "supported",
+					"confidence": "confirmed",
+					"witnesses": 5,
+					"operators": 2,
+					"strategies": [
+						"stateOverride",
+						"nullTo",
+						"factory"
+					],
+					"evidence": "executed",
+					"grade": "executed"
+				},
+				"TSTORE": {
+					"status": "supported",
+					"confidence": "confirmed",
+					"witnesses": 5,
 					"operators": 2,
 					"strategies": [
 						"stateOverride",
@@ -9381,16 +9749,17 @@
 		{
 			"name": "Soneium",
 			"chainId": 1868,
-			"tvlUsd": 9184977,
+			"tvlUsd": 9265189,
 			"rpcUrls": [
 				"https://rpc.soneium.org",
-				"https://soneium-rpc.publicnode.com"
+				"https://soneium-rpc.publicnode.com",
+				"https://1868.rpc.thirdweb.com"
 			],
 			"witnesses": [
 				{
 					"url": "https://rpc.soneium.org",
 					"client": "op-reth/v2.12.0-rc.1-1f6ece60/x86_64-linux",
-					"block": 32230505,
+					"block": 32272781,
 					"strategy": "stateOverride",
 					"calibrated": true,
 					"rejectionExample": "EVM error: OpcodeNotFound",
@@ -9420,7 +9789,7 @@
 				{
 					"url": "https://rpc.soneium.org",
 					"client": "op-reth/v2.12.0-rc.1-1f6ece60/x86_64-linux",
-					"block": 32230505,
+					"block": 32272781,
 					"strategy": "nullTo",
 					"calibrated": true,
 					"rejectionExample": "EVM error: OpcodeNotFound",
@@ -9450,7 +9819,7 @@
 				{
 					"url": "https://rpc.soneium.org",
 					"client": "op-reth/v2.12.0-rc.1-1f6ece60/x86_64-linux",
-					"block": 32230505,
+					"block": 32272781,
 					"strategy": "factory",
 					"calibrated": true,
 					"rejectionExample": "execution reverted",
@@ -9480,7 +9849,7 @@
 				{
 					"url": "https://soneium-rpc.publicnode.com",
 					"client": "op-reth/v0.0.0-dev-unknown/x86_64-linux",
-					"block": 32230506,
+					"block": 32272782,
 					"strategy": "stateOverride",
 					"calibrated": true,
 					"rejectionExample": "EVM error: OpcodeNotFound",
@@ -9510,7 +9879,7 @@
 				{
 					"url": "https://soneium-rpc.publicnode.com",
 					"client": "op-reth/v0.0.0-dev-unknown/x86_64-linux",
-					"block": 32230506,
+					"block": 32272782,
 					"strategy": "nullTo",
 					"calibrated": true,
 					"rejectionExample": "EVM error: OpcodeNotFound",
@@ -9540,7 +9909,7 @@
 				{
 					"url": "https://soneium-rpc.publicnode.com",
 					"client": "op-reth/v0.0.0-dev-unknown/x86_64-linux",
-					"block": 32230506,
+					"block": 32272782,
 					"strategy": "factory",
 					"calibrated": true,
 					"rejectionExample": "execution reverted",
@@ -9626,16 +9995,17 @@
 		{
 			"name": "MegaETH",
 			"chainId": 4326,
-			"tvlUsd": 8811790,
+			"tvlUsd": 8928131,
 			"rpcUrls": [
 				"https://mainnet.megaeth.com/rpc",
+				"https://4326.rpc.thirdweb.com",
 				"https://megaeth.drpc.org"
 			],
 			"witnesses": [
 				{
 					"url": "https://mainnet.megaeth.com/rpc",
 					"client": "mega-reth/v2.3.1-4499c42@mnet-ash-rpc-2",
-					"block": 34798752,
+					"block": 34883305,
 					"strategy": "stateOverride",
 					"calibrated": true,
 					"rejectionExample": "EVM error: OpcodeNotFound",
@@ -9665,7 +10035,7 @@
 				{
 					"url": "https://mainnet.megaeth.com/rpc",
 					"client": "mega-reth/v2.3.1-4499c42@mnet-ash-rpc-2",
-					"block": 34798752,
+					"block": 34883305,
 					"strategy": "nullTo",
 					"calibrated": true,
 					"rejectionExample": "EVM error: OpcodeNotFound",
@@ -9695,7 +10065,7 @@
 				{
 					"url": "https://mainnet.megaeth.com/rpc",
 					"client": "mega-reth/v2.3.1-4499c42@mnet-ash-rpc-2",
-					"block": 34798752,
+					"block": 34883305,
 					"strategy": "factory",
 					"calibrated": true,
 					"rejectionExample": "execution reverted",
@@ -9723,9 +10093,9 @@
 					}
 				},
 				{
-					"url": "https://megaeth.drpc.org",
-					"client": "Geth/v10.0.0/drpc",
-					"block": 34798753,
+					"url": "https://4326.rpc.thirdweb.com",
+					"client": "thirdweb/1.0",
+					"block": 34883307,
 					"strategy": "stateOverride",
 					"calibrated": true,
 					"rejectionExample": "EVM error: OpcodeNotFound",
@@ -9753,9 +10123,9 @@
 					}
 				},
 				{
-					"url": "https://megaeth.drpc.org",
-					"client": "Geth/v10.0.0/drpc",
-					"block": 34798753,
+					"url": "https://4326.rpc.thirdweb.com",
+					"client": "thirdweb/1.0",
+					"block": 34883307,
 					"strategy": "nullTo",
 					"calibrated": true,
 					"rejectionExample": "EVM error: OpcodeNotFound",
@@ -9783,41 +10153,19 @@
 					}
 				},
 				{
-					"url": "https://megaeth.drpc.org",
-					"client": "Geth/v10.0.0/drpc",
-					"block": 34798753,
+					"url": "https://4326.rpc.thirdweb.com",
+					"client": "thirdweb/1.0",
+					"block": 34883307,
 					"strategy": "factory",
-					"calibrated": true,
-					"rejectionExample": "execution reverted",
-					"opcodes": {
-						"PUSH0": {
-							"status": "supported",
-							"evidence": "executed",
-							"grade": "executed"
-						},
-						"CLZ": {
-							"status": "unsupported",
-							"evidence": "execution reverted",
-							"grade": "generic"
-						},
-						"TLOAD": {
-							"status": "supported",
-							"evidence": "executed",
-							"grade": "executed"
-						},
-						"TSTORE": {
-							"status": "supported",
-							"evidence": "executed",
-							"grade": "executed"
-						}
-					}
+					"calibrated": false,
+					"rejected": "strategy unavailable on this chain"
 				}
 			],
 			"opcodes": {
 				"PUSH0": {
 					"status": "supported",
 					"confidence": "confirmed",
-					"witnesses": 6,
+					"witnesses": 5,
 					"operators": 2,
 					"strategies": [
 						"stateOverride",
@@ -9830,7 +10178,7 @@
 				"CLZ": {
 					"status": "unsupported",
 					"confidence": "confirmed",
-					"witnesses": 6,
+					"witnesses": 5,
 					"operators": 2,
 					"strategies": [
 						"stateOverride",
@@ -9843,7 +10191,7 @@
 				"TLOAD": {
 					"status": "supported",
 					"confidence": "confirmed",
-					"witnesses": 6,
+					"witnesses": 5,
 					"operators": 2,
 					"strategies": [
 						"stateOverride",
@@ -9856,7 +10204,7 @@
 				"TSTORE": {
 					"status": "supported",
 					"confidence": "confirmed",
-					"witnesses": 6,
+					"witnesses": 5,
 					"operators": 2,
 					"strategies": [
 						"stateOverride",
@@ -9871,7 +10219,7 @@
 		{
 			"name": "Kava",
 			"chainId": 2222,
-			"tvlUsd": 8449811,
+			"tvlUsd": 8784299,
 			"rpcUrls": [
 				"https://evm.kava-rpc.com",
 				"https://evm.kava.io",
@@ -9883,7 +10231,7 @@
 				{
 					"url": "https://evm.kava-rpc.com",
 					"client": "Version dev ()\nCompiled at  using Go go1.25.5 (amd64)",
-					"block": 24002792,
+					"block": 24017575,
 					"strategy": "stateOverride",
 					"calibrated": false,
 					"rejected": "negative control succeeded, endpoint does not execute the code"
@@ -9891,7 +10239,7 @@
 				{
 					"url": "https://evm.kava-rpc.com",
 					"client": "Version dev ()\nCompiled at  using Go go1.25.5 (amd64)",
-					"block": 24002792,
+					"block": 24017575,
 					"strategy": "nullTo",
 					"calibrated": true,
 					"rejectionExample": "rpc error: code = Internal desc = invalid opcode: opcode 0xc not defined",
@@ -9921,7 +10269,7 @@
 				{
 					"url": "https://evm.kava-rpc.com",
 					"client": "Version dev ()\nCompiled at  using Go go1.25.5 (amd64)",
-					"block": 24002792,
+					"block": 24017575,
 					"strategy": "factory",
 					"calibrated": true,
 					"rejectionExample": "execution reverted",
@@ -9951,7 +10299,7 @@
 				{
 					"url": "https://evm.kava.io",
 					"client": "Version dev ()\nCompiled at  using Go go1.22.9 (arm64)",
-					"block": 24002792,
+					"block": 24017575,
 					"strategy": "stateOverride",
 					"calibrated": false,
 					"rejected": "negative control succeeded, endpoint does not execute the code"
@@ -9959,7 +10307,7 @@
 				{
 					"url": "https://evm.kava.io",
 					"client": "Version dev ()\nCompiled at  using Go go1.22.9 (arm64)",
-					"block": 24002792,
+					"block": 24017575,
 					"strategy": "nullTo",
 					"calibrated": true,
 					"rejectionExample": "rpc error: code = Internal desc = invalid opcode: opcode 0xc not defined",
@@ -9989,7 +10337,7 @@
 				{
 					"url": "https://evm.kava.io",
 					"client": "Version dev ()\nCompiled at  using Go go1.22.9 (arm64)",
-					"block": 24002792,
+					"block": 24017575,
 					"strategy": "factory",
 					"calibrated": true,
 					"rejectionExample": "execution reverted",
@@ -10071,7 +10419,7 @@
 		{
 			"name": "ZKsync Era",
 			"chainId": 324,
-			"tvlUsd": 8211811,
+			"tvlUsd": 8625422,
 			"rpcUrls": [
 				"https://mainnet.era.zksync.io",
 				"https://zksync.drpc.org"
@@ -10080,7 +10428,7 @@
 				{
 					"url": "https://mainnet.era.zksync.io",
 					"client": "zkSync/v2.0",
-					"block": 73417864,
+					"block": 73439453,
 					"strategy": "stateOverride",
 					"calibrated": true,
 					"rejectionExample": "execution reverted",
@@ -10110,7 +10458,7 @@
 				{
 					"url": "https://mainnet.era.zksync.io",
 					"client": "zkSync/v2.0",
-					"block": 73417864,
+					"block": 73439453,
 					"strategy": "nullTo",
 					"calibrated": true,
 					"rejectionExample": "execution reverted",
@@ -10140,7 +10488,7 @@
 				{
 					"url": "https://mainnet.era.zksync.io",
 					"client": "zkSync/v2.0",
-					"block": 73417864,
+					"block": 73439453,
 					"strategy": "factory",
 					"calibrated": true,
 					"rejectionExample": "execution reverted",
@@ -10170,7 +10518,7 @@
 				{
 					"url": "https://zksync.drpc.org",
 					"client": "Geth/v10.0.0/drpc",
-					"block": 73417863,
+					"block": 73439453,
 					"strategy": "stateOverride",
 					"calibrated": true,
 					"rejectionExample": "execution reverted",
@@ -10200,7 +10548,7 @@
 				{
 					"url": "https://zksync.drpc.org",
 					"client": "Geth/v10.0.0/drpc",
-					"block": 73417863,
+					"block": 73439453,
 					"strategy": "nullTo",
 					"calibrated": true,
 					"rejectionExample": "execution reverted",
@@ -10230,7 +10578,7 @@
 				{
 					"url": "https://zksync.drpc.org",
 					"client": "Geth/v10.0.0/drpc",
-					"block": 73417863,
+					"block": 73439453,
 					"strategy": "factory",
 					"calibrated": true,
 					"rejectionExample": "execution reverted",
@@ -10314,168 +10662,19 @@
 			}
 		},
 		{
-			"name": "Flow",
-			"chainId": 747,
-			"tvlUsd": 7070539,
-			"rpcUrls": [
-				"https://mainnet.evm.nodes.onflow.org"
-			],
-			"witnesses": [
-				{
-					"url": "https://mainnet.evm.nodes.onflow.org",
-					"client": "flow-evm-gateway@v1.5.9-rc.2",
-					"block": 88757797,
-					"strategy": "stateOverride",
-					"calibrated": true,
-					"rejectionExample": "failed transaction: invalid opcode: opcode 0xc not defined",
-					"opcodes": {
-						"PUSH0": {
-							"status": "supported",
-							"evidence": "executed",
-							"grade": "executed"
-						},
-						"CLZ": {
-							"status": "supported",
-							"evidence": "executed",
-							"grade": "executed"
-						},
-						"TLOAD": {
-							"status": "supported",
-							"evidence": "executed",
-							"grade": "executed"
-						},
-						"TSTORE": {
-							"status": "supported",
-							"evidence": "executed",
-							"grade": "executed"
-						}
-					}
-				},
-				{
-					"url": "https://mainnet.evm.nodes.onflow.org",
-					"client": "flow-evm-gateway@v1.5.9-rc.2",
-					"block": 88757797,
-					"strategy": "nullTo",
-					"calibrated": true,
-					"rejectionExample": "failed transaction: invalid opcode: opcode 0xc not defined",
-					"opcodes": {
-						"PUSH0": {
-							"status": "supported",
-							"evidence": "executed",
-							"grade": "executed"
-						},
-						"CLZ": {
-							"status": "supported",
-							"evidence": "executed",
-							"grade": "executed"
-						},
-						"TLOAD": {
-							"status": "supported",
-							"evidence": "executed",
-							"grade": "executed"
-						},
-						"TSTORE": {
-							"status": "supported",
-							"evidence": "executed",
-							"grade": "executed"
-						}
-					}
-				},
-				{
-					"url": "https://mainnet.evm.nodes.onflow.org",
-					"client": "flow-evm-gateway@v1.5.9-rc.2",
-					"block": 88757797,
-					"strategy": "factory",
-					"calibrated": true,
-					"rejectionExample": "execution reverted",
-					"opcodes": {
-						"PUSH0": {
-							"status": "supported",
-							"evidence": "executed",
-							"grade": "executed"
-						},
-						"CLZ": {
-							"status": "supported",
-							"evidence": "executed",
-							"grade": "executed"
-						},
-						"TLOAD": {
-							"status": "supported",
-							"evidence": "executed",
-							"grade": "executed"
-						},
-						"TSTORE": {
-							"status": "supported",
-							"evidence": "executed",
-							"grade": "executed"
-						}
-					}
-				}
-			],
-			"opcodes": {
-				"PUSH0": {
-					"status": "unknown",
-					"confidence": "single-operator",
-					"observed": "supported",
-					"witnesses": 3,
-					"operators": 1,
-					"strategies": [
-						"stateOverride",
-						"nullTo",
-						"factory"
-					]
-				},
-				"CLZ": {
-					"status": "unknown",
-					"confidence": "single-operator",
-					"observed": "supported",
-					"witnesses": 3,
-					"operators": 1,
-					"strategies": [
-						"stateOverride",
-						"nullTo",
-						"factory"
-					]
-				},
-				"TLOAD": {
-					"status": "unknown",
-					"confidence": "single-operator",
-					"observed": "supported",
-					"witnesses": 3,
-					"operators": 1,
-					"strategies": [
-						"stateOverride",
-						"nullTo",
-						"factory"
-					]
-				},
-				"TSTORE": {
-					"status": "unknown",
-					"confidence": "single-operator",
-					"observed": "supported",
-					"witnesses": 3,
-					"operators": 1,
-					"strategies": [
-						"stateOverride",
-						"nullTo",
-						"factory"
-					]
-				}
-			}
-		},
-		{
 			"name": "Ronin",
 			"chainId": 2020,
-			"tvlUsd": 6807264,
+			"tvlUsd": 7199689,
 			"rpcUrls": [
 				"https://api.roninchain.com/rpc",
+				"https://2020.rpc.thirdweb.com",
 				"https://ronin.drpc.org"
 			],
 			"witnesses": [
 				{
 					"url": "https://api.roninchain.com/rpc",
 					"client": "conduit-op-reth/v2.5.2-81d2e60/x86_64-unknown-linux-gnu",
-					"block": 65063487,
+					"block": 65105768,
 					"strategy": "stateOverride",
 					"calibrated": true,
 					"rejectionExample": "EVM error: OpcodeNotFound",
@@ -10505,7 +10704,7 @@
 				{
 					"url": "https://api.roninchain.com/rpc",
 					"client": "conduit-op-reth/v2.5.2-81d2e60/x86_64-unknown-linux-gnu",
-					"block": 65063487,
+					"block": 65105768,
 					"strategy": "nullTo",
 					"calibrated": true,
 					"rejectionExample": "EVM error: OpcodeNotFound",
@@ -10535,7 +10734,7 @@
 				{
 					"url": "https://api.roninchain.com/rpc",
 					"client": "conduit-op-reth/v2.5.2-81d2e60/x86_64-unknown-linux-gnu",
-					"block": 65063487,
+					"block": 65105768,
 					"strategy": "factory",
 					"calibrated": true,
 					"rejectionExample": "execution reverted",
@@ -10563,12 +10762,12 @@
 					}
 				},
 				{
-					"url": "https://ronin.drpc.org",
-					"client": "Geth/v10.0.0/drpc",
-					"block": 65063489,
+					"url": "https://2020.rpc.thirdweb.com",
+					"client": "thirdweb/1.0",
+					"block": 65105770,
 					"strategy": "stateOverride",
 					"calibrated": true,
-					"rejectionExample": "EVM error: OpcodeNotFound",
+					"rejectionExample": "Unknown block",
 					"opcodes": {
 						"PUSH0": {
 							"status": "supported",
@@ -10593,9 +10792,9 @@
 					}
 				},
 				{
-					"url": "https://ronin.drpc.org",
-					"client": "Geth/v10.0.0/drpc",
-					"block": 65063489,
+					"url": "https://2020.rpc.thirdweb.com",
+					"client": "thirdweb/1.0",
+					"block": 65105770,
 					"strategy": "nullTo",
 					"calibrated": true,
 					"rejectionExample": "EVM error: OpcodeNotFound",
@@ -10623,9 +10822,9 @@
 					}
 				},
 				{
-					"url": "https://ronin.drpc.org",
-					"client": "Geth/v10.0.0/drpc",
-					"block": 65063489,
+					"url": "https://2020.rpc.thirdweb.com",
+					"client": "thirdweb/1.0",
+					"block": 65105770,
 					"strategy": "factory",
 					"calibrated": true,
 					"rejectionExample": "execution reverted",
@@ -10705,22 +10904,513 @@
 					],
 					"evidence": "executed",
 					"grade": "executed"
+				}
+			}
+		},
+		{
+			"name": "Flow",
+			"chainId": 747,
+			"tvlUsd": 7160063,
+			"rpcUrls": [
+				"https://mainnet.evm.nodes.onflow.org",
+				"https://747.rpc.thirdweb.com"
+			],
+			"witnesses": [
+				{
+					"url": "https://mainnet.evm.nodes.onflow.org",
+					"client": "flow-evm-gateway@v1.5.9-rc.2",
+					"block": 88863498,
+					"strategy": "stateOverride",
+					"calibrated": true,
+					"rejectionExample": "failed transaction: invalid opcode: opcode 0xc not defined",
+					"opcodes": {
+						"PUSH0": {
+							"status": "supported",
+							"evidence": "executed",
+							"grade": "executed"
+						},
+						"CLZ": {
+							"status": "supported",
+							"evidence": "executed",
+							"grade": "executed"
+						},
+						"TLOAD": {
+							"status": "supported",
+							"evidence": "executed",
+							"grade": "executed"
+						},
+						"TSTORE": {
+							"status": "supported",
+							"evidence": "executed",
+							"grade": "executed"
+						}
+					}
+				},
+				{
+					"url": "https://mainnet.evm.nodes.onflow.org",
+					"client": "flow-evm-gateway@v1.5.9-rc.2",
+					"block": 88863498,
+					"strategy": "nullTo",
+					"calibrated": true,
+					"rejectionExample": "failed transaction: invalid opcode: opcode 0xc not defined",
+					"opcodes": {
+						"PUSH0": {
+							"status": "supported",
+							"evidence": "executed",
+							"grade": "executed"
+						},
+						"CLZ": {
+							"status": "supported",
+							"evidence": "executed",
+							"grade": "executed"
+						},
+						"TLOAD": {
+							"status": "supported",
+							"evidence": "executed",
+							"grade": "executed"
+						},
+						"TSTORE": {
+							"status": "supported",
+							"evidence": "executed",
+							"grade": "executed"
+						}
+					}
+				},
+				{
+					"url": "https://mainnet.evm.nodes.onflow.org",
+					"client": "flow-evm-gateway@v1.5.9-rc.2",
+					"block": 88863498,
+					"strategy": "factory",
+					"calibrated": true,
+					"rejectionExample": "execution reverted",
+					"opcodes": {
+						"PUSH0": {
+							"status": "supported",
+							"evidence": "executed",
+							"grade": "executed"
+						},
+						"CLZ": {
+							"status": "supported",
+							"evidence": "executed",
+							"grade": "executed"
+						},
+						"TLOAD": {
+							"status": "supported",
+							"evidence": "executed",
+							"grade": "executed"
+						},
+						"TSTORE": {
+							"status": "supported",
+							"evidence": "executed",
+							"grade": "executed"
+						}
+					}
+				},
+				{
+					"url": "https://747.rpc.thirdweb.com",
+					"client": "thirdweb/1.0",
+					"block": 88863499,
+					"strategy": "stateOverride",
+					"calibrated": true,
+					"rejectionExample": "failed transaction: invalid opcode: opcode 0xc not defined",
+					"opcodes": {
+						"PUSH0": {
+							"status": "supported",
+							"evidence": "executed",
+							"grade": "executed"
+						},
+						"CLZ": {
+							"status": "supported",
+							"evidence": "executed",
+							"grade": "executed"
+						},
+						"TLOAD": {
+							"status": "supported",
+							"evidence": "executed",
+							"grade": "executed"
+						},
+						"TSTORE": {
+							"status": "supported",
+							"evidence": "executed",
+							"grade": "executed"
+						}
+					}
+				},
+				{
+					"url": "https://747.rpc.thirdweb.com",
+					"client": "thirdweb/1.0",
+					"block": 88863499,
+					"strategy": "nullTo",
+					"calibrated": true,
+					"rejectionExample": "failed transaction: invalid opcode: opcode 0xc not defined",
+					"opcodes": {
+						"PUSH0": {
+							"status": "supported",
+							"evidence": "executed",
+							"grade": "executed"
+						},
+						"CLZ": {
+							"status": "supported",
+							"evidence": "executed",
+							"grade": "executed"
+						},
+						"TLOAD": {
+							"status": "supported",
+							"evidence": "executed",
+							"grade": "executed"
+						},
+						"TSTORE": {
+							"status": "supported",
+							"evidence": "executed",
+							"grade": "executed"
+						}
+					}
+				},
+				{
+					"url": "https://747.rpc.thirdweb.com",
+					"client": "thirdweb/1.0",
+					"block": 88863499,
+					"strategy": "factory",
+					"calibrated": true,
+					"rejectionExample": "execution reverted",
+					"opcodes": {
+						"PUSH0": {
+							"status": "supported",
+							"evidence": "executed",
+							"grade": "executed"
+						},
+						"CLZ": {
+							"status": "supported",
+							"evidence": "executed",
+							"grade": "executed"
+						},
+						"TLOAD": {
+							"status": "supported",
+							"evidence": "executed",
+							"grade": "executed"
+						},
+						"TSTORE": {
+							"status": "supported",
+							"evidence": "executed",
+							"grade": "executed"
+						}
+					}
+				}
+			],
+			"opcodes": {
+				"PUSH0": {
+					"status": "supported",
+					"confidence": "confirmed",
+					"witnesses": 6,
+					"operators": 2,
+					"strategies": [
+						"stateOverride",
+						"nullTo",
+						"factory"
+					],
+					"evidence": "executed",
+					"grade": "executed"
+				},
+				"CLZ": {
+					"status": "supported",
+					"confidence": "confirmed",
+					"witnesses": 6,
+					"operators": 2,
+					"strategies": [
+						"stateOverride",
+						"nullTo",
+						"factory"
+					],
+					"evidence": "executed",
+					"grade": "executed"
+				},
+				"TLOAD": {
+					"status": "supported",
+					"confidence": "confirmed",
+					"witnesses": 6,
+					"operators": 2,
+					"strategies": [
+						"stateOverride",
+						"nullTo",
+						"factory"
+					],
+					"evidence": "executed",
+					"grade": "executed"
+				},
+				"TSTORE": {
+					"status": "supported",
+					"confidence": "confirmed",
+					"witnesses": 6,
+					"operators": 2,
+					"strategies": [
+						"stateOverride",
+						"nullTo",
+						"factory"
+					],
+					"evidence": "executed",
+					"grade": "executed"
+				}
+			}
+		},
+		{
+			"name": "Merlin",
+			"chainId": 4200,
+			"tvlUsd": 6989753,
+			"rpcUrls": [
+				"https://rpc.merlinchain.io",
+				"https://4200.rpc.thirdweb.com"
+			],
+			"witnesses": [
+				{
+					"url": "https://rpc.merlinchain.io",
+					"client": "cdk-erigon/v2.0.3/linux-amd64/go1.21.5",
+					"block": 33780745,
+					"strategy": "stateOverride",
+					"calibrated": true,
+					"rejectionExample": "invalid opcode: opcode 0xc not defined",
+					"opcodes": {
+						"PUSH0": {
+							"status": "supported",
+							"evidence": "executed",
+							"grade": "executed"
+						},
+						"CLZ": {
+							"status": "unsupported",
+							"evidence": "invalid opcode: opcode 0x1e not defined",
+							"grade": "specific"
+						},
+						"TLOAD": {
+							"status": "unsupported",
+							"evidence": "invalid opcode: TLOAD",
+							"grade": "specific"
+						},
+						"TSTORE": {
+							"status": "unsupported",
+							"evidence": "invalid opcode: TSTORE",
+							"grade": "specific"
+						}
+					}
+				},
+				{
+					"url": "https://rpc.merlinchain.io",
+					"client": "cdk-erigon/v2.0.3/linux-amd64/go1.21.5",
+					"block": 33780745,
+					"strategy": "nullTo",
+					"calibrated": true,
+					"rejectionExample": "invalid opcode: opcode 0xc not defined",
+					"opcodes": {
+						"PUSH0": {
+							"status": "supported",
+							"evidence": "executed",
+							"grade": "executed"
+						},
+						"CLZ": {
+							"status": "unsupported",
+							"evidence": "invalid opcode: opcode 0x1e not defined",
+							"grade": "specific"
+						},
+						"TLOAD": {
+							"status": "unsupported",
+							"evidence": "invalid opcode: TLOAD",
+							"grade": "specific"
+						},
+						"TSTORE": {
+							"status": "unsupported",
+							"evidence": "invalid opcode: TSTORE",
+							"grade": "specific"
+						}
+					}
+				},
+				{
+					"url": "https://rpc.merlinchain.io",
+					"client": "cdk-erigon/v2.0.3/linux-amd64/go1.21.5",
+					"block": 33780745,
+					"strategy": "factory",
+					"calibrated": true,
+					"rejectionExample": "execution reverted",
+					"opcodes": {
+						"PUSH0": {
+							"status": "supported",
+							"evidence": "executed",
+							"grade": "executed"
+						},
+						"CLZ": {
+							"status": "unsupported",
+							"evidence": "execution reverted",
+							"grade": "generic"
+						},
+						"TLOAD": {
+							"status": "unsupported",
+							"evidence": "execution reverted",
+							"grade": "generic"
+						},
+						"TSTORE": {
+							"status": "unsupported",
+							"evidence": "execution reverted",
+							"grade": "generic"
+						}
+					}
+				},
+				{
+					"url": "https://4200.rpc.thirdweb.com",
+					"client": "thirdweb/1.0",
+					"block": 33780747,
+					"strategy": "stateOverride",
+					"calibrated": true,
+					"rejectionExample": "invalid opcode: opcode 0xc not defined",
+					"opcodes": {
+						"PUSH0": {
+							"status": "supported",
+							"evidence": "executed",
+							"grade": "executed"
+						},
+						"CLZ": {
+							"status": "unsupported",
+							"evidence": "invalid opcode: opcode 0x1e not defined",
+							"grade": "specific"
+						},
+						"TLOAD": {
+							"status": "unsupported",
+							"evidence": "invalid opcode: TLOAD",
+							"grade": "specific"
+						},
+						"TSTORE": {
+							"status": "unsupported",
+							"evidence": "invalid opcode: TSTORE",
+							"grade": "specific"
+						}
+					}
+				},
+				{
+					"url": "https://4200.rpc.thirdweb.com",
+					"client": "thirdweb/1.0",
+					"block": 33780747,
+					"strategy": "nullTo",
+					"calibrated": true,
+					"rejectionExample": "invalid opcode: opcode 0xc not defined",
+					"opcodes": {
+						"PUSH0": {
+							"status": "supported",
+							"evidence": "executed",
+							"grade": "executed"
+						},
+						"CLZ": {
+							"status": "unsupported",
+							"evidence": "invalid opcode: opcode 0x1e not defined",
+							"grade": "specific"
+						},
+						"TLOAD": {
+							"status": "unsupported",
+							"evidence": "invalid opcode: TLOAD",
+							"grade": "specific"
+						},
+						"TSTORE": {
+							"status": "unsupported",
+							"evidence": "invalid opcode: TSTORE",
+							"grade": "specific"
+						}
+					}
+				},
+				{
+					"url": "https://4200.rpc.thirdweb.com",
+					"client": "thirdweb/1.0",
+					"block": 33780747,
+					"strategy": "factory",
+					"calibrated": true,
+					"rejectionExample": "execution reverted",
+					"opcodes": {
+						"PUSH0": {
+							"status": "supported",
+							"evidence": "executed",
+							"grade": "executed"
+						},
+						"CLZ": {
+							"status": "unsupported",
+							"evidence": "execution reverted",
+							"grade": "generic"
+						},
+						"TLOAD": {
+							"status": "unsupported",
+							"evidence": "execution reverted",
+							"grade": "generic"
+						},
+						"TSTORE": {
+							"status": "unsupported",
+							"evidence": "execution reverted",
+							"grade": "generic"
+						}
+					}
+				}
+			],
+			"opcodes": {
+				"PUSH0": {
+					"status": "supported",
+					"confidence": "confirmed",
+					"witnesses": 6,
+					"operators": 2,
+					"strategies": [
+						"stateOverride",
+						"nullTo",
+						"factory"
+					],
+					"evidence": "executed",
+					"grade": "executed"
+				},
+				"CLZ": {
+					"status": "unsupported",
+					"confidence": "confirmed",
+					"witnesses": 6,
+					"operators": 2,
+					"strategies": [
+						"stateOverride",
+						"nullTo",
+						"factory"
+					],
+					"evidence": "invalid opcode: opcode 0x1e not defined",
+					"grade": "specific"
+				},
+				"TLOAD": {
+					"status": "unsupported",
+					"confidence": "confirmed",
+					"witnesses": 6,
+					"operators": 2,
+					"strategies": [
+						"stateOverride",
+						"nullTo",
+						"factory"
+					],
+					"evidence": "invalid opcode: TLOAD",
+					"grade": "specific"
+				},
+				"TSTORE": {
+					"status": "unsupported",
+					"confidence": "confirmed",
+					"witnesses": 6,
+					"operators": 2,
+					"strategies": [
+						"stateOverride",
+						"nullTo",
+						"factory"
+					],
+					"evidence": "invalid opcode: TSTORE",
+					"grade": "specific"
 				}
 			}
 		},
 		{
 			"name": "Bifrost Network",
 			"chainId": 3068,
-			"tvlUsd": 6639972,
+			"tvlUsd": 6680211,
 			"rpcUrls": [
 				"https://public-01.mainnet.bifrostnetwork.com/rpc",
+				"https://3068.rpc.thirdweb.com",
 				"https://public-02.mainnet.bifrostnetwork.com/rpc"
 			],
 			"witnesses": [
 				{
 					"url": "https://public-01.mainnet.bifrostnetwork.com/rpc",
 					"client": "bifrost-node/v2.2.5-4157374cc4c/linux-x86_64/rustc1.94.0",
-					"block": 41239343,
+					"block": 41267292,
 					"strategy": "stateOverride",
 					"calibrated": true,
 					"rejectionExample": "evm error: InvalidCode(Opcode(12))",
@@ -10750,7 +11440,7 @@
 				{
 					"url": "https://public-01.mainnet.bifrostnetwork.com/rpc",
 					"client": "bifrost-node/v2.2.5-4157374cc4c/linux-x86_64/rustc1.94.0",
-					"block": 41239343,
+					"block": 41267292,
 					"strategy": "nullTo",
 					"calibrated": true,
 					"rejectionExample": "evm error: InvalidCode(Opcode(12))",
@@ -10780,15 +11470,15 @@
 				{
 					"url": "https://public-01.mainnet.bifrostnetwork.com/rpc",
 					"client": "bifrost-node/v2.2.5-4157374cc4c/linux-x86_64/rustc1.94.0",
-					"block": 41239343,
+					"block": 41267292,
 					"strategy": "factory",
 					"calibrated": false,
 					"rejected": "strategy unavailable on this chain"
 				},
 				{
-					"url": "https://public-02.mainnet.bifrostnetwork.com/rpc",
-					"client": "bifrost-node/v2.2.5-4157374cc4c/linux-x86_64/rustc1.94.0",
-					"block": 41239344,
+					"url": "https://3068.rpc.thirdweb.com",
+					"client": "thirdweb/1.0",
+					"block": 41267293,
 					"strategy": "stateOverride",
 					"calibrated": true,
 					"rejectionExample": "evm error: InvalidCode(Opcode(12))",
@@ -10816,9 +11506,9 @@
 					}
 				},
 				{
-					"url": "https://public-02.mainnet.bifrostnetwork.com/rpc",
-					"client": "bifrost-node/v2.2.5-4157374cc4c/linux-x86_64/rustc1.94.0",
-					"block": 41239344,
+					"url": "https://3068.rpc.thirdweb.com",
+					"client": "thirdweb/1.0",
+					"block": 41267293,
 					"strategy": "nullTo",
 					"calibrated": true,
 					"rejectionExample": "evm error: InvalidCode(Opcode(12))",
@@ -10846,9 +11536,9 @@
 					}
 				},
 				{
-					"url": "https://public-02.mainnet.bifrostnetwork.com/rpc",
-					"client": "bifrost-node/v2.2.5-4157374cc4c/linux-x86_64/rustc1.94.0",
-					"block": 41239344,
+					"url": "https://3068.rpc.thirdweb.com",
+					"client": "thirdweb/1.0",
+					"block": 41267293,
 					"strategy": "factory",
 					"calibrated": false,
 					"rejected": "strategy unavailable on this chain"
@@ -10856,55 +11546,59 @@
 			],
 			"opcodes": {
 				"PUSH0": {
-					"status": "unknown",
-					"confidence": "single-operator",
-					"observed": "supported",
+					"status": "supported",
+					"confidence": "confirmed",
 					"witnesses": 4,
-					"operators": 1,
+					"operators": 2,
 					"strategies": [
 						"stateOverride",
 						"nullTo"
-					]
+					],
+					"evidence": "executed",
+					"grade": "executed"
 				},
 				"CLZ": {
-					"status": "unknown",
-					"confidence": "single-operator",
-					"observed": "supported",
+					"status": "supported",
+					"confidence": "confirmed",
 					"witnesses": 4,
-					"operators": 1,
+					"operators": 2,
 					"strategies": [
 						"stateOverride",
 						"nullTo"
-					]
+					],
+					"evidence": "executed",
+					"grade": "executed"
 				},
 				"TLOAD": {
-					"status": "unknown",
-					"confidence": "single-operator",
-					"observed": "supported",
+					"status": "supported",
+					"confidence": "confirmed",
 					"witnesses": 4,
-					"operators": 1,
+					"operators": 2,
 					"strategies": [
 						"stateOverride",
 						"nullTo"
-					]
+					],
+					"evidence": "executed",
+					"grade": "executed"
 				},
 				"TSTORE": {
-					"status": "unknown",
-					"confidence": "single-operator",
-					"observed": "supported",
+					"status": "supported",
+					"confidence": "confirmed",
 					"witnesses": 4,
-					"operators": 1,
+					"operators": 2,
 					"strategies": [
 						"stateOverride",
 						"nullTo"
-					]
+					],
+					"evidence": "executed",
+					"grade": "executed"
 				}
 			}
 		},
 		{
 			"name": "Citrea",
 			"chainId": 4114,
-			"tvlUsd": 6316752,
+			"tvlUsd": 6644269,
 			"rpcUrls": [
 				"https://rpc.mainnet.citrea.xyz"
 			],
@@ -10912,7 +11606,7 @@
 				{
 					"url": "https://rpc.mainnet.citrea.xyz",
 					"client": "citrea/v3.1.0-rc.1/aarch64/rust-1.97.1",
-					"block": 16746603,
+					"block": 16788885,
 					"strategy": "stateOverride",
 					"calibrated": true,
 					"rejectionExample": "EVM error: OpcodeNotFound",
@@ -10942,7 +11636,7 @@
 				{
 					"url": "https://rpc.mainnet.citrea.xyz",
 					"client": "citrea/v3.1.0-rc.1/aarch64/rust-1.97.1",
-					"block": 16746603,
+					"block": 16788885,
 					"strategy": "nullTo",
 					"calibrated": true,
 					"rejectionExample": "EVM error: OpcodeNotFound",
@@ -10972,7 +11666,7 @@
 				{
 					"url": "https://rpc.mainnet.citrea.xyz",
 					"client": "citrea/v3.1.0-rc.1/aarch64/rust-1.97.1",
-					"block": 16746603,
+					"block": 16788885,
 					"strategy": "factory",
 					"calibrated": true,
 					"rejectionExample": "execution reverted",
@@ -11054,15 +11748,16 @@
 		{
 			"name": "Fluent",
 			"chainId": 25363,
-			"tvlUsd": 5742853,
+			"tvlUsd": 5734801,
 			"rpcUrls": [
-				"https://rpc.fluent.xyz"
+				"https://rpc.fluent.xyz",
+				"https://25363.rpc.thirdweb.com"
 			],
 			"witnesses": [
 				{
 					"url": "https://rpc.fluent.xyz",
 					"client": null,
-					"block": 23825930,
+					"block": 23910494,
 					"strategy": "stateOverride",
 					"calibrated": true,
 					"rejectionExample": "EVM error: OpcodeNotFound",
@@ -11092,7 +11787,7 @@
 				{
 					"url": "https://rpc.fluent.xyz",
 					"client": null,
-					"block": 23825930,
+					"block": 23910494,
 					"strategy": "nullTo",
 					"calibrated": true,
 					"rejectionExample": "EVM error: OpcodeNotFound",
@@ -11122,7 +11817,7 @@
 				{
 					"url": "https://rpc.fluent.xyz",
 					"client": null,
-					"block": 23825930,
+					"block": 23910494,
 					"strategy": "factory",
 					"calibrated": true,
 					"rejectionExample": "execution reverted",
@@ -11148,74 +11843,14 @@
 							"grade": "executed"
 						}
 					}
-				}
-			],
-			"opcodes": {
-				"PUSH0": {
-					"status": "unknown",
-					"confidence": "single-operator",
-					"observed": "supported",
-					"witnesses": 3,
-					"operators": 1,
-					"strategies": [
-						"stateOverride",
-						"nullTo",
-						"factory"
-					]
 				},
-				"CLZ": {
-					"status": "unknown",
-					"confidence": "single-operator",
-					"observed": "supported",
-					"witnesses": 3,
-					"operators": 1,
-					"strategies": [
-						"stateOverride",
-						"nullTo",
-						"factory"
-					]
-				},
-				"TLOAD": {
-					"status": "unknown",
-					"confidence": "single-operator",
-					"observed": "supported",
-					"witnesses": 3,
-					"operators": 1,
-					"strategies": [
-						"stateOverride",
-						"nullTo",
-						"factory"
-					]
-				},
-				"TSTORE": {
-					"status": "unknown",
-					"confidence": "single-operator",
-					"observed": "supported",
-					"witnesses": 3,
-					"operators": 1,
-					"strategies": [
-						"stateOverride",
-						"nullTo",
-						"factory"
-					]
-				}
-			}
-		},
-		{
-			"name": "Merlin",
-			"chainId": 4200,
-			"tvlUsd": 5649048,
-			"rpcUrls": [
-				"https://rpc.merlinchain.io"
-			],
-			"witnesses": [
 				{
-					"url": "https://rpc.merlinchain.io",
-					"client": "cdk-erigon/v2.0.3/linux-amd64/go1.21.5",
-					"block": 33759893,
+					"url": "https://25363.rpc.thirdweb.com",
+					"client": "thirdweb/1.0",
+					"block": 23910514,
 					"strategy": "stateOverride",
 					"calibrated": true,
-					"rejectionExample": "invalid opcode: opcode 0xc not defined",
+					"rejectionExample": "EVM error: OpcodeNotFound",
 					"opcodes": {
 						"PUSH0": {
 							"status": "supported",
@@ -11223,29 +11858,29 @@
 							"grade": "executed"
 						},
 						"CLZ": {
-							"status": "unsupported",
-							"evidence": "invalid opcode: opcode 0x1e not defined",
-							"grade": "specific"
+							"status": "supported",
+							"evidence": "executed",
+							"grade": "executed"
 						},
 						"TLOAD": {
-							"status": "unsupported",
-							"evidence": "invalid opcode: TLOAD",
-							"grade": "specific"
+							"status": "supported",
+							"evidence": "executed",
+							"grade": "executed"
 						},
 						"TSTORE": {
-							"status": "unsupported",
-							"evidence": "invalid opcode: TSTORE",
-							"grade": "specific"
+							"status": "supported",
+							"evidence": "executed",
+							"grade": "executed"
 						}
 					}
 				},
 				{
-					"url": "https://rpc.merlinchain.io",
-					"client": "cdk-erigon/v2.0.3/linux-amd64/go1.21.5",
-					"block": 33759893,
+					"url": "https://25363.rpc.thirdweb.com",
+					"client": "thirdweb/1.0",
+					"block": 23910514,
 					"strategy": "nullTo",
 					"calibrated": true,
-					"rejectionExample": "invalid opcode: opcode 0xc not defined",
+					"rejectionExample": "EVM error: OpcodeNotFound",
 					"opcodes": {
 						"PUSH0": {
 							"status": "supported",
@@ -11253,26 +11888,26 @@
 							"grade": "executed"
 						},
 						"CLZ": {
-							"status": "unsupported",
-							"evidence": "invalid opcode: opcode 0x1e not defined",
-							"grade": "specific"
+							"status": "supported",
+							"evidence": "executed",
+							"grade": "executed"
 						},
 						"TLOAD": {
-							"status": "unsupported",
-							"evidence": "invalid opcode: TLOAD",
-							"grade": "specific"
+							"status": "supported",
+							"evidence": "executed",
+							"grade": "executed"
 						},
 						"TSTORE": {
-							"status": "unsupported",
-							"evidence": "invalid opcode: TSTORE",
-							"grade": "specific"
+							"status": "supported",
+							"evidence": "executed",
+							"grade": "executed"
 						}
 					}
 				},
 				{
-					"url": "https://rpc.merlinchain.io",
-					"client": "cdk-erigon/v2.0.3/linux-amd64/go1.21.5",
-					"block": 33759893,
+					"url": "https://25363.rpc.thirdweb.com",
+					"client": "thirdweb/1.0",
+					"block": 23910514,
 					"strategy": "factory",
 					"calibrated": true,
 					"rejectionExample": "execution reverted",
@@ -11283,71 +11918,75 @@
 							"grade": "executed"
 						},
 						"CLZ": {
-							"status": "unsupported",
-							"evidence": "execution reverted",
-							"grade": "generic"
+							"status": "supported",
+							"evidence": "executed",
+							"grade": "executed"
 						},
 						"TLOAD": {
-							"status": "unsupported",
-							"evidence": "execution reverted",
-							"grade": "generic"
+							"status": "supported",
+							"evidence": "executed",
+							"grade": "executed"
 						},
 						"TSTORE": {
-							"status": "unsupported",
-							"evidence": "execution reverted",
-							"grade": "generic"
+							"status": "supported",
+							"evidence": "executed",
+							"grade": "executed"
 						}
 					}
 				}
 			],
 			"opcodes": {
 				"PUSH0": {
-					"status": "unknown",
-					"confidence": "single-operator",
-					"observed": "supported",
-					"witnesses": 3,
-					"operators": 1,
+					"status": "supported",
+					"confidence": "confirmed",
+					"witnesses": 6,
+					"operators": 2,
 					"strategies": [
 						"stateOverride",
 						"nullTo",
 						"factory"
-					]
+					],
+					"evidence": "executed",
+					"grade": "executed"
 				},
 				"CLZ": {
-					"status": "unknown",
-					"confidence": "single-operator",
-					"observed": "unsupported",
-					"witnesses": 3,
-					"operators": 1,
+					"status": "supported",
+					"confidence": "confirmed",
+					"witnesses": 6,
+					"operators": 2,
 					"strategies": [
 						"stateOverride",
 						"nullTo",
 						"factory"
-					]
+					],
+					"evidence": "executed",
+					"grade": "executed"
 				},
 				"TLOAD": {
-					"status": "unknown",
-					"confidence": "single-operator",
-					"observed": "unsupported",
-					"witnesses": 3,
-					"operators": 1,
+					"status": "supported",
+					"confidence": "confirmed",
+					"witnesses": 6,
+					"operators": 2,
 					"strategies": [
 						"stateOverride",
 						"nullTo",
 						"factory"
-					]
+					],
+					"evidence": "executed",
+					"grade": "executed"
 				},
 				"TSTORE": {
-					"status": "unknown",
-					"confidence": "single-operator",
-					"observed": "unsupported",
-					"witnesses": 3,
-					"operators": 1,
+					"status": "supported",
+					"confidence": "confirmed",
+					"witnesses": 6,
+					"operators": 2,
 					"strategies": [
 						"stateOverride",
 						"nullTo",
 						"factory"
-					]
+					],
+					"evidence": "executed",
+					"grade": "executed"
 				}
 			}
 		}
