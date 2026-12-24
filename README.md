@@ -2,72 +2,72 @@
 
 Which EVM opcodes are supported on which chains, measured periodically against live nodes.
 
-- **Last updated:** 23 December 2026, 13:17 UTC
-- **Chain set and TVL from DefiLlama:** 23 December 2026, 13:14 UTC
+- **Last updated:** 24 December 2026, 13:27 UTC
+- **Chain set and TVL from DefiLlama:** 24 December 2026, 13:24 UTC
 - **Refreshed:** daily at 06:00 UTC
 - **How this is measured:** [METHOD.md](./METHOD.md)
 
 ## Representativeness
 
-The top 50 EVM chains by TVL, ranked by DefiLlama with endpoints from `ethereum-lists/chains`. The last run answered **99.8% of EVM TVL** ($53.6B), of which **91.5%** ($49.1B) is confirmed by two operators on every opcode.
+The top 50 EVM chains by TVL, ranked by DefiLlama with endpoints from `ethereum-lists/chains`. The last run answered **99.8% of EVM TVL** ($54.5B), of which **91.5%** ($50.0B) is confirmed by two operators on every opcode.
 
 ## Summary
 
 | opcode | byte | fork | EIP | supported (chains %) | supported (TVL %) |
 | --- | --- | --- | --- | --- | --- |
-| `PUSH0` | `0x5f` | Shanghai | EIP-3855 | **98%** (48 of 49) | **100%** ($53.6B of $53.6B) |
-| `CLZ` | `0x1e` | Fusaka | EIP-7939 | **65%** (32 of 49) | **86%** ($46.1B of $53.6B) |
-| `TLOAD` | `0x5c` | Cancun | EIP-1153 | **96%** (47 of 49) | **100%** ($53.5B of $53.6B) |
-| `TSTORE` | `0x5d` | Cancun | EIP-1153 | **96%** (47 of 49) | **100%** ($53.5B of $53.6B) |
+| `PUSH0` | `0x5f` | Shanghai | EIP-3855 | **98%** (48 of 49) | **100%** ($54.5B of $54.5B) |
+| `CLZ` | `0x1e` | Fusaka | EIP-7939 | **65%** (32 of 49) | **86%** ($46.8B of $54.5B) |
+| `TLOAD` | `0x5c` | Cancun | EIP-1153 | **96%** (47 of 49) | **100%** ($54.4B of $54.5B) |
+| `TSTORE` | `0x5d` | Cancun | EIP-1153 | **96%** (47 of 49) | **100%** ($54.4B of $54.5B) |
 
 ## Top 49 EVM Chains Opcodes Support
 
 | # | chain | chain id | TVL | PUSH0 | CLZ | TLOAD | TSTORE |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 1 | Ethereum | 1 | $32.6B | yes | yes | yes | yes |
-| 2 | Base | 8453 | $4.0B | yes | yes | yes | yes |
+| 1 | Ethereum | 1 | $33.2B | yes | yes | yes | yes |
+| 2 | Base | 8453 | $4.1B | yes | yes | yes | yes |
 | 3 | Tron | 728126428 | $4.0B | yes* | no* | yes* | yes* |
-| 4 | BSC | 56 | $3.5B | yes | yes | yes | yes |
+| 4 | BSC | 56 | $3.7B | yes | yes | yes | yes |
 | 5 | Hyperliquid L1 | 999 | $2.3B | yes | no | yes | yes |
 | 6 | Arbitrum | 42161 | $1.1B | yes | yes | yes | yes |
-| 7 | Robinhood Chain | 4663 | $981M | yes | yes | yes | yes |
-| 8 | Monad | 143 | $631M | yes | yes | yes | yes |
-| 9 | Polygon | 137 | $591M | yes | yes | yes | yes |
-| 10 | Arc | 5042 | $578M | yes | yes | yes | yes |
-| 11 | Anubis | 6714 | $455M | yes~ | yes~ | yes~ | yes~ |
-| 12 | Avalanche | 43114 | $409M | yes | no | yes | yes |
-| 13 | Stable | 988 | $397M | yes | yes | yes | yes |
-| 14 | OP Mainnet | 10 | $385M | yes | yes | yes | yes |
-| 15 | Plasma | 9745 | $335M | yes | no | yes | yes |
-| 16 | X Layer | 196 | $246M | yes | no | yes | yes |
-| 17 | Pharos | 1672 | $160M | yes | yes | yes | yes |
-| 18 | Ink | 57073 | $150M | yes | yes | yes | yes |
-| 19 | Flare | 14 | $96M | yes | no | yes | yes |
+| 7 | Robinhood Chain | 4663 | $991M | yes | yes | yes | yes |
+| 8 | Monad | 143 | $634M | yes | yes | yes | yes |
+| 9 | Polygon | 137 | $599M | yes | yes | yes | yes |
+| 10 | Arc | 5042 | $579M | yes | yes | yes | yes |
+| 11 | Anubis | 6714 | $457M | yes~ | yes~ | yes~ | yes~ |
+| 12 | Avalanche | 43114 | $423M | yes | no | yes | yes |
+| 13 | Stable | 988 | $405M | yes | yes | yes | yes |
+| 14 | OP Mainnet | 10 | $387M | yes | yes | yes | yes |
+| 15 | Plasma | 9745 | $340M | yes | no | yes | yes |
+| 16 | X Layer | 196 | $267M | yes | no | yes | yes |
+| 17 | Ink | 57073 | $151M | yes | yes | yes | yes |
+| 18 | Pharos | 1672 | $101M | yes | yes | yes | yes |
+| 19 | Flare | 14 | $99M | yes | no | yes | yes |
 | 20 | Gnosis | 100 | $66M | yes | yes | yes | yes |
-| 21 | Tempo | 4217 | $65M | yes | yes | yes | yes |
-| 22 | Cronos | 25 | $58M | yes | yes | yes | yes |
-| 23 | PulseChain | 369 | $48M | yes | no | no | no |
-| 24 | Mantle | 5000 | $46M | yes | yes | yes | yes |
-| 25 | Rootstock | 30 | $41M | yes | ? | yes | yes |
-| 26 | World Chain | 480 | $22M | yes | yes | yes | yes |
+| 21 | Tempo | 4217 | $66M | yes | yes | yes | yes |
+| 22 | Cronos | 25 | $60M | yes | yes | yes | yes |
+| 23 | PulseChain | 369 | $52M | yes | no | no | no |
+| 24 | Mantle | 5000 | $48M | yes | yes | yes | yes |
+| 25 | Rootstock | 30 | $42M | yes | ? | yes | yes |
+| 26 | World Chain | 480 | $24M | yes | yes | yes | yes |
 | 27 | Katana | 747474 | $20M | yes | yes | yes | yes |
 | 28 | Berachain | 80094 | $19M | yes | yes | yes | yes |
-| 29 | Unichain | 130 | $18M | yes | yes | yes | yes |
-| 30 | Morph | 2818 | $18M | yes | yes | yes | yes |
-| 31 | Hedera | 295 | $17M | yes | no | yes | yes |
-| 32 | Elysium | 99901 | $15M | yes~ | yes~ | yes~ | yes~ |
+| 29 | Morph | 2818 | $19M | yes | yes | yes | yes |
+| 30 | Unichain | 130 | $18M | yes | yes | yes | yes |
+| 31 | Hedera | 295 | $18M | yes | no | yes | yes |
+| 32 | Elysium | 99901 | $16M | yes~ | yes~ | yes~ | yes~ |
 | 33 | Linea | 59144 | $15M | yes | yes | yes | yes |
 | 34 | Sei | 1329 | $15M | yes | no | yes | yes |
 | 35 | Fraxtal | 252 | $14M | yes | no | yes | yes |
 | 36 | Etherlink | 42793 | $13M | yes | yes | yes | yes |
 | 37 | Celo | 42220 | $11M | yes | no | yes | yes |
 | 38 | Immutable zkEVM | 13371 | $11M | yes | no | yes | yes |
-| 39 | ReyaChain | 1729 | $10M | yes | yes | yes | yes |
-| 40 | Sonic | 146 | $10M | yes | yes | yes | yes |
-| 41 | Soneium | 1868 | $9M | yes | yes | yes | yes |
+| 39 | Sonic | 146 | $10M | yes | yes | yes | yes |
+| 40 | ReyaChain | 1729 | $10M | yes | yes | yes | yes |
+| 41 | Kava | 2222 | $9M | no | no | no | no |
 | 42 | MegaETH | 4326 | $9M | yes | no | yes | yes |
-| 43 | Kava | 2222 | $9M | no | no | no | no |
-| 44 | ZKsync Era | 324 | $8M | yes | no | yes | yes |
+| 43 | Soneium | 1868 | $9M | yes | yes | yes | yes |
+| 44 | ZKsync Era | 324 | $9M | yes | no | yes | yes |
 | 45 | Ronin | 2020 | $7M | yes | yes | yes | yes |
 | 46 | Flow | 747 | $7M | yes | yes | yes | yes |
 | 47 | Citrea | 4114 | $7M | yes~ | no~ | yes~ | yes~ |
@@ -80,7 +80,7 @@ The top 50 EVM chains by TVL, ranked by DefiLlama with endpoints from `ethereum-
 - `~` observed, but by a single operator, so not confirmed: Anubis, Elysium, Citrea
 - `*` from a primary source because no probe reaches that chain: Tron ([source](https://api.trongrid.io/wallet/getchainparameters))
 - generic evidence, a rejection that named no cause, so consistent with an undefined opcode but with anything else too: Hedera CLZ, ZKsync Era CLZ
-- both operators answered with the same client string, so possibly one node behind two names: Hyperliquid L1, Avalanche, X Layer, Gnosis, Katana, Berachain, Morph, Celo
+- both operators answered with the same client string, so possibly one node behind two names: Hyperliquid L1, X Layer, Gnosis, Katana, Berachain, Morph, Celo
 
 ## Method
 
